@@ -1,0 +1,18 @@
+\begin{table}[!htbp]\centering\footnotesize
+\caption{Separate temperature comparison: ten paired seeds per policy and instance, 800 seconds per run. Attainment is the percentage reaching the BKV; std is the sample profit deviation. Both $t$ and the restricted mean $t_{\mathrm r}$ are in seconds and include all ten runs. Bold marks the highest Best and Avg within each instance.}\label{tab:temperature}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+Policy & Best & Avg & std & Attainment (\%) & $t$ & $t_{\mathrm r}$\\\midrule
+\multicolumn{7}{@{}l}{\texttt{4850\_5000\_0.15\_0.85}}\\
+Fixed $T=0.03$ & \textbf{8226} & \textbf{8202.90} & 37.19 & 70 & 400.70 & 540.84 \\
+Dynamic & \textbf{8226} & 8188.00 & 41.31 & 50 & 398.93 & 653.14 \\
+\addlinespace
+\multicolumn{7}{@{}l}{\texttt{5000\_4850\_0.10\_0.75}}\\
+Fixed $T=0.03$ & \textbf{9207} & \textbf{9191.40} & 21.41 & 50 & 385.12 & 657.87 \\
+Dynamic & \textbf{9207} & 9180.00 & 29.88 & 40 & 247.90 & 657.67 \\
+\addlinespace
+\multicolumn{7}{@{}l}{\texttt{3000\_3000\_0.15\_0.85}}\\
+Fixed $T=0.03$ & \textbf{8064} & \textbf{8064.00} & 0.00 & 100 & 80.40 & 80.40 \\
+Dynamic & \textbf{8064} & \textbf{8064.00} & 0.00 & 100 & 64.49 & 64.49 \\
+\bottomrule\end{tabular}
+\end{table}

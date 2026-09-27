@@ -1,0 +1,353 @@
+{
+  "budget_summary": {
+    "I": {
+      "instances": 60,
+      "runs": 600,
+      "attainments_200": 596,
+      "attainment_percent_200": 99.33333333333333,
+      "gap_percent_200": 0.0017164703128657252,
+      "best_matches_200": 60,
+      "attainments_assigned": 596,
+      "attainment_percent_assigned": 99.33333333333333,
+      "gap_percent_assigned": 0.0017164703128657252,
+      "best_matches_assigned": 60
+    },
+    "II": {
+      "instances": 54,
+      "runs": 540,
+      "attainments_200": 526,
+      "attainment_percent_200": 97.4074074074074,
+      "gap_percent_200": 0.005947211445751902,
+      "best_matches_200": 54,
+      "attainments_assigned": 526,
+      "attainment_percent_assigned": 97.4074074074074,
+      "gap_percent_assigned": 0.005947211445751902,
+      "best_matches_assigned": 54
+    },
+    "III": {
+      "instances": 18,
+      "runs": 180,
+      "attainments_200": 164,
+      "attainment_percent_200": 91.11111111111111,
+      "gap_percent_200": 0.06619603933000481,
+      "best_matches_200": 17,
+      "attainments_assigned": 169,
+      "attainment_percent_assigned": 93.88888888888889,
+      "gap_percent_assigned": 0.04506918448159047,
+      "best_matches_assigned": 18
+    },
+    "All": {
+      "instances": 132,
+      "runs": 1320,
+      "attainments_200": 1286,
+      "attainment_percent_200": 97.42424242424242,
+      "gap_percent_200": 0.012239896551383581,
+      "best_matches_200": 131,
+      "attainments_assigned": 1291,
+      "attainment_percent_assigned": 97.8030303030303,
+      "gap_percent_assigned": 0.009358961799327081,
+      "best_matches_assigned": 132
+    }
+  },
+  "temperature_paired": [
+    {
+      "instance": "4850_5000_0.15_0.85",
+      "seeds": [
+        2026091801,
+        2026091802,
+        2026091803,
+        2026091804,
+        2026091805,
+        2026091806,
+        2026091807,
+        2026091808,
+        2026091809,
+        2026091810
+      ],
+      "profit_differences": [
+        0.0,
+        -63.0,
+        -63.0,
+        -23.0,
+        0.0,
+        -77.0,
+        77.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "restricted_time_differences": [
+        0.0,
+        71.26062409998849,
+        173.1689282999141,
+        0.0,
+        564.2085959999822,
+        273.58257570001297,
+        -35.866221599979326,
+        -90.28276910004206,
+        -42.741837999783456,
+        209.69862499996088
+      ],
+      "profit_mean": -14.9,
+      "profit_interval": [
+        -34.3,
+        5.9
+      ],
+      "restricted_time_mean": 112.30285204000538,
+      "restricted_time_interval": [
+        16.648496790020726,
+        225.29649967148566
+      ]
+    },
+    {
+      "instance": "5000_4850_0.10_0.75",
+      "seeds": [
+        2026091801,
+        2026091802,
+        2026091803,
+        2026091804,
+        2026091805,
+        2026091806,
+        2026091807,
+        2026091808,
+        2026091809,
+        2026091810
+      ],
+      "profit_differences": [
+        22.0,
+        -22.0,
+        -68.0,
+        22.0,
+        0.0,
+        22.0,
+        0.0,
+        -68.0,
+        0.0,
+        -22.0
+      ],
+      "restricted_time_differences": [
+        -385.05368010001257,
+        287.5255069999257,
+        33.04679290007334,
+        -454.79287570004817,
+        -3.1913520001107827,
+        -551.3101043000352,
+        0.0,
+        519.4833784999792,
+        0.0,
+        552.269058899954
+      ],
+      "profit_mean": -11.4,
+      "profit_interval": [
+        -31.8,
+        6.6
+      ],
+      "restricted_time_mean": -0.2023274800274521,
+      "restricted_time_interval": [
+        -178.259304420033,
+        183.9967548799701
+      ]
+    },
+    {
+      "instance": "3000_3000_0.15_0.85",
+      "seeds": [
+        2026091801,
+        2026091802,
+        2026091803,
+        2026091804,
+        2026091805,
+        2026091806,
+        2026091807,
+        2026091808,
+        2026091809,
+        2026091810
+      ],
+      "profit_differences": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "restricted_time_differences": [
+        -82.38033019995783,
+        -9.005884899874218,
+        -102.81238870008383,
+        -60.19440469983965,
+        42.695908800000325,
+        86.40661049995106,
+        -0.24432340008206666,
+        -58.71323229977861,
+        72.15078660007566,
+        -47.07622450008057
+      ],
+      "profit_mean": 0.0,
+      "profit_interval": [
+        0.0,
+        0.0
+      ],
+      "restricted_time_mean": -15.917348279966973,
+      "restricted_time_interval": [
+        -53.06711417026934,
+        23.550795740040485
+      ]
+    }
+  ],
+  "bootstrap": {
+    "seed": 20260924,
+    "resamples": 50000,
+    "interval": "pointwise percentile 95%",
+    "strata_sizes": [
+      6,
+      4
+    ],
+    "unit": "paired run seed within each instance",
+    "simultaneous_coverage_claim": false
+  },
+  "distance_summary": [
+    {
+      "instance_uid": "SUKP_Set_I:sukp_300_300_0.10_0.75",
+      "current_unique": 108.2,
+      "current_percent": 5.150250164041995,
+      "current_success": {
+        "n": 6,
+        "mean_hamming_percent": 5.157131725721785
+      },
+      "current_failure": {
+        "n": 4,
+        "mean_hamming_percent": 5.13992782152231
+      },
+      "best_unique": 2.7,
+      "best_percent": 0.8053231627296589,
+      "best_success": {
+        "n": 6,
+        "mean_hamming_percent": 0.9598507217847768
+      },
+      "best_failure": {
+        "n": 4,
+        "mean_hamming_percent": 0.5735318241469816
+      }
+    },
+    {
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.75",
+      "current_unique": 119.1,
+      "current_percent": 2.655305118110236,
+      "current_success": {
+        "n": 6,
+        "mean_hamming_percent": 2.6334051017060363
+      },
+      "current_failure": {
+        "n": 4,
+        "mean_hamming_percent": 2.6881551427165356
+      },
+      "best_unique": 4.9,
+      "best_percent": 1.2833415354330708,
+      "best_success": {
+        "n": 6,
+        "mean_hamming_percent": 1.2483903379265093
+      },
+      "best_failure": {
+        "n": 4,
+        "mean_hamming_percent": 1.3357683316929134
+      }
+    },
+    {
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.80",
+      "current_unique": 125.3,
+      "current_percent": 4.378923474409449,
+      "current_success": {
+        "n": 6,
+        "mean_hamming_percent": 4.426913139763779
+      },
+      "current_failure": {
+        "n": 4,
+        "mean_hamming_percent": 4.306938976377952
+      },
+      "best_unique": 24.7,
+      "best_percent": 5.431846702755905,
+      "best_success": {
+        "n": 6,
+        "mean_hamming_percent": 5.430048392388452
+      },
+      "best_failure": {
+        "n": 4,
+        "mean_hamming_percent": 5.434544168307086
+      }
+    },
+    {
+      "instance_uid": "SUKP_Set_II:sukp_600_500_0.15_0.80",
+      "current_unique": 108.4,
+      "current_percent": 2.1981073654855643,
+      "current_success": {
+        "n": 4,
+        "mean_hamming_percent": 2.28272125164042
+      },
+      "current_failure": {
+        "n": 6,
+        "mean_hamming_percent": 2.141698108048994
+      },
+      "best_unique": 1.5,
+      "best_percent": 0.03376804461942257,
+      "best_success": {
+        "n": 4,
+        "mean_hamming_percent": 0.06814406988188977
+      },
+      "best_failure": {
+        "n": 6,
+        "mean_hamming_percent": 0.010850694444444444
+      }
+    },
+    {
+      "instance_uid": "SUKP_Set_III:sukp_4850_5000_0.15_0.85",
+      "current_unique": 123.5,
+      "current_percent": 0.3676437312281841,
+      "current_success": {
+        "n": 5,
+        "mean_hamming_percent": 0.36914217874827504
+      },
+      "current_failure": {
+        "n": 5,
+        "mean_hamming_percent": 0.3661452837080932
+      },
+      "best_unique": 9.2,
+      "best_percent": 0.2802835051546392,
+      "best_success": {
+        "n": 5,
+        "mean_hamming_percent": 0.28503429661498497
+      },
+      "best_failure": {
+        "n": 5,
+        "mean_hamming_percent": 0.2755327136942934
+      }
+    },
+    {
+      "instance_uid": "SUKP_Set_III:sukp_5000_4850_0.10_0.75",
+      "current_unique": 127.3,
+      "current_percent": 0.37556176181102363,
+      "current_success": {
+        "n": 4,
+        "mean_hamming_percent": 0.37957984744094486
+      },
+      "current_failure": {
+        "n": 6,
+        "mean_hamming_percent": 0.3728830380577428
+      },
+      "best_unique": 6.3,
+      "best_percent": 0.30400885826771656,
+      "best_success": {
+        "n": 4,
+        "mean_hamming_percent": 0.3136552657480315
+      },
+      "best_failure": {
+        "n": 6,
+        "mean_hamming_percent": 0.29757791994750654
+      }
+    }
+  ],
+  "gpu_executed": false
+}

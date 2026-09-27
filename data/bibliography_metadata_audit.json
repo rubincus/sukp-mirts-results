@@ -1,0 +1,1597 @@
+[
+  {
+    "key": "Glover1989",
+    "status": "verified metadata fetched",
+    "doi": "10.1287/ijoc.1.3.190",
+    "source": "https://api.crossref.org/works/10.1287%2Fijoc.1.3.190",
+    "title": [
+      "Tabu Search—Part I"
+    ],
+    "container": [
+      "ORSA Journal on Computing"
+    ],
+    "volume": "1",
+    "issue": "3",
+    "page": "190-206",
+    "article_number": null,
+    "published": {
+      "date-parts": [
+        [
+          1989,
+          8
+        ]
+      ]
+    },
+    "author": [
+      {
+        "given": "Fred",
+        "family": "Glover",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "U.S. West Chair in Systems Science, Center for Applied Artificial Intelligence, Graduate School of Business, Box 419, University of Colorado, Boulder, Colorado 80309-0419"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "Wei2026ANRMA",
+    "doi": "10.1016/j.swevo.2026.102289",
+    "status": "unavailable",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "key": "Wei2021MSBTS",
+    "status": "verified metadata fetched",
+    "doi": "10.1016/j.asoc.2021.107260",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.asoc.2021.107260",
+    "title": [
+      "Multistart solution-based tabu search for the Set-Union Knapsack Problem"
+    ],
+    "container": [
+      "Applied Soft Computing"
+    ],
+    "volume": "105",
+    "issue": null,
+    "page": "107260",
+    "article_number": "107260",
+    "published": {
+      "date-parts": [
+        [
+          2021,
+          7
+        ]
+      ]
+    },
+    "author": [
+      {
+        "given": "Zequn",
+        "family": "Wei",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jin-Kao",
+        "family": "Hao",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "Luong2013GPU",
+    "doi": "10.1109/TC.2011.206",
+    "status": "unavailable",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "key": "Rios2018GPU",
+    "status": "verified metadata fetched",
+    "doi": "10.1016/j.jpdc.2017.06.011",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.jpdc.2017.06.011",
+    "title": [
+      "Exploring parallel multi-GPU local search strategies in a metaheuristic framework"
+    ],
+    "container": [
+      "Journal of Parallel and Distributed Computing"
+    ],
+    "volume": "111",
+    "issue": null,
+    "page": "39-55",
+    "article_number": null,
+    "published": {
+      "date-parts": [
+        [
+          2018,
+          1
+        ]
+      ]
+    },
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-6094-0550",
+        "authenticated-orcid": false,
+        "given": "Eyder",
+        "family": "Rios",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Luiz Satoru",
+        "family": "Ochi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Cristina",
+        "family": "Boeres",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6616-8947",
+        "authenticated-orcid": false,
+        "given": "Vitor N.",
+        "family": "Coelho",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6373-4907",
+        "authenticated-orcid": false,
+        "given": "Igor M.",
+        "family": "Coelho",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ricardo",
+        "family": "Farias",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "Sonuc2024CUDA",
+    "status": "verified metadata fetched",
+    "doi": "10.1016/j.knosys.2024.112095",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.knosys.2024.112095",
+    "title": [
+      "CUDA-based parallel local search for the set-union knapsack problem"
+    ],
+    "container": [
+      "Knowledge-Based Systems"
+    ],
+    "volume": "299",
+    "issue": null,
+    "page": "112095",
+    "article_number": "112095",
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          9
+        ]
+      ]
+    },
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-7425-6963",
+        "authenticated-orcid": false,
+        "given": "Emrullah",
+        "family": "Sonuç",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0276-1391",
+        "authenticated-orcid": false,
+        "given": "Ender",
+        "family": "Özcan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "Woodruff1993",
+    "status": "no DOI in bibliography"
+  },
+  {
+    "key": "Huijben2023",
+    "doi": "10.1109/TPAMI.2022.3157042",
+    "status": "unavailable",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "key": "Aiex2007",
+    "doi": "10.1007/s11590-006-0031-4",
+    "status": "unavailable",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "key": "Goldschmidt1994",
+    "status": "verified metadata fetched",
+    "doi": "10.1002/1520-6750(199410)41:6<833::AID-NAV3220410611>3.0.CO;2-Q",
+    "source": "https://api.crossref.org/works/10.1002%2F1520-6750%28199410%2941%3A6%3C833%3A%3AAID-NAV3220410611%3E3.0.CO%3B2-Q",
+    "title": [
+      "Note: On the set-union knapsack problem"
+    ],
+    "container": [
+      "Naval Research Logistics"
+    ],
+    "volume": "41",
+    "issue": "6",
+    "page": "833-842",
+    "article_number": null,
+    "published": {
+      "date-parts": [
+        [
+          1994,
+          10
+        ]
+      ]
+    },
+    "author": [
+      {
+        "given": "Olivier",
+        "family": "Goldschmidt",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "David",
+        "family": "Nehme",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Gang",
+        "family": "Yu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "Garcia2026Operators",
+    "status": "verified metadata fetched",
+    "doi": "10.1016/j.cie.2026.112197",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.cie.2026.112197",
+    "title": [
+      "A controlled operator-level study of perturbation mechanisms for the Set-Union Knapsack Problem"
+    ],
+    "container": [
+      "Computers &amp; Industrial Engineering"
+    ],
+    "volume": "219",
+    "issue": null,
+    "page": "112197",
+    "article_number": "112197",
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          9
+        ]
+      ]
+    },
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0003-3126-8352",
+        "authenticated-orcid": false,
+        "given": "Jose",
+        "family": "Garcia",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0009-8082-0423",
+        "authenticated-orcid": false,
+        "given": "Ivo",
+        "family": "Cattarinich",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0005-8935-7595",
+        "authenticated-orcid": false,
+        "given": "Luis",
+        "family": "Rojas",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "Durgut2021",
+    "doi": "10.1016/j.ins.2021.10.025",
+    "status": "unavailable",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "key": "Arulselvan2014",
+    "status": "verified metadata fetched",
+    "doi": "10.1016/j.dam.2013.12.015",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.dam.2013.12.015",
+    "title": [
+      "A note on the set union knapsack problem"
+    ],
+    "container": [
+      "Discrete Applied Mathematics"
+    ],
+    "volume": "169",
+    "issue": null,
+    "page": "214-218",
+    "article_number": null,
+    "published": {
+      "date-parts": [
+        [
+          2014,
+          5
+        ]
+      ]
+    },
+    "author": [
+      {
+        "given": "Ashwin",
+        "family": "Arulselvan",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "He2018BABC",
+    "status": "verified metadata fetched",
+    "doi": "10.1016/j.future.2017.05.044",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.future.2017.05.044",
+    "title": [
+      "A novel binary artificial bee colony algorithm for the set-union knapsack problem"
+    ],
+    "container": [
+      "Future Generation Computer Systems"
+    ],
+    "volume": "78",
+    "issue": null,
+    "page": "77-86",
+    "article_number": null,
+    "published": {
+      "date-parts": [
+        [
+          2018,
+          1
+        ]
+      ]
+    },
+    "author": [
+      {
+        "given": "Yichao",
+        "family": "He",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Haoran",
+        "family": "Xie",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tak-Lam",
+        "family": "Wong",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xizhao",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "Lin2019HBPSO",
+    "status": "verified metadata fetched",
+    "doi": "10.1016/j.eswa.2019.06.007",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.eswa.2019.06.007",
+    "title": [
+      "A hybrid binary particle swarm optimization with tabu search for the set-union knapsack problem"
+    ],
+    "container": [
+      "Expert Systems with Applications"
+    ],
+    "volume": "135",
+    "issue": null,
+    "page": "201-211",
+    "article_number": null,
+    "published": {
+      "date-parts": [
+        [
+          2019,
+          11
+        ]
+      ]
+    },
+    "author": [
+      {
+        "given": "Geng",
+        "family": "Lin",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jian",
+        "family": "Guan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Zuoyong",
+        "family": "Li",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Huibin",
+        "family": "Feng",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "Wei2019I2PLS",
+    "status": "verified metadata fetched",
+    "doi": "10.1016/j.future.2019.07.062",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.future.2019.07.062",
+    "title": [
+      "Iterated two-phase local search for the Set-Union Knapsack Problem"
+    ],
+    "container": [
+      "Future Generation Computer Systems"
+    ],
+    "volume": "101",
+    "issue": null,
+    "page": "1005-1017",
+    "article_number": null,
+    "published": {
+      "date-parts": [
+        [
+          2019,
+          12
+        ]
+      ]
+    },
+    "author": [
+      {
+        "given": "Zequn",
+        "family": "Wei",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jin-Kao",
+        "family": "Hao",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "Wei2021KBTS",
+    "status": "verified metadata fetched",
+    "doi": "10.1016/j.eswa.2020.113802",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.eswa.2020.113802",
+    "title": [
+      "Kernel based tabu search for the Set-union Knapsack Problem"
+    ],
+    "container": [
+      "Expert Systems with Applications"
+    ],
+    "volume": "165",
+    "issue": null,
+    "page": "113802",
+    "article_number": "113802",
+    "published": {
+      "date-parts": [
+        [
+          2021,
+          3
+        ]
+      ]
+    },
+    "author": [
+      {
+        "given": "Zequn",
+        "family": "Wei",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jin-Kao",
+        "family": "Hao",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "Wu2020Jaya",
+    "status": "verified metadata fetched",
+    "doi": "10.1007/s00500-019-04021-3",
+    "source": "https://api.crossref.org/works/10.1007%2Fs00500-019-04021-3",
+    "title": [
+      "Solving the set-union knapsack problem by a novel hybrid Jaya algorithm"
+    ],
+    "container": [
+      "Soft Computing"
+    ],
+    "volume": "24",
+    "issue": "3",
+    "page": "1883-1902",
+    "article_number": null,
+    "published": {
+      "date-parts": [
+        [
+          2019,
+          5,
+          3
+        ]
+      ]
+    },
+    "author": [
+      {
+        "given": "Congcong",
+        "family": "Wu",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yichao",
+        "family": "He",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "Feng2019Moth",
+    "status": "verified metadata fetched",
+    "doi": "10.3390/math7010017",
+    "source": "https://api.crossref.org/works/10.3390%2Fmath7010017",
+    "title": [
+      "The Importance of Transfer Function in Solving Set-Union Knapsack Problem Based on Discrete Moth Search Algorithm"
+    ],
+    "container": [
+      "Mathematics"
+    ],
+    "volume": "7",
+    "issue": "1",
+    "page": "17",
+    "article_number": null,
+    "published": {
+      "date-parts": [
+        [
+          2018,
+          12,
+          24
+        ]
+      ]
+    },
+    "author": [
+      {
+        "given": "Yanhong",
+        "family": "Feng",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "School of Economics and Management, China University of Geosciences, Beijing 100083, China"
+          },
+          {
+            "name": "Key Laboratory of Carrying Capacity Assessment for Resource and Environment, Ministry of Natural Resources, Beijing 100083, China"
+          },
+          {
+            "name": "School of Information Engineering, Hebei GEO University, Shijiazhuang 050031, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Haizhong",
+        "family": "An",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Economics and Management, China University of Geosciences, Beijing 100083, China"
+          },
+          {
+            "name": "Key Laboratory of Carrying Capacity Assessment for Resource and Environment, Ministry of Natural Resources, Beijing 100083, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xiangyun",
+        "family": "Gao",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Economics and Management, China University of Geosciences, Beijing 100083, China"
+          },
+          {
+            "name": "Key Laboratory of Carrying Capacity Assessment for Resource and Environment, Ministry of Natural Resources, Beijing 100083, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "Zhao2024AES",
+    "status": "verified metadata fetched",
+    "doi": "10.1016/j.ins.2024.120855",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.ins.2024.120855",
+    "title": [
+      "An adaptive evolutionary search-based method for efficiently tackling the set-union knapsack problem"
+    ],
+    "container": [
+      "Information Sciences"
+    ],
+    "volume": "676",
+    "issue": null,
+    "page": "120855",
+    "article_number": "120855",
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          8
+        ]
+      ]
+    },
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-9794-3707",
+        "authenticated-orcid": false,
+        "given": "Juntao",
+        "family": "Zhao",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1031-7701",
+        "authenticated-orcid": false,
+        "given": "Mhand",
+        "family": "Hifi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "Coelho2024VNS",
+    "status": "verified metadata fetched",
+    "doi": "10.1007/978-3-031-57603-4_2",
+    "source": "https://api.crossref.org/works/10.1007%2F978-3-031-57603-4_2",
+    "title": [
+      "Variable Neighborhood Search with Dynamic Exploration for the Set Union Knapsack Problem"
+    ],
+    "container": [
+      "International Series in Operations Research &amp; Management Science",
+      "Combinatorial Optimization and Applications"
+    ],
+    "volume": null,
+    "issue": null,
+    "page": "17-35",
+    "article_number": null,
+    "published": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "author": [
+      {
+        "given": "Igor Machado",
+        "family": "Coelho",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Saïd",
+        "family": "Hanafi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Raca",
+        "family": "Todosijevic",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Mustapha",
+        "family": "Ratli",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Bernard",
+        "family": "Gendron",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "Yang2016Bloom",
+    "status": "verified metadata fetched",
+    "doi": "10.1016/j.ejor.2016.01.042",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.ejor.2016.01.042",
+    "title": [
+      "An approximate dynamic programming approach for improving accuracy of lossy data compression by Bloom filters"
+    ],
+    "container": [
+      "European Journal of Operational Research"
+    ],
+    "volume": "252",
+    "issue": "3",
+    "page": "985-994",
+    "article_number": null,
+    "published": {
+      "date-parts": [
+        [
+          2016,
+          8
+        ]
+      ]
+    },
+    "author": [
+      {
+        "given": "Xinan",
+        "family": "Yang",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Alexei",
+        "family": "Vernitski",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Laura",
+        "family": "Carrea",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "Lister2010Crowd",
+    "doi": "10.1111/j.1467-8659.2010.01715.x",
+    "status": "unavailable",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "key": "Boyer2012GPU",
+    "status": "verified metadata fetched",
+    "doi": "10.1016/j.cor.2011.03.014",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.cor.2011.03.014",
+    "title": [
+      "Solving knapsack problems on GPU"
+    ],
+    "container": [
+      "Computers &amp; Operations Research"
+    ],
+    "volume": "39",
+    "issue": "1",
+    "page": "42-47",
+    "article_number": null,
+    "published": {
+      "date-parts": [
+        [
+          2012,
+          1
+        ]
+      ]
+    },
+    "author": [
+      {
+        "given": "V.",
+        "family": "Boyer",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "D.",
+        "family": "El Baz",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "M.",
+        "family": "Elkihel",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "Fingler2014ACO",
+    "status": "verified metadata fetched",
+    "doi": "10.1016/j.procs.2014.05.008",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.procs.2014.05.008",
+    "title": [
+      "A CUDA based Solution to the Multidimensional Knapsack Problem Using the Ant Colony Optimization"
+    ],
+    "container": [
+      "Procedia Computer Science"
+    ],
+    "volume": "29",
+    "issue": null,
+    "page": "84-94",
+    "article_number": null,
+    "published": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "author": [
+      {
+        "given": "Henrique",
+        "family": "Fingler",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Edson N.",
+        "family": "Cáceres",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Henrique",
+        "family": "Mongelli",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Siang W.",
+        "family": "Song",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "Zan2014PSO",
+    "status": "verified metadata fetched",
+    "doi": "10.1109/cec.2014.6900534",
+    "source": "https://api.crossref.org/works/10.1109%2Fcec.2014.6900534",
+    "title": [
+      "Solving the Multidimensional Knapsack Problem using a CUDA accelerated PSO"
+    ],
+    "container": [
+      "2014 IEEE Congress on Evolutionary Computation (CEC)"
+    ],
+    "volume": null,
+    "issue": null,
+    "page": "2933-2939",
+    "article_number": null,
+    "published": {
+      "date-parts": [
+        [
+          2014,
+          7
+        ]
+      ]
+    },
+    "author": [
+      {
+        "given": "Drahoslav",
+        "family": "Zan",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Jiri",
+        "family": "Jaros",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "Dantas2018SA",
+    "status": "verified metadata fetched",
+    "doi": "10.1016/j.jpdc.2018.02.031",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.jpdc.2018.02.031",
+    "title": [
+      "An experimental evaluation of a parallel simulated annealing approach for the 0–1 multidimensional knapsack problem"
+    ],
+    "container": [
+      "Journal of Parallel and Distributed Computing"
+    ],
+    "volume": "120",
+    "issue": null,
+    "page": "211-221",
+    "article_number": null,
+    "published": {
+      "date-parts": [
+        [
+          2018,
+          10
+        ]
+      ]
+    },
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-7508-2512",
+        "authenticated-orcid": false,
+        "given": "Bianca",
+        "family": "de Almeida Dantas",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Edson Norberto",
+        "family": "Cáceres",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "Lai2018MKP",
+    "status": "verified metadata fetched",
+    "doi": "10.1016/j.ins.2018.01.026",
+    "source": "https://api.crossref.org/works/10.1016%2Fj.ins.2018.01.026",
+    "title": [
+      "A two-phase tabu-evolutionary algorithm for the 0–1 multidimensional knapsack problem"
+    ],
+    "container": [
+      "Information Sciences"
+    ],
+    "volume": "436-437",
+    "issue": null,
+    "page": "282-301",
+    "article_number": null,
+    "published": {
+      "date-parts": [
+        [
+          2018,
+          4
+        ]
+      ]
+    },
+    "author": [
+      {
+        "given": "Xiangjing",
+        "family": "Lai",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8813-4377",
+        "authenticated-orcid": false,
+        "given": "Jin-Kao",
+        "family": "Hao",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Fred",
+        "family": "Glover",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Zhipeng",
+        "family": "Lü",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "Puchinger2010MKP",
+    "status": "verified metadata fetched",
+    "doi": "10.1287/ijoc.1090.0344",
+    "source": "https://api.crossref.org/works/10.1287%2Fijoc.1090.0344",
+    "title": [
+      "The Multidimensional Knapsack Problem: Structure and Algorithms"
+    ],
+    "container": [
+      "INFORMS Journal on Computing"
+    ],
+    "volume": "22",
+    "issue": "2",
+    "page": "250-265",
+    "article_number": null,
+    "published": {
+      "date-parts": [
+        [
+          2010,
+          5
+        ]
+      ]
+    },
+    "author": [
+      {
+        "given": "Jakob",
+        "family": "Puchinger",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "NICTA Victoria Research Laboratory, Department of Computer Science and Software Engineering, University of Melbourne, Melbourne, Victoria, 3010 Australia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Günther R.",
+        "family": "Raidl",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Institute of Computer Graphics and Algorithms, Vienna University of Technology, A-1040 Vienna, Austria"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ulrich",
+        "family": "Pferschy",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Statistics and Operations Research, University of Graz, A-8010 Graz, Austria"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "Dahmani2022PSOB",
+    "status": "verified metadata fetched",
+    "doi": "10.1080/01969722.2021.2008687",
+    "source": "https://api.crossref.org/works/10.1080%2F01969722.2021.2008687",
+    "title": [
+      "Effect of Backtracking Strategy in Population-Based Approach: The Case of the Set-Union Knapsack Problem"
+    ],
+    "container": [
+      "Cybernetics and Systems"
+    ],
+    "volume": "53",
+    "issue": "1",
+    "page": "168-185",
+    "article_number": null,
+    "published": {
+      "date-parts": [
+        [
+          2021,
+          12,
+          1
+        ]
+      ]
+    },
+    "author": [
+      {
+        "given": "Isma",
+        "family": "Dahmani",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "AMCD-RO, USTHB, Bab Ezzouar, Alger, Algérie"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Meriem",
+        "family": "Ferroum",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "AMCD-RO, USTHB, Bab Ezzouar, Alger, Algérie"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Mhand",
+        "family": "Hifi",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "EPROAD UR 4669, Université de Picardie Jules Verne, Amiens, France"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "Zhou2021ATSDLA",
+    "status": "verified metadata fetched",
+    "doi": "10.1108/DTA-05-2020-0120",
+    "source": "https://api.crossref.org/works/10.1108%2FDTA-05-2020-0120",
+    "title": [
+      "An efficient local search for large-scale set-union knapsack problem"
+    ],
+    "container": [
+      "Data Technologies and Applications"
+    ],
+    "volume": "55",
+    "issue": "2",
+    "page": "233-250",
+    "article_number": null,
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          12,
+          1
+        ]
+      ]
+    },
+    "author": [
+      {
+        "given": "Yupeng",
+        "family": "Zhou",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Mengyu",
+        "family": "Zhao",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Mingjie",
+        "family": "Fan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Yiyuan",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Jianan",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ]
+  }
+]

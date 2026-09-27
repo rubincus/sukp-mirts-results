@@ -1,0 +1,30 @@
+{
+  "ANALISIS_FINAL_DINAMICA.json": {
+    "original_path": "outputs\\confirmacion_dinamica_grandes_20260916\\ANALISIS_FINAL_DINAMICA.json",
+    "sha256": "440b6102c5a7c4e9f3a34f2f62b48df5f44a0a5713f29f0e833f9c115e51312c"
+  },
+  "CIERRE_TEMPERATURA_800S_20260924.json": {
+    "original_path": "outputs\\confirmacion_dinamica_grandes_20260916\\CIERRE_TEMPERATURA_800S_20260924.json",
+    "sha256": "556f0f7a0462a3443ac224aaf8df7e64b9bd16e813115c3d40c22893d62909b6"
+  },
+  "CIERRE_TEMPERATURA_800S_20260924.md": {
+    "original_path": "outputs\\confirmacion_dinamica_grandes_20260916\\CIERRE_TEMPERATURA_800S_20260924.md",
+    "sha256": "0a35adf80043c57a23c68a3f59f8af0d820dbaafc8b087b3ec84cf9b581c0c9d"
+  },
+  "protocol.json": {
+    "original_path": "outputs\\confirmacion_dinamica_grandes_20260916\\protocol.json",
+    "sha256": "cba36a87ebbed95a39dc30c43743e82635bddbbbce2ca61cf791a788464419ce"
+  },
+  "audit_final.json": {
+    "original_path": "outputs\\confirmacion_dinamica_grandes_20260916\\audit_final.json",
+    "sha256": "e2a649f12a410f67954a5f92193e3f072c9c57a9b50fad34bddf6d7876850253"
+  },
+  "auditoria_independiente_final.json": {
+    "original_path": "outputs\\confirmacion_dinamica_grandes_20260916\\auditoria_independiente_final.json",
+    "sha256": "24f4c9797734bddceda81e3ad41ce1a11bab6493e29a28a0ce1dba2f684930ea"
+  },
+  "REANUDACION_USUARIO_20260924.json": {
+    "original_path": "outputs\\confirmacion_dinamica_grandes_20260916\\REANUDACION_USUARIO_20260924.json",
+    "sha256": "e3969beb1a56787ef4eb337bc31eff76609250dd457cefe209874ac5e7e16f36"
+  }
+}

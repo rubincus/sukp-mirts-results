@@ -1,0 +1,1012 @@
+{
+  "schema_version": 1,
+  "study": "SUKP-NR12-focused-temperature-validation-20260915",
+  "created_at_utc": "2026-09-15T11:39:27.470990+00:00",
+  "runner_sha256": "d704c1f4ca21388e97e477592858936cc87b0231126b98296ab0df936d6cc552",
+  "sources_sha256": {
+    "sukp_gpu_reduced_bitset_counter64.py": "1ae539056a410d4432c245bef73c4c44100efe6d131b4217008041f81fc73955",
+    "sukp_gpu_reduced_bitset.py": "148ce828f48d1638adb2b5f67cee930ca955e356337c7f58e1774a9f8cca9c18",
+    "sukp_gpu_reduced.py": "65e502522b2382e3eab9eded4684b31f0511433da5c209ebdcd412da28bb4f5b",
+    "sukp_gpu_profiled.py": "8ac9f16bd98e399f8c9a9e9abe57da8d1cadd59d73d2b877f587c40a6d8831ed",
+    "sukp_gpu_weighted.py": "76530e0aebabd75461879843a976d1491a6d292cedd8a95544ce05c70278bbe0",
+    "sukp_gpu_large.py": "dfad7ef341d02c60e6736ae6d20bc7ab0f8a5d71b9ce34dab5ec812a63f01bc9",
+    "sukp_gpu_bitset.py": "c4a6afee3c6de11b125be65c0a6f98fadd29561fe4b18c3a1b5968b37ff24295",
+    "sukp_kernel_large_reduced_bitset.cu": "69beec47c32cabe4550ee4cfe00c73896575bc6f0958632e642df2d9bcb443ac",
+    "sukp_kernel_large_reduced.cu": "e7228766af4f081eb0263e8fa1be64bbfab4dcfb22be4286b5cd723862baadc4",
+    "build_reduced_bitset_variant.py": "7379b9c38c90da802f56bbe6b317ab9292fdf91ae64b649c9a91b913b4696d85",
+    "sukp_io_large.py": "5b53af19ac718cbd5e05f86afed52dc05bb551a62b11b9dba11e092f17dacda4",
+    "cuda_backend.py": "89010eefe2ec05aee2aa65a3aef26873210c9778d9b4adf09f6da1702e529a13",
+    "validate_results.py": "4b37199a61b2f309928f7203d254697868bc0d85b222c1c8bb3f0f7f5ac4bc74",
+    "sukp_temperature_metrics.py": "1969c75436f61b1c52eb4c0178f346efae6699e5ffc83e7522be59cfe5c3a298"
+  },
+  "parent_artifacts_sha256": {
+    "COMPARACION_SUKP_132_FINAL.json": "e09f34f3b0d7a96f9ef66bb55abb69d641ea17332ab9d691910519d4a79d921c",
+    "audit_sukp_132_final_merge.json": "6e026c206afc08585b82a4e83c36e56468bf27f67ac1ad4f2595025456c4a2a8",
+    "run_sukp_graybox_exploration.py": "8f24e5c9401b525d0fbc2422596905e009a769c4021a7965d72bc4cdea0d9f5a",
+    "exploracion_nr12_20260914/protocol.json": "d88a338fd9d7e028886d32fa640d2462786ff341910627dc4a402c139819859f",
+    "exploracion_nr12_20260914/protocol_digest.json": "9167b6021bf389bd9cc261907d81d8c8957b66c4e543acf99e92b0ccf6bf4056",
+    "exploracion_nr12_20260914/results.jsonl": "1dcccc9c1603a97c8a364e2a0be8d6a915ebe8cd01a9eb8d83191cf0cf616cde",
+    "exploracion_nr12_20260914/state.json": "8a4101e83138048f4757dcb6e2451040cd4222f855474efb04458e2222b2c899",
+    "exploracion_nr12_20260914/summary.json": "a41fc87c87e078848de41ef4a1d5b460802d62d3822d615753ea6f33d5a61c98",
+    "exploracion_nr12_20260914/selection.json": "a0d39c218cc1c7231a3a3799219f8697b442925b6ac126975e5822cd419af6d0",
+    "exploracion_nr12_20260914/audit_final.json": "1cd63959f90c8c661e7be2976c9fcbd4a2483c38db7fbbe8634fd0ef57d5ac0d",
+    "exploracion_nr12_20260914/auditoria_independiente_final.json": "5220bc4ee2f5e122e3b4fb975122320f56152f088c19d0f9b9a44bb901427be5",
+    "exploracion_nr12_20260914/ANALISIS_FINAL_EXPLORACION_NR12.md": "f5700b3fe69a6172108a6ab5d3ea971dc3f36dbe02463f7a042d6ce5ecd9d85e",
+    "exploracion_nr12_20260914/ANALISIS_FINAL_EXPLORACION_NR12.json": "19fcc9275007ad096e1cb6afd7b92d09d2acdfa5a87313c240a3f7d18852b33f"
+  },
+  "instances": [
+    {
+      "instance_uid": "SUKP_Set_I:sukp_300_300_0.10_0.75",
+      "instance": "sukp_300_300_0.10_0.75",
+      "dataset_id": "SUKP_Set_I",
+      "input_relative_path": "instances_set1/sukp_300_300_0.10_0.75.txt",
+      "input_sha256": "656bb6d3e9e82f4000d91c560df11419acc26bdb19381b016e1d1d0310ba60b6",
+      "items": 300,
+      "elements": 300,
+      "capacity": 38289,
+      "reference_best": 12817,
+      "reference_mean": 12817.0,
+      "reference_hits": 6
+    },
+    {
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.75",
+      "instance": "sukp_1000_500_0.10_0.75",
+      "dataset_id": "SUKP_Set_II",
+      "input_relative_path": "instances_set2/sukp_1000_500_0.10_0.75.txt",
+      "input_sha256": "84f64c44eae481083cbd888b94e1839dcfd80406f5eed8059b1e52ae5ce09d67",
+      "items": 1000,
+      "elements": 500,
+      "capacity": 115669,
+      "reference_best": 17789,
+      "reference_mean": 17789.0,
+      "reference_hits": 6
+    },
+    {
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.80",
+      "instance": "sukp_1000_500_0.10_0.80",
+      "dataset_id": "SUKP_Set_II",
+      "input_relative_path": "instances_set2/sukp_1000_500_0.10_0.80.txt",
+      "input_sha256": "3af2b9c491c998e8be362d6c233a93d1c74110bd3257721c593ec1c676680209",
+      "items": 1000,
+      "elements": 500,
+      "capacity": 123380,
+      "reference_best": 23004,
+      "reference_mean": 22988.8,
+      "reference_hits": 6
+    },
+    {
+      "instance_uid": "SUKP_Set_II:sukp_600_500_0.15_0.80",
+      "instance": "sukp_600_500_0.15_0.80",
+      "dataset_id": "SUKP_Set_II",
+      "input_relative_path": "instances_set2/sukp_600_500_0.15_0.80.txt",
+      "input_sha256": "2c81521782135ce4c1634c62cd04d0802b2ad5fbd8c62664365f895cb55d6e7e",
+      "items": 600,
+      "elements": 500,
+      "capacity": 123380,
+      "reference_best": 11771,
+      "reference_mean": 11771.0,
+      "reference_hits": 4
+    },
+    {
+      "instance_uid": "SUKP_Set_I:sukp_1000_1000_0.10_0.75",
+      "instance": "sukp_1000_1000_0.10_0.75",
+      "dataset_id": "SUKP_Set_I",
+      "input_relative_path": "instances_set1/sukp_1000_1000_0.10_0.75.txt",
+      "input_sha256": "021a2b83f56f80f8b0e46ee7a866b527a5066d730ef2b042313c4ec3490febd0",
+      "items": 1000,
+      "elements": 1000,
+      "capacity": 182235,
+      "reference_best": 9551,
+      "reference_mean": 9551.0,
+      "reference_hits": 10
+    },
+    {
+      "instance_uid": "SUKP_Set_II:sukp_1000_1000_0.10_0.70",
+      "instance": "sukp_1000_1000_0.10_0.70",
+      "dataset_id": "SUKP_Set_II",
+      "input_relative_path": "instances_set2/sukp_1000_1000_0.10_0.70.txt",
+      "input_sha256": "55e19dba22f27da9c0f40c19d78e9fc9dc0fdbfcc20dfe0f8220d7a42868f3c9",
+      "items": 1000,
+      "elements": 1000,
+      "capacity": 211046,
+      "reference_best": 11308,
+      "reference_mean": 11308.0,
+      "reference_hits": 10
+    }
+  ],
+  "focal_instances": [
+    "SUKP_Set_I:sukp_300_300_0.10_0.75",
+    "SUKP_Set_II:sukp_1000_500_0.10_0.75",
+    "SUKP_Set_II:sukp_1000_500_0.10_0.80",
+    "SUKP_Set_II:sukp_600_500_0.15_0.80"
+  ],
+  "controls": [
+    "SUKP_Set_I:sukp_1000_1000_0.10_0.75",
+    "SUKP_Set_II:sukp_1000_1000_0.10_0.70"
+  ],
+  "control_selection": "Lexicographically first instance_uid with 10/10 historical BKV hits within each of Set I and Set II; selected before new results.",
+  "configs": [
+    {
+      "id": "base",
+      "blocks": 128,
+      "noise": 0.03,
+      "stagnation": 300,
+      "restart_mode": 0,
+      "profile_interval_seconds": 2.0
+    },
+    {
+      "id": "temperature_006",
+      "blocks": 128,
+      "noise": 0.06,
+      "stagnation": 300,
+      "restart_mode": 0,
+      "profile_interval_seconds": 2.0
+    }
+  ],
+  "seeds": [
+    2026091601,
+    2026091602,
+    2026091603,
+    2026091604,
+    2026091605,
+    2026091606,
+    2026091607,
+    2026091608,
+    2026091609,
+    2026091610
+  ],
+  "cells": [
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_300_300_0.10_0.75",
+      "seed": 2026091601,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_300_300_0.10_0.75",
+      "seed": 2026091601,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_1000_1000_0.10_0.75",
+      "seed": 2026091601,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_1000_1000_0.10_0.75",
+      "seed": 2026091601,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_1000_0.10_0.70",
+      "seed": 2026091601,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_1000_0.10_0.70",
+      "seed": 2026091601,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.75",
+      "seed": 2026091601,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.75",
+      "seed": 2026091601,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.80",
+      "seed": 2026091601,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.80",
+      "seed": 2026091601,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_600_500_0.15_0.80",
+      "seed": 2026091601,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_600_500_0.15_0.80",
+      "seed": 2026091601,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.75",
+      "seed": 2026091602,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.75",
+      "seed": 2026091602,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_600_500_0.15_0.80",
+      "seed": 2026091602,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_600_500_0.15_0.80",
+      "seed": 2026091602,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_300_300_0.10_0.75",
+      "seed": 2026091602,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_300_300_0.10_0.75",
+      "seed": 2026091602,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_1000_0.10_0.70",
+      "seed": 2026091602,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_1000_0.10_0.70",
+      "seed": 2026091602,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_1000_1000_0.10_0.75",
+      "seed": 2026091602,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_1000_1000_0.10_0.75",
+      "seed": 2026091602,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.80",
+      "seed": 2026091602,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.80",
+      "seed": 2026091602,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_300_300_0.10_0.75",
+      "seed": 2026091603,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_300_300_0.10_0.75",
+      "seed": 2026091603,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_1000_0.10_0.70",
+      "seed": 2026091603,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_1000_0.10_0.70",
+      "seed": 2026091603,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_1000_1000_0.10_0.75",
+      "seed": 2026091603,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_1000_1000_0.10_0.75",
+      "seed": 2026091603,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.80",
+      "seed": 2026091603,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.80",
+      "seed": 2026091603,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.75",
+      "seed": 2026091603,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.75",
+      "seed": 2026091603,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_600_500_0.15_0.80",
+      "seed": 2026091603,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_600_500_0.15_0.80",
+      "seed": 2026091603,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_600_500_0.15_0.80",
+      "seed": 2026091604,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_600_500_0.15_0.80",
+      "seed": 2026091604,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_300_300_0.10_0.75",
+      "seed": 2026091604,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_300_300_0.10_0.75",
+      "seed": 2026091604,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_1000_1000_0.10_0.75",
+      "seed": 2026091604,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_1000_1000_0.10_0.75",
+      "seed": 2026091604,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.80",
+      "seed": 2026091604,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.80",
+      "seed": 2026091604,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_1000_0.10_0.70",
+      "seed": 2026091604,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_1000_0.10_0.70",
+      "seed": 2026091604,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.75",
+      "seed": 2026091604,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.75",
+      "seed": 2026091604,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_600_500_0.15_0.80",
+      "seed": 2026091605,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_600_500_0.15_0.80",
+      "seed": 2026091605,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.75",
+      "seed": 2026091605,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.75",
+      "seed": 2026091605,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.80",
+      "seed": 2026091605,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.80",
+      "seed": 2026091605,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_1000_0.10_0.70",
+      "seed": 2026091605,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_1000_0.10_0.70",
+      "seed": 2026091605,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_300_300_0.10_0.75",
+      "seed": 2026091605,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_300_300_0.10_0.75",
+      "seed": 2026091605,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_1000_1000_0.10_0.75",
+      "seed": 2026091605,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_1000_1000_0.10_0.75",
+      "seed": 2026091605,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_600_500_0.15_0.80",
+      "seed": 2026091606,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_600_500_0.15_0.80",
+      "seed": 2026091606,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.75",
+      "seed": 2026091606,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.75",
+      "seed": 2026091606,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_300_300_0.10_0.75",
+      "seed": 2026091606,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_300_300_0.10_0.75",
+      "seed": 2026091606,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.80",
+      "seed": 2026091606,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.80",
+      "seed": 2026091606,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_1000_1000_0.10_0.75",
+      "seed": 2026091606,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_1000_1000_0.10_0.75",
+      "seed": 2026091606,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_1000_0.10_0.70",
+      "seed": 2026091606,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_1000_0.10_0.70",
+      "seed": 2026091606,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_1000_1000_0.10_0.75",
+      "seed": 2026091607,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_1000_1000_0.10_0.75",
+      "seed": 2026091607,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_300_300_0.10_0.75",
+      "seed": 2026091607,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_300_300_0.10_0.75",
+      "seed": 2026091607,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.75",
+      "seed": 2026091607,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.75",
+      "seed": 2026091607,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_1000_0.10_0.70",
+      "seed": 2026091607,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_1000_0.10_0.70",
+      "seed": 2026091607,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_600_500_0.15_0.80",
+      "seed": 2026091607,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_600_500_0.15_0.80",
+      "seed": 2026091607,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.80",
+      "seed": 2026091607,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.80",
+      "seed": 2026091607,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_600_500_0.15_0.80",
+      "seed": 2026091608,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_600_500_0.15_0.80",
+      "seed": 2026091608,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_1000_0.10_0.70",
+      "seed": 2026091608,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_1000_0.10_0.70",
+      "seed": 2026091608,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.80",
+      "seed": 2026091608,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.80",
+      "seed": 2026091608,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_300_300_0.10_0.75",
+      "seed": 2026091608,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_300_300_0.10_0.75",
+      "seed": 2026091608,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.75",
+      "seed": 2026091608,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.75",
+      "seed": 2026091608,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_1000_1000_0.10_0.75",
+      "seed": 2026091608,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_1000_1000_0.10_0.75",
+      "seed": 2026091608,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.75",
+      "seed": 2026091609,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.75",
+      "seed": 2026091609,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_1000_1000_0.10_0.75",
+      "seed": 2026091609,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_1000_1000_0.10_0.75",
+      "seed": 2026091609,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_300_300_0.10_0.75",
+      "seed": 2026091609,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_300_300_0.10_0.75",
+      "seed": 2026091609,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_1000_0.10_0.70",
+      "seed": 2026091609,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_1000_0.10_0.70",
+      "seed": 2026091609,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_600_500_0.15_0.80",
+      "seed": 2026091609,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_600_500_0.15_0.80",
+      "seed": 2026091609,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.80",
+      "seed": 2026091609,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.80",
+      "seed": 2026091609,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.75",
+      "seed": 2026091610,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.75",
+      "seed": 2026091610,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_600_500_0.15_0.80",
+      "seed": 2026091610,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_600_500_0.15_0.80",
+      "seed": 2026091610,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_1000_0.10_0.70",
+      "seed": 2026091610,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_1000_0.10_0.70",
+      "seed": 2026091610,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_1000_1000_0.10_0.75",
+      "seed": 2026091610,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_1000_1000_0.10_0.75",
+      "seed": 2026091610,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_300_300_0.10_0.75",
+      "seed": 2026091610,
+      "config_id": "base",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_I:sukp_300_300_0.10_0.75",
+      "seed": 2026091610,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.80",
+      "seed": 2026091610,
+      "config_id": "temperature_006",
+      "seconds": 200
+    },
+    {
+      "phase": "validation",
+      "instance_uid": "SUKP_Set_II:sukp_1000_500_0.10_0.80",
+      "seed": 2026091610,
+      "config_id": "base",
+      "seconds": 200
+    }
+  ],
+  "planned_runs": 120,
+  "search_seconds": 24000,
+  "phase": "validation",
+  "budget_seconds": 200,
+  "quality_endpoint": "Last incumbent profit observed in the monotone trace at or before 200 seconds; zero if none. Final soft-budget profit is reported separately.",
+  "time_endpoint": "T200=min(first observed BKV time,200); 200 for every nominal-budget failure, including late successes. Average all runs, never only successes.",
+  "decision_rule": "After all120 cells: focal quality guard requires candidate nominal mean and nominal BKV hits not lower in every focal instance. Quality improves if that guard holds and equal-instance mean gap falls strictly by >1e-12 percentage points. Time improves if the quality guard holds, mean T200 is no greater in any focal instance and equal-instance mean T200 is strictly smaller. Controls guard requires no lower nominal mean or hits in either control. local_confirmed=(quality_improved or time_improved) and controls_guard. Always report per-instance outcomes even if the joint guard fails.",
+  "scope": "New focused validation chosen after screening, not the untriggered confirmation phase of the prior study. Ten fresh paired seeds on four selected I/II instances and two controls. No inference to all I/II, 132 instances, or III. Descriptive reproducibility, not statistical superiority. No automatic production change.",
+  "timing": "Full200s soft search budgets; identical 2s profiling. Setup, compile and independent original-union audit excluded. Trace timestamps are upper bounds after synchronized GPU batches. Overshoots retained; nominal endpoints exclude discoveries first observed after200s.",
+  "certificate_scope": "Each stored final x is audited by an independent original-element union. Earlier nominal trace incumbents were checked by the frozen solver host at discovery; their selections are not separately retained if a later improvement replaces them. Report nominal/final differences explicitly.",
+  "prior_study_modified": false,
+  "automatic_followup_campaign": false
+}

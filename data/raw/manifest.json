@@ -1,0 +1,468 @@
+{
+  "schema_version": 1,
+  "records": 1608,
+  "campaigns": [
+    {
+      "campaign": "benchmark_large",
+      "original_log": "large_reduced_bitset_200_500s_10seeds.jsonl",
+      "original_sha256": "64ccb1f57f6b011420688c85d8347ebaf97268ff716e99a8579538fed70e42e9",
+      "records": 120,
+      "scope": "main"
+    },
+    {
+      "campaign": "benchmark_remaining",
+      "original_log": "sukp_remaining_120_200s_10seeds_v2.jsonl",
+      "original_sha256": "09ab06bb39118d71b88087ffdb8a8138c7af9620573e36d7a6248f885ea4d73b",
+      "records": 1200,
+      "scope": "main"
+    },
+    {
+      "campaign": "temperature_800",
+      "original_log": "confirmacion_dinamica_grandes_20260916/results.jsonl",
+      "original_sha256": "4586449c8355b73d9dca53004aba562d6f3d657103a8561d76575f053c427249",
+      "records": 60,
+      "scope": "temperature"
+    },
+    {
+      "campaign": "screening_108",
+      "original_log": "exploracion_nr12_20260914/results.jsonl",
+      "original_sha256": "1dcccc9c1603a97c8a364e2a0be8d6a915ebe8cd01a9eb8d83191cf0cf616cde",
+      "records": 108,
+      "scope": "exploratory"
+    },
+    {
+      "campaign": "fixed_temperature_120",
+      "original_log": "confirmacion_temperatura_20260915/results.jsonl",
+      "original_sha256": "228808bc132821eba548cbfc2046f9323f33c9e24f01ae57c6e2a1c4902f8d4f",
+      "records": 120,
+      "scope": "exploratory"
+    }
+  ],
+  "chunks": [
+    {
+      "campaign": "benchmark_large",
+      "path": "data/raw/benchmark_large/part-001.jsonl.gz",
+      "records": 61,
+      "sha256": "82649b17df0b6e553a9094edfb1684beea7965d7436baf763943d5634120343a",
+      "uncompressed_sha256": "6563238f35e658ffedcbe18afef74ea3dc49fe34fbddf30cd4753e92c669c638",
+      "bytes": 2627514
+    },
+    {
+      "campaign": "benchmark_large",
+      "path": "data/raw/benchmark_large/part-002.jsonl.gz",
+      "records": 59,
+      "sha256": "40e3e1757678d790978382551207b4dd14f9e2dbb836805d6b6deaf4fb74c47d",
+      "uncompressed_sha256": "eb0fff57784cf71dc4139cf9e1e365f2245381fe6c8cfe1cd688f9ce076183c7",
+      "bytes": 2552276
+    },
+    {
+      "campaign": "benchmark_remaining",
+      "path": "data/raw/benchmark_remaining/part-001.jsonl.gz",
+      "records": 68,
+      "sha256": "80287f92c95a2b2cd742c73e4a3d0383a8e2391ed539d89081665a04d07a3f62",
+      "uncompressed_sha256": "6b161c457a001e22136f574643b905a937c2775c8b1ae5e2ad1eaf16449ae48e",
+      "bytes": 2710629
+    },
+    {
+      "campaign": "benchmark_remaining",
+      "path": "data/raw/benchmark_remaining/part-002.jsonl.gz",
+      "records": 73,
+      "sha256": "f46d22c395f228907def5289dded8178a79cf4b34e2acac705aab0d716fdaf2d",
+      "uncompressed_sha256": "cad52c70fd916edf6da294affcdf46a0997117f9b7bf37bb9caf2953513be7da",
+      "bytes": 2687361
+    },
+    {
+      "campaign": "benchmark_remaining",
+      "path": "data/raw/benchmark_remaining/part-003.jsonl.gz",
+      "records": 74,
+      "sha256": "7df5249f95debb47812bbc61be56c7cc4020ca108054589dc9b84d1dcf34f666",
+      "uncompressed_sha256": "b464531cae76b095def23529bf8fd2e0c7624a9087d4aa0494aa8792651aad93",
+      "bytes": 2684458
+    },
+    {
+      "campaign": "benchmark_remaining",
+      "path": "data/raw/benchmark_remaining/part-004.jsonl.gz",
+      "records": 73,
+      "sha256": "fece8b904c77271214bbadd114d8eeca1b1f24eebaa570e747de2991ef53b5ff",
+      "uncompressed_sha256": "69a128f538dde82398924ec0d8c600aa04241197deee07ac8e75f92c731ba0d3",
+      "bytes": 2736112
+    },
+    {
+      "campaign": "benchmark_remaining",
+      "path": "data/raw/benchmark_remaining/part-005.jsonl.gz",
+      "records": 75,
+      "sha256": "da09f85f0cab865127adcee321abdede2634e07e5bf9da505ce4709a7a72ce4c",
+      "uncompressed_sha256": "d805664d0dcbb72b329364e3fa4b01666ba28b1dcbb59a71948aa751a569d8ad",
+      "bytes": 2695474
+    },
+    {
+      "campaign": "benchmark_remaining",
+      "path": "data/raw/benchmark_remaining/part-006.jsonl.gz",
+      "records": 72,
+      "sha256": "ee0a5220048c4c2946ab57667880b88608f3c3b8c31425b3875d6d0eec271d3c",
+      "uncompressed_sha256": "06f60155fd958bfc85dd0686cf9be7ae11c55c0d90f3a92fe71792025e88a026",
+      "bytes": 2702539
+    },
+    {
+      "campaign": "benchmark_remaining",
+      "path": "data/raw/benchmark_remaining/part-007.jsonl.gz",
+      "records": 73,
+      "sha256": "0f69c0deb1c859832e004e27f33f5d84d3bb4c309f0b2d67aa873a501d292186",
+      "uncompressed_sha256": "99956ab96f5311966307fd4d6ef0edb5355069ca6061cfc886fc9dbb05434a2a",
+      "bytes": 2700725
+    },
+    {
+      "campaign": "benchmark_remaining",
+      "path": "data/raw/benchmark_remaining/part-008.jsonl.gz",
+      "records": 75,
+      "sha256": "4ea94cee9a437cff3f1abc5c9f5b23374aaf08ad989623e32c435caad3b18c55",
+      "uncompressed_sha256": "323b992558f6af8abfea5fca52656d83205ab2e20a668e1cd48c2401059778b5",
+      "bytes": 2708843
+    },
+    {
+      "campaign": "benchmark_remaining",
+      "path": "data/raw/benchmark_remaining/part-009.jsonl.gz",
+      "records": 72,
+      "sha256": "604112090291ae29054a8576231027047d1c58dc87ea51a6f6747813dc833852",
+      "uncompressed_sha256": "073b7a72d683c506c191aed9a799b86decd7158f2f11cfc5a1b31a88775069f4",
+      "bytes": 2711277
+    },
+    {
+      "campaign": "benchmark_remaining",
+      "path": "data/raw/benchmark_remaining/part-010.jsonl.gz",
+      "records": 74,
+      "sha256": "ca6ae54927c82f4288b32b26b46ab1e68ca12a3f7ff9c1f7f0a61cb3d8730ef3",
+      "uncompressed_sha256": "379790c78408c3a47eedcb2247ec7b17ef6b727009b0b4e8ae9c0913cd0a70fe",
+      "bytes": 2685869
+    },
+    {
+      "campaign": "benchmark_remaining",
+      "path": "data/raw/benchmark_remaining/part-011.jsonl.gz",
+      "records": 73,
+      "sha256": "edce4657d690bbb1b3110bfa9fb16d3967027559388eecb60f1278b1843a1deb",
+      "uncompressed_sha256": "b68293ce43f320fbfc9ad4a97e0423114f4ee4762fd5e3b989198c83525b15ec",
+      "bytes": 2711590
+    },
+    {
+      "campaign": "benchmark_remaining",
+      "path": "data/raw/benchmark_remaining/part-012.jsonl.gz",
+      "records": 73,
+      "sha256": "df5a41cae6c2e43f2a6c9cd02555092f7176376c01385e09515f75cc7531f95d",
+      "uncompressed_sha256": "f3bd312fa184cbc3dc85767b7c52084661f6e1ccbb019e9d6fbc028ab88ea03d",
+      "bytes": 2719353
+    },
+    {
+      "campaign": "benchmark_remaining",
+      "path": "data/raw/benchmark_remaining/part-013.jsonl.gz",
+      "records": 75,
+      "sha256": "676863c2738d677fea37b20aeed80a45f7227756664d2a79a6ca0dad74e8b323",
+      "uncompressed_sha256": "0dddd7f53833b87c134859a4207e639aaa3cc849e7afc360ddcfd507c445ed10",
+      "bytes": 2721364
+    },
+    {
+      "campaign": "benchmark_remaining",
+      "path": "data/raw/benchmark_remaining/part-014.jsonl.gz",
+      "records": 72,
+      "sha256": "4cb3f43fa495e8ace81d82d31f9d2a15c55d3c968c53eb62f7249a2f5841e7ba",
+      "uncompressed_sha256": "143608b9046980227ba6bc4ab691822f4945b7f62405bfb726250e7b8d878727",
+      "bytes": 2716961
+    },
+    {
+      "campaign": "benchmark_remaining",
+      "path": "data/raw/benchmark_remaining/part-015.jsonl.gz",
+      "records": 74,
+      "sha256": "07cf078eaded235339a747c0ef9540213c128e0c3b6d593fa922dc2aa9458bb1",
+      "uncompressed_sha256": "89dd61c5fcce7e55e31f5aec383369f2d66682160f0e7931131e04e337aeb370",
+      "bytes": 2706469
+    },
+    {
+      "campaign": "benchmark_remaining",
+      "path": "data/raw/benchmark_remaining/part-016.jsonl.gz",
+      "records": 74,
+      "sha256": "5df09b44210c13d10901cc37e713e464d7b4e284090b50a42263b90984a1db6c",
+      "uncompressed_sha256": "b5ed1a69425c2eb3edbc1580b18fde9180dd644dac85fc7419907cb9fa301dd1",
+      "bytes": 2705065
+    },
+    {
+      "campaign": "benchmark_remaining",
+      "path": "data/raw/benchmark_remaining/part-017.jsonl.gz",
+      "records": 30,
+      "sha256": "8b474eba6e280dc9330e82ab6a1f3df7c826067a584e3ed37ccc7732807d2e38",
+      "uncompressed_sha256": "d723ae71314d8c14017997de2ecc05cdfb9f2ee0554ad8187d77cd8765e6c914",
+      "bytes": 1086682
+    },
+    {
+      "campaign": "temperature_800",
+      "path": "data/raw/temperature_800/part-001.jsonl.gz",
+      "records": 2,
+      "sha256": "c8ed62179514faa5492a8533035a57e0e6223f5c6a7f02640f2d45bd43bd96f7",
+      "uncompressed_sha256": "6973a94aea3f9bcacf4565530759c44f64c2c6e6bd2f37078c037c417fd0e040",
+      "bytes": 1449557
+    },
+    {
+      "campaign": "temperature_800",
+      "path": "data/raw/temperature_800/part-002.jsonl.gz",
+      "records": 2,
+      "sha256": "9b365acba216fc7da9a76563dd7e0bae0a9f4c77388386bea85c898a67b89a56",
+      "uncompressed_sha256": "ca357968eb0e142bd64930a900f413e3dda14b7ccadc948d5745acbdaa8f24bd",
+      "bytes": 1424407
+    },
+    {
+      "campaign": "temperature_800",
+      "path": "data/raw/temperature_800/part-003.jsonl.gz",
+      "records": 2,
+      "sha256": "48081c3df3f33de7319995b509d2303b5fbbf8063ff93139c20cdd4aabd3441c",
+      "uncompressed_sha256": "8741f90b040dc1fa88c5948d17993320181f7b7cfec2af971d65cf823c57ca9e",
+      "bytes": 1478296
+    },
+    {
+      "campaign": "temperature_800",
+      "path": "data/raw/temperature_800/part-004.jsonl.gz",
+      "records": 2,
+      "sha256": "2410a205b62f232599cfad137c87987d1df5fe53b1bae6dff43aae309ec14fad",
+      "uncompressed_sha256": "81f93014ffe08edc894ffbc066a20975935d2355fe442c512d5e5029641bf9a1",
+      "bytes": 1429530
+    },
+    {
+      "campaign": "temperature_800",
+      "path": "data/raw/temperature_800/part-005.jsonl.gz",
+      "records": 2,
+      "sha256": "9e481d8bde3d796fd03b707c9f3f6aa6ef6080dbe4179ce96c9d37a543cce9ff",
+      "uncompressed_sha256": "546a9b69068890174a271d6d00c2285e216d586efcea91ccab5a1371a9797fb5",
+      "bytes": 1495570
+    },
+    {
+      "campaign": "temperature_800",
+      "path": "data/raw/temperature_800/part-006.jsonl.gz",
+      "records": 2,
+      "sha256": "8f0e3ce34489d9cdad75683ad6bfb75bd470184e89c7f81f8407ea253269779b",
+      "uncompressed_sha256": "051a421f1ba3587af2de9da6f0c3a7e90bc8e2ac8d78f5006ae9e304eb382f44",
+      "bytes": 1456860
+    },
+    {
+      "campaign": "temperature_800",
+      "path": "data/raw/temperature_800/part-007.jsonl.gz",
+      "records": 2,
+      "sha256": "f19ef52c77158a358609c1559c9e0bc04f88857849896f9ed2d4042a1b603ca2",
+      "uncompressed_sha256": "cf14f375d055c8622efce69387ed61e831afb7552c5fa446f54fd8226850d8d4",
+      "bytes": 1449014
+    },
+    {
+      "campaign": "temperature_800",
+      "path": "data/raw/temperature_800/part-008.jsonl.gz",
+      "records": 2,
+      "sha256": "27fa244394acaaf02c555665a39c7f03a20f11b652e052a996a04d6577083943",
+      "uncompressed_sha256": "d63e918de3e6e0f17e156432aace152d2cb7d418396020d71a6fda75ef6a00f7",
+      "bytes": 1434502
+    },
+    {
+      "campaign": "temperature_800",
+      "path": "data/raw/temperature_800/part-009.jsonl.gz",
+      "records": 2,
+      "sha256": "c67a5de22be0c8dca64c3c8862c794796f0b158c63ffaa0d3f71aff6ee813b78",
+      "uncompressed_sha256": "89cef3fb5368535c80aabef74ec24ea194a4e6a9d237dba8f0136409ef0a7baf",
+      "bytes": 1471489
+    },
+    {
+      "campaign": "temperature_800",
+      "path": "data/raw/temperature_800/part-010.jsonl.gz",
+      "records": 2,
+      "sha256": "dcc14a6c63398f11d30054d55e3a5e19f6d7423dbf57352140533d640e528308",
+      "uncompressed_sha256": "2f825c622691a6eac027c526d7fe130b42d8d4b7816ba44b8eb6aa2d2d8ef1a2",
+      "bytes": 1437693
+    },
+    {
+      "campaign": "temperature_800",
+      "path": "data/raw/temperature_800/part-011.jsonl.gz",
+      "records": 2,
+      "sha256": "ea86af903b007b8251b1d15b74ec4b330101ad103403bf144ba5868be8ac3f64",
+      "uncompressed_sha256": "75dd5cf71405e6bbdd8ef810b6cd63c8893eabb7614ef68b606d318c5fb41a63",
+      "bytes": 1498357
+    },
+    {
+      "campaign": "temperature_800",
+      "path": "data/raw/temperature_800/part-012.jsonl.gz",
+      "records": 2,
+      "sha256": "89f18f9e0350ab39c29aa8c9aef5354a217979b0acadd00d49cc677c5acfa4c2",
+      "uncompressed_sha256": "5c5cfd6cae505e71f6cdc27bd268e8fa91632275b6fb1e933e34595039d2863f",
+      "bytes": 1468807
+    },
+    {
+      "campaign": "temperature_800",
+      "path": "data/raw/temperature_800/part-013.jsonl.gz",
+      "records": 2,
+      "sha256": "5de6f3cbcf9969ab4cf81d8413098fefd16d20736be7ed43ddb395b577ff4768",
+      "uncompressed_sha256": "3c9492ede79954a82f043b6ce319b7965a96190b590a17aed0512e2cea894227",
+      "bytes": 1435190
+    },
+    {
+      "campaign": "temperature_800",
+      "path": "data/raw/temperature_800/part-014.jsonl.gz",
+      "records": 2,
+      "sha256": "a49bcd1584e06c28339842e020c6701c755c2521b4b0bdc68e1416d7c25986a9",
+      "uncompressed_sha256": "084ae08cfa71d01cb3924e64c1ab19bc71b8bd3ce584b409794b843145758eca",
+      "bytes": 1494564
+    },
+    {
+      "campaign": "temperature_800",
+      "path": "data/raw/temperature_800/part-015.jsonl.gz",
+      "records": 2,
+      "sha256": "b23182e6fdb28b660cab17a1cdd9ecc7887ed11288795716054849d8b827792c",
+      "uncompressed_sha256": "4f140a0d0dca0c6c250a876aab9e9515e0e5e27113536b9886d6ad6b635e3617",
+      "bytes": 1454498
+    },
+    {
+      "campaign": "temperature_800",
+      "path": "data/raw/temperature_800/part-016.jsonl.gz",
+      "records": 2,
+      "sha256": "ea14a9144747125dd54bd708731caae84b44c29fecca87831a357c191fc092d6",
+      "uncompressed_sha256": "94ef13a3e530be5e5b07baa3deea12ed9f7da997dbfac1243a2103571f22a941",
+      "bytes": 1428075
+    },
+    {
+      "campaign": "temperature_800",
+      "path": "data/raw/temperature_800/part-017.jsonl.gz",
+      "records": 2,
+      "sha256": "48ef17b4ed441cacd9351d7d3f7d99e53eee93387c23a60b32211b55c97562f1",
+      "uncompressed_sha256": "35bba1923245d8f33ad9091995a0c46891c0aca9f928f91eb9301899fed5f41b",
+      "bytes": 1476342
+    },
+    {
+      "campaign": "temperature_800",
+      "path": "data/raw/temperature_800/part-018.jsonl.gz",
+      "records": 2,
+      "sha256": "bbeaa53375479146fc6ec3b4e5bae03ff925b0a740c99667269fae7aeac3959d",
+      "uncompressed_sha256": "25fddc64bedd5b772e007506f59eb8c0dc16f4216a3de6c3b8ba2aa8aa053610",
+      "bytes": 1451794
+    },
+    {
+      "campaign": "temperature_800",
+      "path": "data/raw/temperature_800/part-019.jsonl.gz",
+      "records": 2,
+      "sha256": "7caae24992f87a58a3456ccd91d7920415f5b1f17b7079d036dc847175113b5d",
+      "uncompressed_sha256": "a188e1a33ee81fa93535da67666ea356d8edda172b80d6801cbc62732f8b57af",
+      "bytes": 1452014
+    },
+    {
+      "campaign": "temperature_800",
+      "path": "data/raw/temperature_800/part-020.jsonl.gz",
+      "records": 2,
+      "sha256": "e34b5171969b355f5fd43fb008ee899df2824df96cdc6dc80fdf7c60018a1ff4",
+      "uncompressed_sha256": "9b1e7d615a3f304dc57dcb82b6a440bb207b1cfeba4d78185c4394059bdf41cf",
+      "bytes": 1423056
+    },
+    {
+      "campaign": "temperature_800",
+      "path": "data/raw/temperature_800/part-021.jsonl.gz",
+      "records": 2,
+      "sha256": "2cc525b06f803551788ad6fc77efae13cec68375507ce345e498c68bef640e49",
+      "uncompressed_sha256": "ce2b2e0ad2e9d55e761237260d922e4a157323d83ff9ea0e168f7f781b961ca6",
+      "bytes": 1517803
+    },
+    {
+      "campaign": "temperature_800",
+      "path": "data/raw/temperature_800/part-022.jsonl.gz",
+      "records": 2,
+      "sha256": "ba2d26bf0d14697d85a5cfe5182b5f668226e2667c706645a79fdfb28b533f66",
+      "uncompressed_sha256": "b11b54f7f5b6f91c662fdb32fba43e09f5e72d3d1b6aba39d9cac1e64cda3512",
+      "bytes": 1433540
+    },
+    {
+      "campaign": "temperature_800",
+      "path": "data/raw/temperature_800/part-023.jsonl.gz",
+      "records": 2,
+      "sha256": "2caae1738c6d79a5d1f7257d7954600b98071415de2bf34b9e21972da7f794be",
+      "uncompressed_sha256": "08a1fa7ebdc858844dd4dd856d44f5f669d6d6307a0fee792bb148eae1052425",
+      "bytes": 1499934
+    },
+    {
+      "campaign": "temperature_800",
+      "path": "data/raw/temperature_800/part-024.jsonl.gz",
+      "records": 2,
+      "sha256": "8f3a14606d10f2d93e706621aaba51c8ce2f669b11a4c88147b82e5fe4fe16d8",
+      "uncompressed_sha256": "a9ef19b870b5c7aa637d1ea7910325f482934f25d01fb83fee1453c256261888",
+      "bytes": 1461582
+    },
+    {
+      "campaign": "temperature_800",
+      "path": "data/raw/temperature_800/part-025.jsonl.gz",
+      "records": 2,
+      "sha256": "3b2665750b4a8ff426420faaf25600071ca39df86abe00cbfcad148caee28e2e",
+      "uncompressed_sha256": "fd3bb08cb39b69531b5d63a2698755d2059415be042328e18e088091afa1c735",
+      "bytes": 1492316
+    },
+    {
+      "campaign": "temperature_800",
+      "path": "data/raw/temperature_800/part-026.jsonl.gz",
+      "records": 2,
+      "sha256": "5f96ab161839b3b6eb6826b022287ba93a33d0c15588a4088426cfcefee2d68e",
+      "uncompressed_sha256": "806fee5842e02b9571a1209b31e042a4f247a69243efe7da38cde7baa9f818df",
+      "bytes": 1426440
+    },
+    {
+      "campaign": "temperature_800",
+      "path": "data/raw/temperature_800/part-027.jsonl.gz",
+      "records": 2,
+      "sha256": "043dd4c9f528ac05fb8e535beacfd96b2a02684315e82293182f672d4f92e408",
+      "uncompressed_sha256": "1ea8b5615295ac5a7dcd15b09ff8a954a6fe997d0d065db58d2726e17d54ccef",
+      "bytes": 1451180
+    },
+    {
+      "campaign": "temperature_800",
+      "path": "data/raw/temperature_800/part-028.jsonl.gz",
+      "records": 2,
+      "sha256": "827caa2edfb4fa11c6e6117b5a67268a3cf847dd43f591866c6b8435c9f10a11",
+      "uncompressed_sha256": "f8a5e84b456074fb1d0add6a5f9a94f1a128d0ab6bb3f6757f72813847f71dd8",
+      "bytes": 1426835
+    },
+    {
+      "campaign": "temperature_800",
+      "path": "data/raw/temperature_800/part-029.jsonl.gz",
+      "records": 2,
+      "sha256": "a3ea6640d939049adce3a5075a5e0af3729386ab1d782c74ae0a96ecd5ef4906",
+      "uncompressed_sha256": "3906f2884375723f10223a2e5d89c872aa9fd5d4c5d8f0538ac4f0eb6016f471",
+      "bytes": 1482834
+    },
+    {
+      "campaign": "temperature_800",
+      "path": "data/raw/temperature_800/part-030.jsonl.gz",
+      "records": 2,
+      "sha256": "76328e44dc52782dddbdbc171bd5bae2f00f48735ed246d468856b23d97f2ec4",
+      "uncompressed_sha256": "4aec6a3dc9fc3b9e04c3af45e99109603b1cdfb16a884a909d981cf5cd29c9c1",
+      "bytes": 1454606
+    },
+    {
+      "campaign": "screening_108",
+      "path": "data/raw/screening_108/part-001.jsonl.gz",
+      "records": 71,
+      "sha256": "404b4ed3e8f1a706316064f63261ede4ee7736668c5ad0e9a86118287c823013",
+      "uncompressed_sha256": "4a76c76b6cf812e14ed84dd18b40e43cc643f4697ed2f8ee3598e2911459670f",
+      "bytes": 2749522
+    },
+    {
+      "campaign": "screening_108",
+      "path": "data/raw/screening_108/part-002.jsonl.gz",
+      "records": 37,
+      "sha256": "b4eeb36077ff4690e3cb540084c0b3fa006ae12e2bc43d3d23351575f66929e4",
+      "uncompressed_sha256": "2d21520d43dbd613c972b430d95fe3ed35259b7a952f6678686013d7847ba8e9",
+      "bytes": 1439651
+    },
+    {
+      "campaign": "fixed_temperature_120",
+      "path": "data/raw/fixed_temperature_120/part-001.jsonl.gz",
+      "records": 71,
+      "sha256": "a4361d90b364c70640bdcb726591134119c349ae38fde4d5aba407facfbf55ec",
+      "uncompressed_sha256": "e924d1790361ca33ca68abbf8042f3d574b86c8b22de90eae15fd514c0b5bf2b",
+      "bytes": 2722945
+    },
+    {
+      "campaign": "fixed_temperature_120",
+      "path": "data/raw/fixed_temperature_120/part-002.jsonl.gz",
+      "records": 49,
+      "sha256": "2f2119d4d264d3e78c110f815800c54cb07e0d83f699d817f004772e1fba3a60",
+      "uncompressed_sha256": "4210fed5cc072dfdfb53e3e0036b32719ad19f40ba7a452febee34843a165b0e",
+      "bytes": 1873531
+    }
+  ],
+  "transformation": "Original numerical values, traces, diagnostics and selections retained; only absolute local paths normalized and JSON whitespace compacted. Original log and line hashes bind provenance. No solver source code is included."
+}

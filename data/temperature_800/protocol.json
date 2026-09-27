@@ -1,0 +1,556 @@
+{
+  "schema_version": 1,
+  "study": "SUKP-large-dynamic-vs-fixed-800s-10seeds-20260916",
+  "created_at_utc": "2026-09-16T11:47:55.265012+00:00",
+  "runner_sha256": "2966ea9dfacfd46d1267dc223e9be489830e948477fc93ceb486c73a287a9790",
+  "sources_sha256": {
+    "build_dynamic_temperature.py": "55e1fd96546bdc310f9e338ee4aeb1e2ce5d32fe3204b00707e99e7594cb44de",
+    "build_reduced_bitset_variant.py": "7379b9c38c90da802f56bbe6b317ab9292fdf91ae64b649c9a91b913b4696d85",
+    "cuda_backend.py": "89010eefe2ec05aee2aa65a3aef26873210c9778d9b4adf09f6da1702e529a13",
+    "sukp_gpu_bitset.py": "c4a6afee3c6de11b125be65c0a6f98fadd29561fe4b18c3a1b5968b37ff24295",
+    "sukp_gpu_dynamic_temperature.py": "00bb71e3f797a2b00f25996269e69cc583f2bc957fd137240ff4d6833ec8d233",
+    "sukp_gpu_large.py": "dfad7ef341d02c60e6736ae6d20bc7ab0f8a5d71b9ce34dab5ec812a63f01bc9",
+    "sukp_gpu_profiled.py": "8ac9f16bd98e399f8c9a9e9abe57da8d1cadd59d73d2b877f587c40a6d8831ed",
+    "sukp_gpu_reduced.py": "65e502522b2382e3eab9eded4684b31f0511433da5c209ebdcd412da28bb4f5b",
+    "sukp_gpu_reduced_bitset.py": "148ce828f48d1638adb2b5f67cee930ca955e356337c7f58e1774a9f8cca9c18",
+    "sukp_gpu_reduced_bitset_counter64.py": "1ae539056a410d4432c245bef73c4c44100efe6d131b4217008041f81fc73955",
+    "sukp_gpu_weighted.py": "76530e0aebabd75461879843a976d1491a6d292cedd8a95544ce05c70278bbe0",
+    "sukp_io_large.py": "5b53af19ac718cbd5e05f86afed52dc05bb551a62b11b9dba11e092f17dacda4",
+    "sukp_kernel_large_dynamic_temperature.cu": "257d7475ec86de1f65292108b3a9e5d50dbad08524ad1dff4663ee00b560a605",
+    "sukp_kernel_large_reduced.cu": "e7228766af4f081eb0263e8fa1be64bbfab4dcfb22be4286b5cd723862baadc4",
+    "sukp_kernel_large_reduced_bitset.cu": "69beec47c32cabe4550ee4cfe00c73896575bc6f0958632e642df2d9bcb443ac",
+    "sukp_temperature_metrics.py": "1969c75436f61b1c52eb4c0178f346efae6699e5ffc83e7522be59cfe5c3a298",
+    "temperature_governor.py": "7e38842e65da46e62763c5abf6519e4e44dd49e4a36131a617948d9dba6125f8",
+    "validate_results.py": "4b37199a61b2f309928f7203d254697868bc0d85b222c1c8bb3f0f7f5ac4bc74",
+    "DEPENDENCIES.json": "f738a332b3a8bf3f40ee5ea7eac11f48561406c17c5854fcd8638b5d8d99307c",
+    "sukp_dynamic_metrics.py": "7113910e9c791edbc8c3cb912094ef6d9fdcc545fd7d074a795b59eb8946f5e7",
+    "sukp_dynamic_large_metrics.py": "48ad6a5e74e49f29c8b1326a9ebf653e0f63a13291973827e037fb2b58e5f090"
+  },
+  "parent_artifacts_sha256": {
+    "exploracion_temperatura_dinamica_20260915/ANALISIS_FINAL_DINAMICA.json": "4cc2a4b4409c14b17cdf9f42f10055204127627c69067c4ab8e27a64531be606",
+    "exploracion_temperatura_dinamica_20260915/ANALISIS_FINAL_DINAMICA.md": "c61edcb7f258e1730c0e7e5e7121584d66bdf9188091ae2b62110994c531fd1e",
+    "exploracion_temperatura_dinamica_20260915/SENSIBILIDAD_POST_CONTROLADOR.json": "77db732bca01641381fd513d24513ff84eaee2fddde4f0a1ab46b473d9e98e85",
+    "exploracion_temperatura_dinamica_20260915/SENSIBILIDAD_POST_CONTROLADOR.md": "c4fa8a32d07216d2c32529c9f9b07b38599281daf0718d034fd8cd276e1469e6",
+    "exploracion_temperatura_dinamica_20260915/audit_final.json": "42d9bb3628b0ac087bcce23c23b355d49f4ac581fd9756be64b89e5e41f9f82e",
+    "exploracion_temperatura_dinamica_20260915/auditoria_independiente_final.json": "7748497b793525f2ab67279d56c4be62538233d68cf39aab2ff32e326b9be9e5",
+    "exploracion_temperatura_dinamica_20260915/protocol.json": "52f908528e36113e040bc80971b8620c8d26778b371a5776f48540d95cdc6619",
+    "exploracion_temperatura_dinamica_20260915/protocol_digest.json": "1e7791e8ac51c377cd587a582d23003af81e0a6e4c45700b899294eebfc81141",
+    "exploracion_temperatura_dinamica_20260915/results.jsonl": "4d638ef2049a1f2a788f71a6b3ed526247287793d2e634150a2475611737a18b",
+    "exploracion_temperatura_dinamica_20260915/selection.json": "59c12c4828ae224b3f9d73bae5468c26ba8a32cfcc3e34bac6bcd06e8116e3be",
+    "exploracion_temperatura_dinamica_20260915/state.json": "83deb99a2ea8013a1592264735f8f6525c67bb92271d14bbd7b1112b5e88a823",
+    "exploracion_temperatura_dinamica_20260915/summary.json": "dd4337a6970d9bbabcd3ee20647ae902b0a526c0927f8aa4dd2a8af468429499"
+  },
+  "cohort_selection_sha256": "726a2472ecb8e30b955e8a3100a99edbdf00a1779744a0fb11db30a6ba648f15",
+  "gpu_validation_sha256": "e31f8cf3cce88e003b5d9a524d7e037bc580cc5511c912ffc26e701079f28ec8",
+  "controller_validation_sha256": "72ea6041903060286a1f11cd1c3b47fe28a44196f7807adb9f7343e54640eb33",
+  "instances": [
+    {
+      "instance_uid": "SUKP_Set_III:sukp_4850_5000_0.15_0.85",
+      "instance": "sukp_4850_5000_0.15_0.85",
+      "dataset_id": "SUKP_Set_III",
+      "cohort": "unstable",
+      "reference_best": 8226,
+      "items": 4850,
+      "elements": 5000,
+      "capacity": 1164294,
+      "input_relative_path": "instances_set3/sukp_4850_5000_0.15_0.85.txt",
+      "input_sha256": "0b8f34bfdf9cb5f3e645bd6e420f4b18adbd89e9f82d0f5b0ceefe58e400bba7"
+    },
+    {
+      "instance_uid": "SUKP_Set_III:sukp_5000_4850_0.10_0.75",
+      "instance": "sukp_5000_4850_0.10_0.75",
+      "dataset_id": "SUKP_Set_III",
+      "cohort": "unstable",
+      "reference_best": 9207,
+      "items": 5000,
+      "elements": 4850,
+      "capacity": 1016040,
+      "input_relative_path": "instances_set3/sukp_5000_4850_0.10_0.75.txt",
+      "input_sha256": "20f5d04cdbdcfe3628ae161fa5a697846c539186f84014f5fa5fc6d40d30f6ff"
+    },
+    {
+      "instance_uid": "SUKP_Set_III:sukp_3000_3000_0.15_0.85",
+      "instance": "sukp_3000_3000_0.15_0.85",
+      "dataset_id": "SUKP_Set_III",
+      "cohort": "stable_slow",
+      "reference_best": 8064,
+      "items": 3000,
+      "elements": 3000,
+      "capacity": 697662,
+      "input_relative_path": "instances_set3/sukp_3000_3000_0.15_0.85.txt",
+      "input_sha256": "da45bfec9a9d0fbe280cd95845a8864fda27c76ae089abe40df3150b6c7a0d0a"
+    }
+  ],
+  "configs": [
+    {
+      "id": "fixed_003",
+      "policy": "fixed_003",
+      "blocks": 128,
+      "stagnation": 300,
+      "restart_mode": 0,
+      "profile_interval_seconds": 2.0,
+      "window_seconds": 10.0
+    },
+    {
+      "id": "reactive_all",
+      "policy": "reactive_all",
+      "blocks": 128,
+      "stagnation": 300,
+      "restart_mode": 0,
+      "profile_interval_seconds": 2.0,
+      "window_seconds": 10.0
+    }
+  ],
+  "seeds": [
+    2026091801,
+    2026091802,
+    2026091803,
+    2026091804,
+    2026091805,
+    2026091806,
+    2026091807,
+    2026091808,
+    2026091809,
+    2026091810
+  ],
+  "cells": [
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_4850_5000_0.15_0.85",
+      "seed": 2026091801,
+      "config_id": "reactive_all",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_4850_5000_0.15_0.85",
+      "seed": 2026091801,
+      "config_id": "fixed_003",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_5000_4850_0.10_0.75",
+      "seed": 2026091801,
+      "config_id": "reactive_all",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_5000_4850_0.10_0.75",
+      "seed": 2026091801,
+      "config_id": "fixed_003",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_3000_3000_0.15_0.85",
+      "seed": 2026091801,
+      "config_id": "fixed_003",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_3000_3000_0.15_0.85",
+      "seed": 2026091801,
+      "config_id": "reactive_all",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_5000_4850_0.10_0.75",
+      "seed": 2026091802,
+      "config_id": "fixed_003",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_5000_4850_0.10_0.75",
+      "seed": 2026091802,
+      "config_id": "reactive_all",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_3000_3000_0.15_0.85",
+      "seed": 2026091802,
+      "config_id": "fixed_003",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_3000_3000_0.15_0.85",
+      "seed": 2026091802,
+      "config_id": "reactive_all",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_4850_5000_0.15_0.85",
+      "seed": 2026091802,
+      "config_id": "reactive_all",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_4850_5000_0.15_0.85",
+      "seed": 2026091802,
+      "config_id": "fixed_003",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_4850_5000_0.15_0.85",
+      "seed": 2026091803,
+      "config_id": "fixed_003",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_4850_5000_0.15_0.85",
+      "seed": 2026091803,
+      "config_id": "reactive_all",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_5000_4850_0.10_0.75",
+      "seed": 2026091803,
+      "config_id": "reactive_all",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_5000_4850_0.10_0.75",
+      "seed": 2026091803,
+      "config_id": "fixed_003",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_3000_3000_0.15_0.85",
+      "seed": 2026091803,
+      "config_id": "reactive_all",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_3000_3000_0.15_0.85",
+      "seed": 2026091803,
+      "config_id": "fixed_003",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_5000_4850_0.10_0.75",
+      "seed": 2026091804,
+      "config_id": "fixed_003",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_5000_4850_0.10_0.75",
+      "seed": 2026091804,
+      "config_id": "reactive_all",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_3000_3000_0.15_0.85",
+      "seed": 2026091804,
+      "config_id": "reactive_all",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_3000_3000_0.15_0.85",
+      "seed": 2026091804,
+      "config_id": "fixed_003",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_4850_5000_0.15_0.85",
+      "seed": 2026091804,
+      "config_id": "reactive_all",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_4850_5000_0.15_0.85",
+      "seed": 2026091804,
+      "config_id": "fixed_003",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_5000_4850_0.10_0.75",
+      "seed": 2026091805,
+      "config_id": "fixed_003",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_5000_4850_0.10_0.75",
+      "seed": 2026091805,
+      "config_id": "reactive_all",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_3000_3000_0.15_0.85",
+      "seed": 2026091805,
+      "config_id": "reactive_all",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_3000_3000_0.15_0.85",
+      "seed": 2026091805,
+      "config_id": "fixed_003",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_4850_5000_0.15_0.85",
+      "seed": 2026091805,
+      "config_id": "reactive_all",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_4850_5000_0.15_0.85",
+      "seed": 2026091805,
+      "config_id": "fixed_003",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_5000_4850_0.10_0.75",
+      "seed": 2026091806,
+      "config_id": "reactive_all",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_5000_4850_0.10_0.75",
+      "seed": 2026091806,
+      "config_id": "fixed_003",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_3000_3000_0.15_0.85",
+      "seed": 2026091806,
+      "config_id": "fixed_003",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_3000_3000_0.15_0.85",
+      "seed": 2026091806,
+      "config_id": "reactive_all",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_4850_5000_0.15_0.85",
+      "seed": 2026091806,
+      "config_id": "fixed_003",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_4850_5000_0.15_0.85",
+      "seed": 2026091806,
+      "config_id": "reactive_all",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_4850_5000_0.15_0.85",
+      "seed": 2026091807,
+      "config_id": "reactive_all",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_4850_5000_0.15_0.85",
+      "seed": 2026091807,
+      "config_id": "fixed_003",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_5000_4850_0.10_0.75",
+      "seed": 2026091807,
+      "config_id": "reactive_all",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_5000_4850_0.10_0.75",
+      "seed": 2026091807,
+      "config_id": "fixed_003",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_3000_3000_0.15_0.85",
+      "seed": 2026091807,
+      "config_id": "fixed_003",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_3000_3000_0.15_0.85",
+      "seed": 2026091807,
+      "config_id": "reactive_all",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_5000_4850_0.10_0.75",
+      "seed": 2026091808,
+      "config_id": "fixed_003",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_5000_4850_0.10_0.75",
+      "seed": 2026091808,
+      "config_id": "reactive_all",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_3000_3000_0.15_0.85",
+      "seed": 2026091808,
+      "config_id": "reactive_all",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_3000_3000_0.15_0.85",
+      "seed": 2026091808,
+      "config_id": "fixed_003",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_4850_5000_0.15_0.85",
+      "seed": 2026091808,
+      "config_id": "fixed_003",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_4850_5000_0.15_0.85",
+      "seed": 2026091808,
+      "config_id": "reactive_all",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_3000_3000_0.15_0.85",
+      "seed": 2026091809,
+      "config_id": "reactive_all",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_3000_3000_0.15_0.85",
+      "seed": 2026091809,
+      "config_id": "fixed_003",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_5000_4850_0.10_0.75",
+      "seed": 2026091809,
+      "config_id": "fixed_003",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_5000_4850_0.10_0.75",
+      "seed": 2026091809,
+      "config_id": "reactive_all",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_4850_5000_0.15_0.85",
+      "seed": 2026091809,
+      "config_id": "fixed_003",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_4850_5000_0.15_0.85",
+      "seed": 2026091809,
+      "config_id": "reactive_all",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_5000_4850_0.10_0.75",
+      "seed": 2026091810,
+      "config_id": "reactive_all",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_5000_4850_0.10_0.75",
+      "seed": 2026091810,
+      "config_id": "fixed_003",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_3000_3000_0.15_0.85",
+      "seed": 2026091810,
+      "config_id": "fixed_003",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_3000_3000_0.15_0.85",
+      "seed": 2026091810,
+      "config_id": "reactive_all",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_4850_5000_0.15_0.85",
+      "seed": 2026091810,
+      "config_id": "fixed_003",
+      "seconds": 800
+    },
+    {
+      "phase": "confirmation",
+      "instance_uid": "SUKP_Set_III:sukp_4850_5000_0.15_0.85",
+      "seed": 2026091810,
+      "config_id": "reactive_all",
+      "seconds": 800
+    }
+  ],
+  "planned_runs": 60,
+  "search_seconds": 48000,
+  "cohorts": [
+    "unstable",
+    "stable_slow"
+  ],
+  "budget_seconds": 800,
+  "deadline_seconds": 800,
+  "endpoint": "Last logged incumbent at or before800s; T800 clips first observed BKV at800 and assigns800 to every miss/late hit. Final soft-deadline solution reported separately.",
+  "policy_rule": "All policies use the same instrumented kernel. Reactive trajectories start at .03; observations every2s track strict own-best improvement across restarts. After at least10s of inactivity and10s residence, request alternating .03/.06. Apply only at next construction entry and keep T constant for that construction. Pending requests persist until observed acknowledgement; application acknowledgement resets residence and inactivity. Improvement resets inactivity but never directly cools. Anchor policy keeps first half permanently .03.",
+  "timing": "Search clock includes common profiling and policy control; setup, compilation and final independent audit excluded. Application and improvement timestamps are observed at sampling boundaries, not exact GPU event times.",
+  "comparison": "Common new seed in adjacent policy pairs; shuffled instance order per seed; policy-first order counterbalanced5/5 in each instance using scheduling RNG2026091800. Sixty full-budget searches, including after BKV.",
+  "objective": "Compare fixed .03 and full dynamics at800s on three selected large cases; report aggregate improvement and any per-instance regression separately.",
+  "guard": "No lower nominal mean or hit count on any selected instance; descriptive quality/time evidence, not universal dominance or automatic production replacement.",
+  "limitations": "Cases deliberately selected after exploration. Fresh seeds address repetition, not representativeness. Current800s cannot be mixed with earlier200/500s evidence as one equal-budget sample.",
+  "runtime_validation": "Identical parent host/kernel/governor sources already tested and audited180 times. New CPU validation covers800s endpoint and storage. Each production result independently union-checked before commit; no extra GPU preflight searches.",
+  "automatic_production_change": false,
+  "automatic_followup_campaign": false
+}

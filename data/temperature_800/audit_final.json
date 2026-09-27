@@ -1,0 +1,9 @@
+{
+  "all_valid": true,
+  "runs": 60,
+  "unique_cells": 60,
+  "results_sha256": "4586449c8355b73d9dca53004aba562d6f3d657103a8561d76575f053c427249",
+  "protocol_sha256": "cba36a87ebbed95a39dc30c43743e82635bddbbbce2ca61cf791a788464419ce",
+  "certificate_scope": "Independent original-element union rebuilt before every durable append",
+  "completed_at_utc": "2026-09-24T17:47:27.183101+00:00"
+}

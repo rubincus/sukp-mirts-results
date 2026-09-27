@@ -1,0 +1,90 @@
+{
+  "created_at_utc": "2026-09-09T20:44:08.573883+00:00",
+  "passed": true,
+  "gpu_executed": false,
+  "cuda_context_created": false,
+  "source_sha256": {
+    "sukp_gpu_reduced_bitset.py": "148ce828f48d1638adb2b5f67cee930ca955e356337c7f58e1774a9f8cca9c18",
+    "sukp_kernel_large_reduced_bitset.cu": "69beec47c32cabe4550ee4cfe00c73896575bc6f0958632e642df2d9bcb443ac",
+    "build_reduced_bitset_variant.py": "7379b9c38c90da802f56bbe6b317ab9292fdf91ae64b649c9a91b913b4696d85",
+    "test_sukp_gpu_reduced_bitset.py": "5317e99765e9df80a75fe0f663f57d0a271683f61b6eee3d8f812635e752bb62",
+    "sukp_gpu_reduced.py": "65e502522b2382e3eab9eded4684b31f0511433da5c209ebdcd412da28bb4f5b",
+    "sukp_kernel_large_reduced.cu": "e7228766af4f081eb0263e8fa1be64bbfab4dcfb22be4286b5cd723862baadc4",
+    "sukp_gpu_bitset.py": "c4a6afee3c6de11b125be65c0a6f98fadd29561fe4b18c3a1b5968b37ff24295",
+    "sukp_gpu_profiled.py": "8ac9f16bd98e399f8c9a9e9abe57da8d1cadd59d73d2b877f587c40a6d8831ed",
+    "sukp_gpu_weighted.py": "76530e0aebabd75461879843a976d1491a6d292cedd8a95544ce05c70278bbe0",
+    "sukp_gpu_large.py": "dfad7ef341d02c60e6736ae6d20bc7ab0f8a5d71b9ce34dab5ec812a63f01bc9",
+    "sukp_io_large.py": "5b53af19ac718cbd5e05f86afed52dc05bb551a62b11b9dba11e092f17dacda4",
+    "cuda_backend.py": "89010eefe2ec05aee2aa65a3aef26873210c9778d9b4adf09f6da1702e529a13",
+    "test_sukp_gpu_reduced.py": "55322d9b265e61670e698e8b7ab77b93aae44fd25b27be84005b6f806baa1a08",
+    "test_sukp_gpu_reduced_gpu.py": "6d6ba6f404fd03c5ad522e5545d862c107e592c23b7f6822b42c2c8dbf50a27e",
+    "test_sukp_gpu_reduced_bitset_gpu.py": "8a7d1f745300ac14b72df924d1a4d475c176b837984aea6ce5205e7fcab93114"
+  },
+  "cpu_helper_build": {
+    "command": [
+      "work\\toolchain\\zig-x86_64-windows-0.16.0\\zig.exe",
+      "c++",
+      "-O2",
+      "-std=c++14",
+      "-shared",
+      "work\\reduced_bitset_cpu_checks\\reduced_helpers.cpp",
+      "-o",
+      "work\\reduced_bitset_cpu_checks\\reduced_helpers.dll"
+    ],
+    "source_sha256": "b5368fa12619eaa12bb6245e916782011d960c066b7d08ef1868061932d28fd2",
+    "binary_sha256": "5a74c4d6057864e266000752034139108df452b06f277856d0db9562ac342e90",
+    "scope": "Actual device helper bodies compiled as ordinary CPU C++; no CUDA initialization",
+    "compiler_log": {
+      "path": "work\\reduced_bitset_cpu_checks\\helper_compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tail": ""
+    }
+  },
+  "cpu_mask_build": {
+    "command": [
+      "work\\toolchain\\zig-x86_64-windows-0.16.0\\zig.exe",
+      "c++",
+      "-O2",
+      "-std=c++14",
+      "-shared",
+      "work\\reduced_bitset_cpu_checks\\reduced_bitset_masks.cpp",
+      "-o",
+      "work\\reduced_bitset_cpu_checks\\reduced_bitset_masks.dll"
+    ],
+    "source_sha256": "efac42786000505ad9c913817bb7c583bcc74589b2314f2ca3573b153ac4d1b6",
+    "compiler_log": {
+      "path": "work\\reduced_bitset_cpu_checks\\mask_compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tail": ""
+    },
+    "binary_sha256": "1f0f19b8b2be218fac233a7351ad6aaaa558c95ed99c06bf86372ded12eb3ff2"
+  },
+  "tests_run": 4,
+  "states_checked": 239,
+  "marginals_checked": 130632,
+  "top_lists_checked": 478,
+  "moves_reconstructed": 4196,
+  "poisoned_padding_states": 228,
+  "failures": [],
+  "errors": [],
+  "nvrtc_compile_only": {
+    "passed": true,
+    "driver_loaded": false,
+    "gpu_executed": false,
+    "options": [
+      "--gpu-architecture=compute_120",
+      "--std=c++14"
+    ],
+    "ptx_bytes": 130686,
+    "ptx_sha256": "ab41efd4619b19040806b15e70d1e8dc5325e5dbefede7b7ce3a3c8207720785",
+    "compiler_log": {
+      "path": "work\\reduced_bitset_cpu_checks\\nvrtc_compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tail": ""
+    }
+  },
+  "elapsed_seconds": 4.11157049999747
+}

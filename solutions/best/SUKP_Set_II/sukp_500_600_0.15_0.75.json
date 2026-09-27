@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "certificate_id": "benchmark_remaining/SUKP_Set_II:sukp_500_600_0.15_0.75/fixed_003/33",
+  "campaign": "benchmark_remaining",
+  "scope": "main",
+  "instance_uid": "SUKP_Set_II:sukp_500_600_0.15_0.75",
+  "instance_sha256": "66e8d4c2b262391d5f2614f7aebcb7b0244d73385fce64749e9bdf52ed80df89",
+  "seed": 33,
+  "configuration": "fixed_003",
+  "items": 500,
+  "elements": 600,
+  "selected_items_0based": [
+    167,
+    178,
+    186,
+    239,
+    266,
+    276,
+    326,
+    338,
+    367,
+    382,
+    387,
+    388,
+    407
+  ],
+  "selection_sha256": "a89d9ebe731c8b835eff468aae6c28e0b55e2693130157bdd620435970c843fa",
+  "profit": 8528,
+  "weight": 138387,
+  "capacity": 138428,
+  "feasible": true,
+  "budget_seconds": 200.0,
+  "elapsed_seconds": 200.00473139999667,
+  "time_to_best_seconds": 0.006768499995814636,
+  "source": {
+    "original_log": "sukp_remaining_120_200s_10seeds_v2.jsonl",
+    "original_line_1based": 323,
+    "original_line_sha256": "88314eb892cf29806138e97ee4ab80723dd200e2001b4ed867d4e68ba872362e",
+    "exported_log": "data/raw/benchmark_remaining/part-005.jsonl.gz",
+    "exported_record_0based": 34
+  }
+}
