@@ -107,8 +107,8 @@ the two parents of a crossover, and their interval has the closed solutions betw
 - `entries are always scored at level 0`
 - `no trajectory crosses`
 - `a random part is kept instead of the common items`
-- `the items of the parents are used first`
-- `all items are used from the beginning`
+- `crossover with items of the parents only`
+- `crossover with all the items`
 - `crossover of ANRMA`
 - `crossover with an interval of any size`
 - `crossover also between equal solutions`
@@ -135,7 +135,7 @@ several values in brackets, the trajectories are divided among them in equal par
 | `empty_restarts` | one restart in this many begins from the empty solution | 5 |
 | `eighths_that_cross` | eighths of the trajectories that use crossovers | 4 |
 | `smallest_interval` | smallest size of the interval for a crossover | 32 |
-| `uncovered_in_crossover` | largest fraction of the covered elements that a crossover uncovers | 0.05 |
+| `uncovered_in_crossover` | largest probability with which a crossover takes out an item of *K*, by uncovering elements | 0.05 |
 | `moves_between_copies` | moves of each trajectory between two common copies | 512 |
 | `copies_that_end_a_life` | common copies without improvement that end a life | 20 |
 | `memory_cleared` | 1: each life begins with an empty tabu memory | 0 |

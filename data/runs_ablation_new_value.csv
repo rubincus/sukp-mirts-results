@@ -4,11 +4,6 @@ III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,a random part is kept inste
 III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,a random part is kept instead of the common items,336,413,60,8094,8094,1133415,25.349443,103100592,306847
 III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,a random part is kept instead of the common items,336,414,60,8094,8094,1133415,20.488418,83289024,247884
 III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,a random part is kept instead of the common items,336,415,60,8094,8094,1133415,5.050189,20542368,61138
-III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,all items are used from the beginning,336,411,60,8094,8094,1133415,16.141929,65654400,195400
-III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,all items are used from the beginning,336,412,60,8094,8094,1133415,11.737092,47720736,142026
-III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,all items are used from the beginning,336,413,60,8094,8094,1133415,25.349223,103051872,306702
-III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,all items are used from the beginning,336,414,60,8094,8094,1133415,20.487726,83272224,247834
-III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,all items are used from the beginning,336,415,60,8094,8094,1133415,5.050845,20551104,61164
 III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,all trajectories cross,336,411,60,8094,8094,1133415,9.486339,38000592,113097
 III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,all trajectories cross,336,412,60,8094,8094,1133415,8.0782,32324880,96205
 III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,all trajectories cross,336,413,60,8094,8094,1133415,6.818789,27353088,81408
@@ -24,11 +19,21 @@ III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,crossover of ANRMA,336,412,
 III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,crossover of ANRMA,336,413,60,8094,8094,1133415,25.349628,103076064,306774
 III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,crossover of ANRMA,336,414,60,8094,8094,1133415,20.459152,83251056,247771
 III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,crossover of ANRMA,336,415,60,8094,8094,1133415,5.050613,20565552,61207
+III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,crossover with all the items,336,411,60,8094,8094,1133415,16.141929,65654400,195400
+III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,crossover with all the items,336,412,60,8094,8094,1133415,11.737092,47720736,142026
+III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,crossover with all the items,336,413,60,8094,8094,1133415,25.349223,103051872,306702
+III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,crossover with all the items,336,414,60,8094,8094,1133415,20.487726,83272224,247834
+III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,crossover with all the items,336,415,60,8094,8094,1133415,5.050845,20551104,61164
 III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,crossover with an interval of any size,336,411,60,8094,8094,1133415,13.565488,55222944,164354
 III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,crossover with an interval of any size,336,412,60,8094,8094,1133415,31.642825,128971920,383845
 III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,crossover with an interval of any size,336,413,60,8094,8094,1133415,31.013307,126495600,376475
 III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,crossover with an interval of any size,336,414,60,8094,8094,1133415,41.026388,167378400,498150
 III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,crossover with an interval of any size,336,415,60,8094,8094,1133415,7.26916,29668128,88298
+III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,crossover with items of the parents only,336,411,60,8094,8094,1133415,16.142125,65649696,195386
+III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,crossover with items of the parents only,336,412,60,8094,8094,1133415,11.735581,47674704,141889
+III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,crossover with items of the parents only,336,413,60,8094,8094,1133415,25.346735,103031040,306640
+III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,crossover with items of the parents only,336,414,60,8094,8094,1133415,20.488251,83272224,247834
+III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,crossover with items of the parents only,336,415,60,8094,8094,1133415,5.050279,20533632,61112
 III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,each life starts with an empty memory,336,411,60,8085,8085,1133019,0.041649,245860944,511
 III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,each life starts with an empty memory,336,412,60,8094,8094,1133415,16.590131,67963728,202273
 III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,each life starts with an empty memory,336,413,60,8085,8085,1133019,0.041884,245793072,511
@@ -84,8 +89,3 @@ III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,the complete method,336,412
 III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,the complete method,336,413,60,8094,8094,1133415,25.348173,103112016,306881
 III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,the complete method,336,414,60,8094,8094,1133415,20.488002,83314896,247961
 III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,the complete method,336,415,60,8094,8094,1133415,5.05029,20554464,61174
-III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,the items of the parents are used first,336,411,60,8094,8094,1133415,16.142125,65649696,195386
-III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,the items of the parents are used first,336,412,60,8094,8094,1133415,11.735581,47674704,141889
-III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,the items of the parents are used first,336,413,60,8094,8094,1133415,25.346735,103031040,306640
-III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,the items of the parents are used first,336,414,60,8094,8094,1133415,20.488251,83272224,247834
-III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,the items of the parents are used first,336,415,60,8094,8094,1133415,5.050279,20533632,61112
