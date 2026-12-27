@@ -1,3 +1,0 @@
-# Tested artifact-generation environment; verification itself needs only Python.
-numpy==2.3.5
-matplotlib==3.10.6

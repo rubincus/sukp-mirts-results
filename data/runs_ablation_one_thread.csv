@@ -1,0 +1,1081 @@
+set,instance,method,hardware,variant,trajectories,seed,time_limit_s,profit,solution_profit,weight,seconds_to_best,moves,moves_per_trajectory_to_best,pair
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,a random part is kept instead of the common items,64,801,200,8066,8066,689167,6.515498,477094,7590,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,a random part is kept instead of the common items,64,802,200,8066,8066,689167,4.911516,358340,5572,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,a random part is kept instead of the common items,64,803,200,8066,8066,689167,9.24677,677434,10298,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,a random part is kept instead of the common items,64,804,200,8066,8066,689167,3.953201,288679,4519,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,a random part is kept instead of the common items,64,805,200,8066,8066,689377,2.431133,174653,2621,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,all items are used from the beginning,64,801,200,8066,8066,689167,6.659311,477094,7590,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,all items are used from the beginning,64,802,200,8066,8066,689167,4.894821,358340,5572,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,all items are used from the beginning,64,803,200,8066,8066,689167,9.2619,677434,10298,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,all items are used from the beginning,64,804,200,8066,8066,689167,4.046868,288679,4519,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,all items are used from the beginning,64,805,200,8066,8066,689377,2.431525,174653,2621,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,all trajectories cross,64,801,200,8066,8066,689167,2.440042,177865,2761,won
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,all trajectories cross,64,802,200,8066,8066,689167,16.520026,1194619,18555,lost
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,all trajectories cross,64,803,200,8066,8066,689167,10.209546,740238,11662,lost
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,all trajectories cross,64,804,200,8066,8066,689167,3.990106,288679,4519,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,all trajectories cross,64,805,200,8066,8066,689377,2.407524,174653,2621,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,crossover also between equal solutions,64,801,200,8066,8066,689167,9.266899,664730,10394,lost
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,crossover also between equal solutions,64,802,200,8066,8066,689167,4.927391,358340,5572,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,crossover also between equal solutions,64,803,200,8066,8066,689167,9.162027,677434,10298,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,crossover also between equal solutions,64,804,200,8066,8066,689167,20.19842,1482430,23230,lost
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,crossover also between equal solutions,64,805,200,8066,8066,689377,2.379509,174653,2621,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,crossover of ANRMA,64,801,200,8066,8066,689167,6.465283,477094,7590,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,crossover of ANRMA,64,802,200,8066,8066,689167,4.908843,358340,5572,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,crossover of ANRMA,64,803,200,8066,8066,689167,9.12299,677434,10298,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,crossover of ANRMA,64,804,200,8066,8066,689167,3.885703,288679,4519,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,crossover of ANRMA,64,805,200,8066,8066,689377,2.369072,174653,2621,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,crossover with an interval of any size,64,801,200,8066,8066,689167,16.335849,1252010,19626,lost
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,crossover with an interval of any size,64,802,200,8066,8066,689167,4.744127,358340,5572,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,crossover with an interval of any size,64,803,200,8066,8066,689167,8.95331,677434,10298,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,crossover with an interval of any size,64,804,200,8066,8066,689167,19.471854,1482430,23230,lost
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,crossover with an interval of any size,64,805,200,8066,8066,689167,5.987138,441959,6759,lost
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,each life starts with an empty memory,64,801,200,8066,8066,689167,6.469251,477094,7590,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,each life starts with an empty memory,64,802,200,8066,8066,689167,4.84503,358340,5572,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,each life starts with an empty memory,64,803,200,8066,8066,689167,9.452344,677434,10298,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,each life starts with an empty memory,64,804,200,8066,8066,689167,3.925149,288679,4519,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,each life starts with an empty memory,64,805,200,8066,8066,689377,2.379373,174653,2621,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,entries are always scored at level 0,64,801,200,8066,8066,689167,6.458489,477094,7590,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,entries are always scored at level 0,64,802,200,8066,8066,689167,4.892463,358340,5572,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,entries are always scored at level 0,64,803,200,8066,8066,689167,9.32086,677434,10298,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,entries are always scored at level 0,64,804,200,8066,8066,689167,4.023499,288679,4519,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,entries are always scored at level 0,64,805,200,8066,8066,689377,2.458896,174653,2621,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,free items do not enter together,64,801,200,8066,8066,689167,6.362479,477094,7590,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,free items do not enter together,64,802,200,8066,8066,689167,4.764553,358340,5572,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,free items do not enter together,64,803,200,8066,8066,689167,9.099184,677434,10298,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,free items do not enter together,64,804,200,8066,8066,689167,3.870417,288679,4519,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,free items do not enter together,64,805,200,8066,8066,689377,2.343705,174653,2621,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,no exits by element,64,801,200,8066,8066,689167,6.358103,477094,7590,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,no exits by element,64,802,200,8066,8066,689167,4.795394,358340,5572,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,no exits by element,64,803,200,8066,8066,689167,9.0385,677434,10298,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,no exits by element,64,804,200,8066,8066,689167,3.861301,288679,4519,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,no exits by element,64,805,200,8066,8066,689377,2.345521,174653,2621,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,no tabu phase,64,801,200,8066,8066,689167,15.985742,1116028,17788,lost
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,no tabu phase,64,802,200,8061,8061,689235,5.75558,13768719,6546,lost
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,no tabu phase,64,803,200,8061,8061,689235,16.521237,13902670,18431,lost
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,no tabu phase,64,804,200,8066,8066,689167,14.248556,995013,15557,lost
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,no tabu phase,64,805,200,8061,8061,689235,25.512342,13930032,27665,lost
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,no trajectory crosses,64,801,200,8066,8066,689167,8.835585,664730,10394,lost
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,no trajectory crosses,64,802,200,8066,8066,689167,4.852349,358340,5572,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,no trajectory crosses,64,803,200,8066,8066,689167,9.301487,677434,10298,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,no trajectory crosses,64,804,200,8066,8066,689167,19.66887,1482430,23230,lost
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,no trajectory crosses,64,805,200,8066,8066,689377,2.346219,174653,2621,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,only the best exit is examined,64,801,200,8066,8066,689377,19.700232,1571101,24349,lost
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,only the best exit is examined,64,802,200,8066,8066,689377,7.705759,624135,9735,lost
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,only the best exit is examined,64,803,200,8066,8066,689377,1.197946,98590,1822,won
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,only the best exit is examined,64,804,200,8066,8066,689167,12.165537,995013,15557,lost
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,only the best exit is examined,64,805,200,8066,8066,689167,5.386792,441959,6759,lost
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,restarts take out items,64,801,200,8066,8066,689167,14.53239,1075036,16732,lost
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,restarts take out items,64,802,200,8066,8066,689167,3.930913,290004,4308,won
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,restarts take out items,64,803,200,8066,8066,689167,2.007594,149303,2359,won
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,restarts take out items,64,804,200,8066,8066,689167,2.345817,173601,2593,won
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,restarts take out items,64,805,200,8066,8066,689167,1.240563,91747,1123,won
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,single life,64,801,200,8066,8066,689167,6.659631,477094,7590,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,single life,64,802,200,8066,8066,689167,4.8869,358340,5572,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,single life,64,803,200,8066,8066,689167,9.329972,677434,10298,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,single life,64,804,200,8066,8066,689167,3.901976,288679,4519,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,single life,64,805,200,8066,8066,689377,2.380776,174653,2621,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,tabu phase with unlimited patience,64,801,200,8066,8066,689167,3.93583,283686,4134,won
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,tabu phase with unlimited patience,64,802,200,8066,8066,689377,8.521305,624138,9738,lost
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,tabu phase with unlimited patience,64,803,200,8066,8066,689167,9.032646,665571,10723,won
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,tabu phase with unlimited patience,64,804,200,8066,8066,689167,2.260338,166525,2685,won
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,tabu phase with unlimited patience,64,805,200,8066,8066,689167,6.027665,441959,6759,lost
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,the complete method,64,801,200,8066,8066,689167,6.460651,477094,7590,
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,the complete method,64,802,200,8066,8066,689167,4.891951,358340,5572,
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,the complete method,64,803,200,8066,8066,689167,9.195917,677434,10298,
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,the complete method,64,804,200,8066,8066,689167,3.903066,288679,4519,
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,the complete method,64,805,200,8066,8066,689377,2.381835,174653,2621,
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,the items of the parents are used first,64,801,200,8066,8066,689167,6.450356,477094,7590,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,the items of the parents are used first,64,802,200,8066,8066,689167,4.929543,358340,5572,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,the items of the parents are used first,64,803,200,8066,8066,689167,9.158024,677434,10298,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,the items of the parents are used first,64,804,200,8066,8066,689167,3.912995,288679,4519,tied
+III,sukp_2850_3000_0.15_0.85,MirTS,one thread,the items of the parents are used first,64,805,200,8066,8066,689377,2.374371,174653,2621,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,a random part is kept instead of the common items,64,801,200,9097,9097,588513,1.699366,130078,1566,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,a random part is kept instead of the common items,64,802,200,9097,9097,588513,5.701555,451218,6802,lost
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,a random part is kept instead of the common items,64,803,200,9097,9097,588513,1.119121,88757,1205,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,a random part is kept instead of the common items,64,804,200,9097,9097,588513,5.140912,406029,6157,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,a random part is kept instead of the common items,64,805,200,9097,9097,588513,0.915961,70656,1536,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,all items are used from the beginning,64,801,200,9097,9097,588513,1.643994,130078,1566,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,all items are used from the beginning,64,802,200,9097,9097,588513,4.166591,328648,5576,lost
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,all items are used from the beginning,64,803,200,9097,9097,588513,1.116874,88757,1205,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,all items are used from the beginning,64,804,200,9097,9097,588513,5.249379,406029,6157,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,all items are used from the beginning,64,805,200,9097,9097,588513,0.920119,70656,1536,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,all trajectories cross,64,801,200,9097,9097,588513,1.3594,106314,1866,won
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,all trajectories cross,64,802,200,9097,9097,588513,4.679945,366354,5906,lost
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,all trajectories cross,64,803,200,9097,9097,588513,1.129937,88757,1205,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,all trajectories cross,64,804,200,9097,9097,588513,2.595226,203472,3280,won
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,all trajectories cross,64,805,200,9097,9097,588513,0.910491,70656,1536,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,crossover also between equal solutions,64,801,200,9097,9097,588513,1.350827,107216,1744,won
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,crossover also between equal solutions,64,802,200,9097,9097,588513,3.188583,254510,3630,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,crossover also between equal solutions,64,803,200,9097,9097,588513,1.12033,88757,1205,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,crossover also between equal solutions,64,804,200,9097,9097,588513,5.079808,406029,6157,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,crossover also between equal solutions,64,805,200,9097,9097,588513,0.89885,70656,1536,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,crossover of ANRMA,64,801,200,9097,9097,588513,1.652856,130078,1566,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,crossover of ANRMA,64,802,200,9097,9097,588513,10.623161,848528,12944,lost
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,crossover of ANRMA,64,803,200,9097,9097,588513,1.112199,88757,1205,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,crossover of ANRMA,64,804,200,9097,9097,588513,3.10857,249307,4059,won
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,crossover of ANRMA,64,805,200,9097,9097,588513,0.895238,70656,1536,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,crossover with an interval of any size,64,801,200,9097,9097,588513,1.633939,130078,1566,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,crossover with an interval of any size,64,802,200,9097,9097,588513,10.184237,848528,12944,lost
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,crossover with an interval of any size,64,803,200,9097,9097,588513,1.090186,88757,1205,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,crossover with an interval of any size,64,804,200,9097,9097,588513,4.922792,406029,6157,won
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,crossover with an interval of any size,64,805,200,9097,9097,588513,0.90441,70656,1536,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,each life starts with an empty memory,64,801,200,9097,9097,588513,1.641594,130078,1566,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,each life starts with an empty memory,64,802,200,9097,9097,588513,3.207631,254510,3630,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,each life starts with an empty memory,64,803,200,9097,9097,588513,1.119354,88757,1205,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,each life starts with an empty memory,64,804,200,9097,9097,588513,5.107501,406029,6157,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,each life starts with an empty memory,64,805,200,9097,9097,588513,0.900427,70656,1536,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,entries are always scored at level 0,64,801,200,9097,9097,588513,1.641636,130078,1566,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,entries are always scored at level 0,64,802,200,9097,9097,588513,3.193844,254510,3630,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,entries are always scored at level 0,64,803,200,9097,9097,588513,1.145801,88757,1205,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,entries are always scored at level 0,64,804,200,9097,9097,588513,5.236741,406029,6157,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,entries are always scored at level 0,64,805,200,9097,9097,588513,0.916388,70656,1536,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,free items do not enter together,64,801,200,9097,9097,588513,1.614401,130078,1566,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,free items do not enter together,64,802,200,9097,9097,588513,3.157619,254510,3630,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,free items do not enter together,64,803,200,9097,9097,588513,1.12183,88757,1205,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,free items do not enter together,64,804,200,9097,9097,588513,5.011613,406029,6157,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,free items do not enter together,64,805,200,9097,9097,588513,0.881701,70656,1536,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,no exits by element,64,801,200,9097,9097,588513,1.641475,130078,1566,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,no exits by element,64,802,200,9097,9097,588513,3.133529,254510,3630,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,no exits by element,64,803,200,9097,9097,588513,1.094574,88757,1205,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,no exits by element,64,804,200,9097,9097,588513,4.995141,406029,6157,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,no exits by element,64,805,200,9097,9097,588513,0.892361,70656,1536,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,no tabu phase,64,801,200,9097,9097,588513,9.947463,797567,12671,lost
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,no tabu phase,64,802,200,9097,9097,588513,1.37547,112388,1796,won
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,no tabu phase,64,803,200,9097,9097,588513,25.387601,2057761,31777,lost
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,no tabu phase,64,804,200,9097,9097,588513,21.446741,1734490,26970,lost
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,no tabu phase,64,805,200,9097,9097,588513,1.054624,86005,1525,lost
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,no trajectory crosses,64,801,200,9097,9097,588513,1.328428,107216,1744,won
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,no trajectory crosses,64,802,200,9097,9097,588513,4.159868,336479,5215,lost
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,no trajectory crosses,64,803,200,9097,9097,588513,1.105595,88757,1205,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,no trajectory crosses,64,804,200,9097,9097,588513,4.992444,406029,6157,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,no trajectory crosses,64,805,200,9097,9097,588513,0.902105,70656,1536,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,only the best exit is examined,64,801,200,9097,9097,588513,1.41645,130078,1566,won
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,only the best exit is examined,64,802,200,9097,9097,588513,7.364744,666183,10311,lost
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,only the best exit is examined,64,803,200,9097,9097,588513,0.962963,88757,1205,won
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,only the best exit is examined,64,804,200,9097,9097,588513,11.529428,1043435,16363,lost
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,only the best exit is examined,64,805,200,9097,9097,588513,1.324492,119645,1885,lost
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,restarts take out items,64,801,200,9097,9097,588513,6.309452,504322,7682,lost
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,restarts take out items,64,802,200,9097,9097,588513,3.4495,275079,4231,lost
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,restarts take out items,64,803,200,9097,9097,588513,8.614081,680927,10719,lost
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,restarts take out items,64,804,200,9097,9097,588513,5.009874,390093,6093,won
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,restarts take out items,64,805,200,9097,9097,588513,7.673072,598996,9684,lost
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,single life,64,801,200,9097,9097,588513,1.685427,130078,1566,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,single life,64,802,200,9097,9097,588513,3.215192,254510,3630,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,single life,64,803,200,9097,9097,588513,1.152406,88757,1205,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,single life,64,804,200,9097,9097,588513,5.10551,406029,6157,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,single life,64,805,200,9097,9097,588513,0.900576,70656,1536,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,tabu phase with unlimited patience,64,801,200,9097,9097,588513,1.641461,130078,1566,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,tabu phase with unlimited patience,64,802,200,9097,9097,588513,5.601985,442909,6685,lost
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,tabu phase with unlimited patience,64,803,200,9097,9097,588513,1.116453,88757,1205,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,tabu phase with unlimited patience,64,804,200,9097,9097,588513,5.281702,418397,6237,lost
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,tabu phase with unlimited patience,64,805,200,9097,9097,588513,3.401133,263074,4514,lost
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,the complete method,64,801,200,9097,9097,588513,1.635796,130078,1566,
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,the complete method,64,802,200,9097,9097,588513,3.205665,254510,3630,
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,the complete method,64,803,200,9097,9097,588513,1.113249,88757,1205,
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,the complete method,64,804,200,9097,9097,588513,5.200296,406029,6157,
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,the complete method,64,805,200,9097,9097,588513,0.908672,70656,1536,
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,the items of the parents are used first,64,801,200,9097,9097,588513,1.635643,130078,1566,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,the items of the parents are used first,64,802,200,9097,9097,588513,3.188353,254510,3630,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,the items of the parents are used first,64,803,200,9097,9097,588513,1.11518,88757,1205,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,the items of the parents are used first,64,804,200,9097,9097,588513,5.090265,406029,6157,tied
+III,sukp_3000_2850_0.10_0.75,MirTS,one thread,the items of the parents are used first,64,805,200,9097,9097,588513,0.901632,70656,1536,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,a random part is kept instead of the common items,64,801,200,9175,9175,602002,27.26983,2071478,32694,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,a random part is kept instead of the common items,64,802,200,9175,9175,602002,28.198851,2173250,34114,won
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,a random part is kept instead of the common items,64,803,200,9175,9175,602002,30.183289,2260355,35203,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,a random part is kept instead of the common items,64,804,200,9175,9175,602002,18.131616,1390136,21560,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,a random part is kept instead of the common items,64,805,200,9175,9175,602002,55.658319,4303025,67249,won
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,all items are used from the beginning,64,801,200,9175,9175,602002,26.898652,2071478,32694,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,all items are used from the beginning,64,802,200,9175,9175,602002,80.938646,6273786,98042,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,all items are used from the beginning,64,803,200,9175,9175,602002,27.21209,2058700,32204,won
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,all items are used from the beginning,64,804,200,9175,9175,602002,18.139495,1390136,21560,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,all items are used from the beginning,64,805,200,9175,9175,602002,199.380961,15420339,241075,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,all trajectories cross,64,801,200,9175,9175,602002,83.376485,6261484,98028,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,all trajectories cross,64,802,200,9175,9175,602002,158.150992,11972390,187174,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,all trajectories cross,64,803,200,9175,9175,602002,46.449864,3477085,54365,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,all trajectories cross,64,804,200,9175,9175,602002,136.553493,10279923,160755,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,all trajectories cross,64,805,200,9175,9175,602002,96.601242,7302978,113986,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,crossover also between equal solutions,64,801,200,9175,9175,602002,26.65688,2071478,32694,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,crossover also between equal solutions,64,802,200,9175,9175,602002,90.721271,7083594,110666,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,crossover also between equal solutions,64,803,200,9175,9175,602002,29.605266,2260355,35203,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,crossover also between equal solutions,64,804,200,9175,9175,602002,17.922253,1390136,21560,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,crossover also between equal solutions,64,805,200,9175,9175,602002,34.843054,2689561,42009,won
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,crossover of ANRMA,64,801,200,9175,9175,602002,26.854572,2071478,32694,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,crossover of ANRMA,64,802,200,9175,9175,602002,149.967728,11517513,179785,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,crossover of ANRMA,64,803,200,9175,9175,602002,29.069682,2260355,35203,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,crossover of ANRMA,64,804,200,9175,9175,602002,18.06714,1390136,21560,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,crossover of ANRMA,64,805,200,9161,9161,601787,0.097217,15644622,294,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,crossover with an interval of any size,64,801,200,9175,9175,602002,25.748267,2071478,32694,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,crossover with an interval of any size,64,802,200,9161,9161,602207,0.01241,16386214,301,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,crossover with an interval of any size,64,803,200,9175,9175,602002,28.064519,2260355,35203,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,crossover with an interval of any size,64,804,200,9175,9175,602002,17.802347,1390136,21560,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,crossover with an interval of any size,64,805,200,9175,9175,602002,96.664889,7797303,121399,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,each life starts with an empty memory,64,801,200,9175,9175,602002,53.971828,4140586,64554,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,each life starts with an empty memory,64,802,200,9175,9175,602002,81.37287,6273786,98042,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,each life starts with an empty memory,64,803,200,9161,9161,602207,0.08076,15336967,298,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,each life starts with an empty memory,64,804,200,9175,9175,602002,152.220243,11718562,183202,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,each life starts with an empty memory,64,805,200,9175,9175,602002,68.386052,5271225,82105,won
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,entries are always scored at level 0,64,801,200,9175,9175,602002,26.920253,2071478,32694,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,entries are always scored at level 0,64,802,200,9175,9175,602002,38.029548,2944667,45723,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,entries are always scored at level 0,64,803,200,9175,9175,602002,29.278896,2260355,35203,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,entries are always scored at level 0,64,804,200,9175,9175,602002,18.080304,1390136,21560,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,entries are always scored at level 0,64,805,200,9175,9175,602002,94.646718,7322200,114264,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,free items do not enter together,64,801,200,9175,9175,602002,26.304288,2071478,32694,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,free items do not enter together,64,802,200,9175,9175,602002,38.01705,2944667,45723,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,free items do not enter together,64,803,200,9175,9175,602002,28.734667,2260355,35203,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,free items do not enter together,64,804,200,9175,9175,602002,17.831745,1390136,21560,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,free items do not enter together,64,805,200,9175,9175,602002,93.016355,7322200,114264,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,no exits by element,64,801,200,9175,9175,602002,26.4195,2071478,32694,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,no exits by element,64,802,200,9175,9175,602002,37.549167,2944667,45723,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,no exits by element,64,803,200,9175,9175,602002,28.711427,2260355,35203,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,no exits by element,64,804,200,9175,9175,602002,17.788578,1390136,21560,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,no exits by element,64,805,200,9175,9175,602002,92.606518,7322200,114264,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,no tabu phase,64,801,200,9175,9175,602002,11.362822,862966,13558,won
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,no tabu phase,64,802,200,9175,9175,602002,22.435968,1752613,27173,won
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,no tabu phase,64,803,200,9175,9175,602002,35.865186,2797109,43573,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,no tabu phase,64,804,200,9161,9161,602207,1.6816,15345661,1901,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,no tabu phase,64,805,200,9175,9175,602002,124.943854,9675733,151509,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,no trajectory crosses,64,801,200,9175,9175,602002,26.117284,2071478,32694,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,no trajectory crosses,64,802,200,9161,9161,602207,0.012423,15962043,301,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,no trajectory crosses,64,803,200,9175,9175,602002,28.931123,2260355,35203,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,no trajectory crosses,64,804,200,9175,9175,602002,17.668379,1390136,21560,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,no trajectory crosses,64,805,200,9175,9175,602002,34.415575,2689561,42009,won
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,only the best exit is examined,64,801,200,9175,9175,602002,23.718721,2071478,32694,won
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,only the best exit is examined,64,802,200,9175,9175,602002,44.570174,3866638,60430,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,only the best exit is examined,64,803,200,9175,9175,602002,24.115288,2092597,32309,won
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,only the best exit is examined,64,804,200,9175,9175,602002,24.822342,2149032,33448,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,only the best exit is examined,64,805,200,9175,9175,602002,65.799493,5726866,89234,won
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,restarts take out items,64,801,200,9175,9175,602002,98.576265,7604683,119243,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,restarts take out items,64,802,200,9161,9161,601787,0.019097,15228210,222,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,restarts take out items,64,803,200,9175,9175,602002,125.217886,9771900,152956,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,restarts take out items,64,804,200,9175,9175,602002,151.468704,11881386,185770,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,restarts take out items,64,805,200,9175,9175,602002,166.752145,13080629,204341,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,single life,64,801,200,9175,9175,602002,30.677858,2308945,36177,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,single life,64,802,200,9175,9175,602002,87.534122,6769252,105572,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,single life,64,803,200,9175,9175,602002,59.278731,4533783,70679,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,single life,64,804,200,9175,9175,602002,152.312131,11529009,180017,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,single life,64,805,200,9161,9161,601787,0.098432,15512329,294,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,tabu phase with unlimited patience,64,801,200,9175,9175,602002,142.804682,11160093,174109,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,tabu phase with unlimited patience,64,802,200,9175,9175,602002,28.330328,2173250,34114,won
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,tabu phase with unlimited patience,64,803,200,9175,9175,602002,9.106246,696876,10796,won
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,tabu phase with unlimited patience,64,804,200,9175,9175,602002,55.343468,4262769,66929,lost
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,tabu phase with unlimited patience,64,805,200,9175,9175,602002,48.843431,3760981,58709,won
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,the complete method,64,801,200,9175,9175,602002,26.906023,2071478,32694,
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,the complete method,64,802,200,9175,9175,602002,38.196488,2944667,45723,
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,the complete method,64,803,200,9175,9175,602002,29.215808,2260355,35203,
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,the complete method,64,804,200,9175,9175,602002,18.147345,1390136,21560,
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,the complete method,64,805,200,9175,9175,602002,94.740293,7322200,114264,
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,the items of the parents are used first,64,801,200,9175,9175,602002,27.60571,2071478,32694,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,the items of the parents are used first,64,802,200,9175,9175,602002,38.7909,2944667,45723,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,the items of the parents are used first,64,803,200,9175,9175,602002,29.310005,2260355,35203,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,the items of the parents are used first,64,804,200,9175,9175,602002,18.11774,1390136,21560,tied
+III,sukp_3000_3000_0.10_0.75,MirTS,one thread,the items of the parents are used first,64,805,200,9175,9175,602002,96.956445,7322200,114264,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,a random part is kept instead of the common items,64,801,200,8226,8226,1164098,2.151219,79726,1390,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,a random part is kept instead of the common items,64,802,200,8226,8226,1164098,2.480892,91768,1144,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,a random part is kept instead of the common items,64,803,200,8226,8226,1164098,2.437629,87970,1442,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,a random part is kept instead of the common items,64,804,200,8226,8226,1164098,2.039336,75465,1225,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,a random part is kept instead of the common items,64,805,200,8226,8226,1164098,2.37113,86843,1339,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,all items are used from the beginning,64,801,200,8226,8226,1164098,2.21021,79726,1390,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,all items are used from the beginning,64,802,200,8226,8226,1164098,2.472591,91768,1144,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,all items are used from the beginning,64,803,200,8226,8226,1164098,2.371858,87970,1442,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,all items are used from the beginning,64,804,200,8226,8226,1164098,2.040575,75465,1225,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,all items are used from the beginning,64,805,200,8226,8226,1164098,2.361348,86843,1339,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,all trajectories cross,64,801,200,8226,8226,1164098,2.165583,79726,1390,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,all trajectories cross,64,802,200,8226,8226,1164098,2.497664,91768,1144,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,all trajectories cross,64,803,200,8226,8226,1164098,2.729481,100269,1965,lost
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,all trajectories cross,64,804,200,8226,8226,1164098,2.052512,75465,1225,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,all trajectories cross,64,805,200,8226,8226,1164098,2.385228,86843,1339,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,crossover also between equal solutions,64,801,200,8226,8226,1164098,2.131564,79726,1390,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,crossover also between equal solutions,64,802,200,8226,8226,1164098,2.468308,91768,1144,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,crossover also between equal solutions,64,803,200,8226,8226,1164098,2.439989,87970,1442,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,crossover also between equal solutions,64,804,200,8226,8226,1164098,2.028396,75465,1225,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,crossover also between equal solutions,64,805,200,8226,8226,1164098,2.361319,86843,1339,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,crossover of ANRMA,64,801,200,8226,8226,1164098,2.13073,79726,1390,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,crossover of ANRMA,64,802,200,8226,8226,1164098,2.44754,91768,1144,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,crossover of ANRMA,64,803,200,8226,8226,1164098,2.339569,87970,1442,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,crossover of ANRMA,64,804,200,8226,8226,1164098,2.003949,75465,1225,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,crossover of ANRMA,64,805,200,8226,8226,1164098,2.349393,86843,1339,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,crossover with an interval of any size,64,801,200,8226,8226,1164098,2.126709,79726,1390,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,crossover with an interval of any size,64,802,200,8226,8226,1164098,5.001724,183033,2809,lost
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,crossover with an interval of any size,64,803,200,8226,8226,1164098,2.373633,87970,1442,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,crossover with an interval of any size,64,804,200,8226,8226,1164098,5.529513,207267,3491,lost
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,crossover with an interval of any size,64,805,200,8226,8226,1164098,2.341096,86843,1339,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,each life starts with an empty memory,64,801,200,8226,8226,1164098,2.130862,79726,1390,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,each life starts with an empty memory,64,802,200,8226,8226,1164098,2.468072,91768,1144,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,each life starts with an empty memory,64,803,200,8226,8226,1164098,2.395636,87970,1442,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,each life starts with an empty memory,64,804,200,8226,8226,1164098,2.014891,75465,1225,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,each life starts with an empty memory,64,805,200,8226,8226,1164098,2.364527,86843,1339,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,entries are always scored at level 0,64,801,200,8226,8226,1164098,2.147387,79726,1390,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,entries are always scored at level 0,64,802,200,8226,8226,1164098,2.470655,91768,1144,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,entries are always scored at level 0,64,803,200,8226,8226,1164098,2.42791,87970,1442,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,entries are always scored at level 0,64,804,200,8226,8226,1164098,2.028861,75465,1225,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,entries are always scored at level 0,64,805,200,8226,8226,1164098,2.360509,86843,1339,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,free items do not enter together,64,801,200,8226,8226,1164098,2.121038,79726,1390,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,free items do not enter together,64,802,200,8226,8226,1164098,2.427052,91768,1144,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,free items do not enter together,64,803,200,8226,8226,1164098,2.406948,87970,1442,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,free items do not enter together,64,804,200,8226,8226,1164098,2.007442,75465,1225,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,free items do not enter together,64,805,200,8226,8226,1164098,2.361963,86843,1339,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,no exits by element,64,801,200,8226,8226,1164098,2.113127,79726,1390,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,no exits by element,64,802,200,8226,8226,1164098,2.489775,91768,1144,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,no exits by element,64,803,200,8226,8226,1164098,2.359341,87970,1442,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,no exits by element,64,804,200,8226,8226,1164098,1.995644,75465,1225,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,no exits by element,64,805,200,8226,8226,1164098,2.328149,86843,1339,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,no tabu phase,64,801,200,8149,8149,1164015,95.335187,6644999,49277,lost
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,no tabu phase,64,802,200,8149,8149,1164015,60.917709,6643616,31347,lost
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,no tabu phase,64,803,200,8149,8149,1164015,56.387153,6701544,29632,lost
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,no tabu phase,64,804,200,8149,8149,1164015,2.350251,6452262,1103,lost
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,no tabu phase,64,805,200,8149,8149,1164015,42.303238,6580483,21559,lost
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,no trajectory crosses,64,801,200,8226,8226,1164098,2.175093,79726,1390,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,no trajectory crosses,64,802,200,8226,8226,1164098,2.442408,91768,1144,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,no trajectory crosses,64,803,200,8226,8226,1164098,2.38001,87970,1442,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,no trajectory crosses,64,804,200,8226,8226,1164098,1.995663,75465,1225,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,no trajectory crosses,64,805,200,8226,8226,1164098,2.340879,86843,1339,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,only the best exit is examined,64,801,200,8226,8226,1164098,60.874471,2460343,38583,lost
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,only the best exit is examined,64,802,200,8226,8226,1164098,33.893086,1397282,21538,lost
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,only the best exit is examined,64,803,200,8226,8226,1164098,11.89982,489772,7468,lost
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,only the best exit is examined,64,804,200,8226,8226,1164098,14.720029,609392,9328,lost
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,only the best exit is examined,64,805,200,8226,8226,1164098,19.556668,782223,12175,lost
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,restarts take out items,64,801,200,8226,8226,1164098,2.698166,100193,1889,lost
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,restarts take out items,64,802,200,8226,8226,1164098,2.786714,104204,1804,lost
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,restarts take out items,64,803,200,8226,8226,1164098,2.902649,108142,1646,lost
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,restarts take out items,64,804,200,8226,8226,1164098,3.002134,112281,1689,lost
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,restarts take out items,64,805,200,8226,8226,1164098,1.983312,71617,1473,won
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,single life,64,801,200,8226,8226,1164098,2.148292,79726,1390,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,single life,64,802,200,8226,8226,1164098,2.450866,91768,1144,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,single life,64,803,200,8226,8226,1164098,2.400475,87970,1442,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,single life,64,804,200,8226,8226,1164098,2.017495,75465,1225,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,single life,64,805,200,8226,8226,1164098,2.406247,86843,1339,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,tabu phase with unlimited patience,64,801,200,8226,8226,1164098,4.895781,177368,2776,lost
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,tabu phase with unlimited patience,64,802,200,8226,8226,1164098,4.467506,165677,2861,lost
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,tabu phase with unlimited patience,64,803,200,8226,8226,1164098,3.680929,133075,2515,lost
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,tabu phase with unlimited patience,64,804,200,8226,8226,1164098,1.14566,42737,753,won
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,tabu phase with unlimited patience,64,805,200,8226,8226,1164098,2.057314,75451,1211,won
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,the complete method,64,801,200,8226,8226,1164098,2.199821,79726,1390,
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,the complete method,64,802,200,8226,8226,1164098,2.449295,91768,1144,
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,the complete method,64,803,200,8226,8226,1164098,2.367794,87970,1442,
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,the complete method,64,804,200,8226,8226,1164098,2.028857,75465,1225,
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,the complete method,64,805,200,8226,8226,1164098,2.366634,86843,1339,
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,the items of the parents are used first,64,801,200,8226,8226,1164098,2.137027,79726,1390,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,the items of the parents are used first,64,802,200,8226,8226,1164098,2.442263,91768,1144,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,the items of the parents are used first,64,803,200,8226,8226,1164098,2.436172,87970,1442,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,the items of the parents are used first,64,804,200,8226,8226,1164098,2.027097,75465,1225,tied
+III,sukp_4850_5000_0.15_0.85,MirTS,one thread,the items of the parents are used first,64,805,200,8226,8226,1164098,2.355597,86843,1339,tied
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,a random part is kept instead of the common items,64,801,200,9185,9185,1015857,1.522813,7611393,966,lost
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,a random part is kept instead of the common items,64,802,200,9207,9207,1015907,121.541916,4546777,70873,won
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,a random part is kept instead of the common items,64,803,200,9207,9207,1015907,136.227238,5018401,78625,lost
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,a random part is kept instead of the common items,64,804,200,9207,9207,1015907,19.717766,751790,11438,tied
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,a random part is kept instead of the common items,64,805,200,9207,9207,1015907,60.50033,2256606,35038,won
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,all items are used from the beginning,64,801,200,9207,9207,1015907,66.851787,2503383,39127,lost
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,all items are used from the beginning,64,802,200,9207,9207,1015907,68.989176,2605994,40874,won
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,all items are used from the beginning,64,803,200,9207,9207,1015907,97.479527,3711709,58077,lost
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,all items are used from the beginning,64,804,200,9207,9207,1015907,20.072984,751790,11438,tied
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,all items are used from the beginning,64,805,200,9207,9207,1015907,101.995318,3883624,60520,won
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,all trajectories cross,64,801,200,9207,9207,1015907,123.250849,4571151,71183,lost
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,all trajectories cross,64,802,200,9207,9207,1015907,57.276988,2124131,33123,won
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,all trajectories cross,64,803,200,9207,9207,1015907,57.065183,2101122,33154,won
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,all trajectories cross,64,804,200,9207,9207,1015907,105.661754,3783804,59004,lost
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,all trajectories cross,64,805,200,9185,9185,1015857,10.05355,7280495,6079,lost
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,crossover also between equal solutions,64,801,200,9207,9207,1015907,66.70093,2503383,39127,lost
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,crossover also between equal solutions,64,802,200,9207,9207,1015907,105.114392,3980435,62099,won
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,crossover also between equal solutions,64,803,200,9207,9207,1015907,32.051095,1226933,19125,won
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,crossover also between equal solutions,64,804,200,9207,9207,1015907,20.354123,751790,11438,tied
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,crossover also between equal solutions,64,805,200,9185,9185,1015857,6.341132,7510901,4040,lost
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,crossover of ANRMA,64,801,200,9185,9185,1015857,1.512684,7608713,966,lost
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,crossover of ANRMA,64,802,200,9207,9207,1015907,175.337129,6668607,104255,won
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,crossover of ANRMA,64,803,200,9207,9207,1015907,29.420374,1117919,17631,won
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,crossover of ANRMA,64,804,200,9207,9207,1015907,19.707932,751790,11438,tied
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,crossover of ANRMA,64,805,200,9207,9207,1015907,190.742932,7252017,113201,lost
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,crossover with an interval of any size,64,801,200,9207,9207,1015907,65.784467,2503383,39127,lost
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,crossover with an interval of any size,64,802,200,9207,9207,1015907,69.967911,2758836,43188,won
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,crossover with an interval of any size,64,803,200,9207,9207,1015907,56.752056,2217064,34408,tied
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,crossover with an interval of any size,64,804,200,9207,9207,1015907,19.797708,751790,11438,tied
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,crossover with an interval of any size,64,805,200,9207,9207,1015907,38.249118,1471652,22692,won
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,each life starts with an empty memory,64,801,200,9207,9207,1015907,79.570249,2985092,46724,lost
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,each life starts with an empty memory,64,802,200,9185,9185,1015857,3.090556,7580373,2043,tied
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,each life starts with an empty memory,64,803,200,9207,9207,1015907,35.024621,1326300,20700,won
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,each life starts with an empty memory,64,804,200,9207,9207,1015907,99.903516,3783804,59004,lost
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,each life starts with an empty memory,64,805,200,9207,9207,1015907,91.383207,3495282,54642,won
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,entries are always scored at level 0,64,801,200,9207,9207,1015907,62.299475,2335833,36441,tied
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,entries are always scored at level 0,64,802,200,9185,9185,1015857,3.061227,7656391,2043,tied
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,entries are always scored at level 0,64,803,200,9207,9207,1015907,58.46864,2217064,34408,tied
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,entries are always scored at level 0,64,804,200,9207,9207,1015907,19.707211,751790,11438,tied
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,entries are always scored at level 0,64,805,200,9207,9207,1015907,132.118036,4997855,78047,tied
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,free items do not enter together,64,801,200,9207,9207,1015907,60.85019,2335833,36441,tied
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,free items do not enter together,64,802,200,9185,9185,1015857,3.151284,7470953,2043,tied
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,free items do not enter together,64,803,200,9207,9207,1015907,59.45289,2217064,34408,tied
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,free items do not enter together,64,804,200,9207,9207,1015907,19.436576,751790,11438,tied
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,free items do not enter together,64,805,200,9207,9207,1015907,129.119366,4997855,78047,tied
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,no exits by element,64,801,200,9207,9207,1015907,62.277117,2335833,36441,tied
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,no exits by element,64,802,200,9185,9185,1015857,3.036213,7718479,2043,tied
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,no exits by element,64,803,200,9207,9207,1015907,58.145574,2217064,34408,tied
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,no exits by element,64,804,200,9207,9207,1015907,19.694475,751790,11438,tied
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,no exits by element,64,805,200,9207,9207,1015907,133.527145,4997855,78047,tied
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,no tabu phase,64,801,200,9139,9139,1015549,1.237317,7351766,971,lost
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,no tabu phase,64,802,200,9139,9139,1015914,2.470621,7253928,1464,lost
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,no tabu phase,64,803,200,9185,9185,1015857,199.541129,7413218,115610,lost
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,no tabu phase,64,804,200,9139,9139,1015549,8.094197,7344174,5104,lost
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,no tabu phase,64,805,200,9139,9139,1015914,4.15169,7134549,2423,lost
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,no trajectory crosses,64,801,200,9207,9207,1015907,64.158039,2503383,39127,lost
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,no trajectory crosses,64,802,200,9207,9207,1015907,71.321255,2758836,43188,won
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,no trajectory crosses,64,803,200,9207,9207,1015907,31.264877,1226933,19125,won
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,no trajectory crosses,64,804,200,9207,9207,1015907,19.541903,751790,11438,tied
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,no trajectory crosses,64,805,200,9207,9207,1015907,109.8073,4282194,66898,won
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,only the best exit is examined,64,801,200,9207,9207,1015907,35.633334,1512565,23669,won
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,only the best exit is examined,64,802,200,9207,9207,1015907,133.359049,5537752,86488,won
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,only the best exit is examined,64,803,200,9207,9207,1015907,41.725091,1784903,27719,won
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,only the best exit is examined,64,804,200,9207,9207,1015907,24.951895,1071654,16422,lost
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,only the best exit is examined,64,805,200,9207,9207,1015907,41.997366,1793613,27725,won
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,restarts take out items,64,801,200,9207,9207,1015907,19.315936,713668,11204,won
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,restarts take out items,64,802,200,9207,9207,1015907,160.909625,6171431,96551,won
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,restarts take out items,64,803,200,9207,9207,1015907,82.911715,3121644,49132,lost
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,restarts take out items,64,804,200,9207,9207,1015907,102.142295,3783804,59004,lost
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,restarts take out items,64,805,200,9207,9207,1015907,46.316788,1758073,27513,won
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,single life,64,801,200,9207,9207,1015907,101.451918,3734236,58076,lost
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,single life,64,802,200,9207,9207,1015907,66.296271,2504728,38936,won
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,single life,64,803,200,9207,9207,1015907,137.450407,5196213,81333,lost
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,single life,64,804,200,9207,9207,1015907,53.203077,2029603,31267,lost
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,single life,64,805,200,9207,9207,1015907,99.93741,3809082,59706,won
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,tabu phase with unlimited patience,64,801,200,9207,9207,1015907,54.524767,2061014,31958,won
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,tabu phase with unlimited patience,64,802,200,9207,9207,1015907,27.203687,1028272,16048,won
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,tabu phase with unlimited patience,64,803,200,9207,9207,1015907,45.693674,1729018,27130,won
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,tabu phase with unlimited patience,64,804,200,9207,9207,1015907,38.214154,1451490,23010,lost
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,tabu phase with unlimited patience,64,805,200,9207,9207,1015907,17.58582,672617,10601,won
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,the complete method,64,801,200,9207,9207,1015907,61.168974,2335833,36441,
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,the complete method,64,802,200,9185,9185,1015857,3.070053,7640138,2043,
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,the complete method,64,803,200,9207,9207,1015907,58.119652,2217064,34408,
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,the complete method,64,804,200,9207,9207,1015907,19.833364,751790,11438,
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,the complete method,64,805,200,9207,9207,1015907,131.162741,4997855,78047,
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,the items of the parents are used first,64,801,200,9207,9207,1015907,63.242248,2335833,36441,tied
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,the items of the parents are used first,64,802,200,9185,9185,1015857,3.16614,7380047,2043,tied
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,the items of the parents are used first,64,803,200,9207,9207,1015907,58.366386,2217064,34408,tied
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,the items of the parents are used first,64,804,200,9207,9207,1015907,19.633096,751790,11438,tied
+III,sukp_5000_4850_0.10_0.75,MirTS,one thread,the items of the parents are used first,64,805,200,9207,9207,1015907,130.902837,4997855,78047,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,a random part is kept instead of the common items,64,801,200,8085,8085,1133019,1.799411,66152,1128,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,a random part is kept instead of the common items,64,802,200,8085,8085,1133019,0.945823,34066,786,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,a random part is kept instead of the common items,64,803,200,8085,8085,1133019,0.659218,23429,389,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,a random part is kept instead of the common items,64,804,200,8085,8085,1133019,0.570916,20986,506,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,a random part is kept instead of the common items,64,805,200,8085,8085,1133019,0.946443,34218,938,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,all items are used from the beginning,64,801,200,8085,8085,1133019,1.794567,66152,1128,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,all items are used from the beginning,64,802,200,8085,8085,1133019,0.921972,34066,786,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,all items are used from the beginning,64,803,200,8085,8085,1133019,0.651332,23429,389,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,all items are used from the beginning,64,804,200,8085,8085,1133019,0.563231,20986,506,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,all items are used from the beginning,64,805,200,8085,8085,1133019,0.942497,34218,938,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,all trajectories cross,64,801,200,8085,8085,1133019,1.856357,66152,1128,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,all trajectories cross,64,802,200,8085,8085,1133019,0.921495,34066,786,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,all trajectories cross,64,803,200,8085,8085,1133019,0.628484,23429,389,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,all trajectories cross,64,804,200,8085,8085,1133019,0.568056,20986,506,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,all trajectories cross,64,805,200,8085,8085,1133019,0.942906,34218,938,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,crossover also between equal solutions,64,801,200,8085,8085,1133019,1.84389,66152,1128,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,crossover also between equal solutions,64,802,200,8085,8085,1133019,0.918929,34066,786,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,crossover also between equal solutions,64,803,200,8085,8085,1133019,0.639998,23429,389,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,crossover also between equal solutions,64,804,200,8085,8085,1133019,0.563823,20986,506,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,crossover also between equal solutions,64,805,200,8085,8085,1133019,0.923233,34218,938,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,crossover of ANRMA,64,801,200,8085,8085,1133019,1.772085,66152,1128,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,crossover of ANRMA,64,802,200,8085,8085,1133019,0.907127,34066,786,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,crossover of ANRMA,64,803,200,8085,8085,1133019,0.638009,23429,389,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,crossover of ANRMA,64,804,200,8085,8085,1133019,0.561521,20986,506,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,crossover of ANRMA,64,805,200,8085,8085,1133019,0.915868,34218,938,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,crossover with an interval of any size,64,801,200,8085,8085,1133019,2.068968,77457,1169,lost
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,crossover with an interval of any size,64,802,200,8085,8085,1133019,0.923408,33082,826,lost
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,crossover with an interval of any size,64,803,200,8085,8085,1133019,0.62853,23429,389,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,crossover with an interval of any size,64,804,200,8085,8085,1133019,0.561658,20986,506,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,crossover with an interval of any size,64,805,200,8085,8085,1133019,1.304525,47086,1006,lost
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,each life starts with an empty memory,64,801,200,8085,8085,1133019,1.779201,66152,1128,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,each life starts with an empty memory,64,802,200,8085,8085,1133019,0.921326,34066,786,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,each life starts with an empty memory,64,803,200,8085,8085,1133019,0.629229,23429,389,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,each life starts with an empty memory,64,804,200,8085,8085,1133019,0.56542,20986,506,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,each life starts with an empty memory,64,805,200,8085,8085,1133019,0.944877,34218,938,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,entries are always scored at level 0,64,801,200,8085,8085,1133019,1.797975,66152,1128,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,entries are always scored at level 0,64,802,200,8085,8085,1133019,0.913705,34066,786,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,entries are always scored at level 0,64,803,200,8085,8085,1133019,0.62972,23429,389,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,entries are always scored at level 0,64,804,200,8085,8085,1133019,0.56225,20986,506,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,entries are always scored at level 0,64,805,200,8085,8085,1133019,0.923476,34218,938,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,free items do not enter together,64,801,200,8085,8085,1133019,1.776803,66152,1128,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,free items do not enter together,64,802,200,8085,8085,1133019,0.905817,34066,786,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,free items do not enter together,64,803,200,8085,8085,1133019,0.620789,23429,389,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,free items do not enter together,64,804,200,8085,8085,1133019,0.55448,20986,506,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,free items do not enter together,64,805,200,8085,8085,1133019,0.928163,34218,938,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,no exits by element,64,801,200,8085,8085,1133019,1.813233,66152,1128,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,no exits by element,64,802,200,8085,8085,1133019,0.905495,34066,786,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,no exits by element,64,803,200,8085,8085,1133019,0.629378,23429,389,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,no exits by element,64,804,200,8085,8085,1133019,0.555895,20986,506,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,no exits by element,64,805,200,8085,8085,1133019,0.937093,34218,938,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,no tabu phase,64,801,200,8085,8085,1133019,2.422675,81837,1453,lost
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,no tabu phase,64,802,200,8085,8085,1133019,1.268465,43758,750,lost
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,no tabu phase,64,803,200,8085,8085,1133019,0.733355,25421,333,lost
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,no tabu phase,64,804,200,8085,8085,1133019,2.420193,81611,1227,lost
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,no tabu phase,64,805,200,8085,8085,1133019,3.493218,113518,1902,lost
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,no trajectory crosses,64,801,200,8085,8085,1133019,1.77877,66152,1128,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,no trajectory crosses,64,802,200,8085,8085,1133019,0.918373,34066,786,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,no trajectory crosses,64,803,200,8085,8085,1133019,0.640745,23429,389,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,no trajectory crosses,64,804,200,8085,8085,1133019,0.56233,20986,506,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,no trajectory crosses,64,805,200,8085,8085,1133019,0.920924,34218,938,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,only the best exit is examined,64,801,200,8085,8085,1133019,2.879954,117854,1630,lost
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,only the best exit is examined,64,802,200,8085,8085,1133019,3.784073,154587,2523,lost
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,only the best exit is examined,64,803,200,8085,8085,1133019,0.569251,23429,389,won
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,only the best exit is examined,64,804,200,8085,8085,1133019,0.74285,31135,415,lost
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,only the best exit is examined,64,805,200,8085,8085,1133019,3.692285,147478,2070,lost
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,restarts take out items,64,801,200,8085,8085,1133019,0.968599,35990,662,won
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,restarts take out items,64,802,200,8085,8085,1133019,0.043203,1456,432,won
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,restarts take out items,64,803,200,8085,8085,1133019,3.28003,117508,1796,lost
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,restarts take out items,64,804,200,8085,8085,1133019,2.336107,86231,1239,lost
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,restarts take out items,64,805,200,8085,8085,1133019,0.301037,11089,337,won
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,single life,64,801,200,8085,8085,1133019,1.793797,66152,1128,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,single life,64,802,200,8085,8085,1133019,0.918375,34066,786,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,single life,64,803,200,8085,8085,1133019,0.64001,23429,389,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,single life,64,804,200,8085,8085,1133019,0.562806,20986,506,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,single life,64,805,200,8085,8085,1133019,0.940915,34218,938,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,tabu phase with unlimited patience,64,801,200,8085,8085,1133019,3.208947,117854,1630,lost
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,tabu phase with unlimited patience,64,802,200,8085,8085,1133019,4.332707,154587,2523,lost
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,tabu phase with unlimited patience,64,803,200,8085,8085,1133019,0.637651,23429,389,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,tabu phase with unlimited patience,64,804,200,8085,8085,1133019,0.845089,31135,415,lost
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,tabu phase with unlimited patience,64,805,200,8085,8085,1133019,10.412484,369344,5824,lost
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,the complete method,64,801,200,8085,8085,1133019,1.796468,66152,1128,
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,the complete method,64,802,200,8085,8085,1133019,0.911291,34066,786,
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,the complete method,64,803,200,8085,8085,1133019,0.641376,23429,389,
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,the complete method,64,804,200,8085,8085,1133019,0.563087,20986,506,
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,the complete method,64,805,200,8085,8085,1133019,0.944605,34218,938,
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,the items of the parents are used first,64,801,200,8085,8085,1133019,1.833536,66152,1128,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,the items of the parents are used first,64,802,200,8085,8085,1133019,0.910011,34066,786,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,the items of the parents are used first,64,803,200,8085,8085,1133019,0.639466,23429,389,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,the items of the parents are used first,64,804,200,8085,8085,1133019,0.561471,20986,506,tied
+III,sukp_5000_4850_0.15_0.85,MirTS,one thread,the items of the parents are used first,64,805,200,8085,8085,1133019,0.916694,34218,938,tied
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,a random part is kept instead of the common items,64,801,200,303099,303099,1149448,181.122569,22410781,316974,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,a random part is kept instead of the common items,64,802,200,303864,303864,1149433,43.134839,22680005,76588,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,a random part is kept instead of the common items,64,803,200,305886,305886,1149447,190.025597,22009019,327040,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,a random part is kept instead of the common items,64,804,200,303378,303378,1149447,168.395176,22582848,297330,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,a random part is kept instead of the common items,64,805,200,302648,302648,1149425,173.661811,22536748,305831,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,all items are used from the beginning,64,801,200,307698,307698,1149438,91.635928,20680972,148294,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,all items are used from the beginning,64,802,200,307219,307219,1149367,118.066102,20518437,189106,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,all items are used from the beginning,64,803,200,307370,307370,1149302,167.744327,20752963,272202,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,all items are used from the beginning,64,804,200,307920,307920,1149377,116.286674,20523386,186389,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,all items are used from the beginning,64,805,200,308693,308693,1149424,131.108406,20848276,213923,won
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,all trajectories cross,64,801,200,309057,309057,1149427,124.365815,26960233,254230,won
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,all trajectories cross,64,802,200,309938,309938,1149442,66.346212,25627695,129279,won
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,all trajectories cross,64,803,200,309287,309287,1149439,194.410765,25584441,390064,won
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,all trajectories cross,64,804,200,309832,309832,1149446,78.210235,25126293,150676,won
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,all trajectories cross,64,805,200,308662,308662,1149453,63.2065,27032382,130537,won
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,crossover also between equal solutions,64,801,200,308168,308168,1149423,177.023146,22371887,309565,won
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,crossover also between equal solutions,64,802,200,306778,306778,1149444,168.985539,23004646,303699,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,crossover also between equal solutions,64,803,200,307587,307587,1149422,54.020234,22863517,96142,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,crossover also between equal solutions,64,804,200,307917,307917,1149437,34.292052,22977487,61939,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,crossover also between equal solutions,64,805,200,307226,307226,1149449,199.534448,22959806,358399,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,crossover of ANRMA,64,801,200,303822,303822,1149265,42.582028,21924001,72811,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,crossover of ANRMA,64,802,200,303543,303543,1149339,69.816503,21922039,119593,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,crossover of ANRMA,64,803,200,302243,302243,1149436,124.916681,21904364,213715,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,crossover of ANRMA,64,804,200,303600,303600,1149372,165.559194,22089200,285805,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,crossover of ANRMA,64,805,200,303379,303379,1149423,50.923399,21472016,85265,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,crossover with an interval of any size,64,801,200,307523,307523,1149453,186.305857,23209504,338289,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,crossover with an interval of any size,64,802,200,308263,308263,1149433,103.084016,22435736,181566,won
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,crossover with an interval of any size,64,803,200,307282,307282,1149442,38.06193,22407952,66526,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,crossover with an interval of any size,64,804,200,308474,308474,1149420,43.843971,23034946,79331,won
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,crossover with an interval of any size,64,805,200,309622,309622,1149449,101.379896,22716582,180166,won
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,each life starts with an empty memory,64,801,200,307914,307914,1149397,89.482178,22878888,160174,tied
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,each life starts with an empty memory,64,802,200,308155,308155,1149420,130.515579,22954423,234145,tied
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,each life starts with an empty memory,64,803,200,307620,307620,1149442,56.837874,22305164,98197,tied
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,each life starts with an empty memory,64,804,200,308254,308254,1149441,49.848846,22853665,88586,tied
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,each life starts with an empty memory,64,805,200,307547,307547,1149375,199.829916,22868615,356935,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,entries are always scored at level 0,64,801,200,305955,305955,1149356,120.678518,26885690,254318,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,entries are always scored at level 0,64,802,200,306760,306760,1149399,178.730357,27132081,378429,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,entries are always scored at level 0,64,803,200,308272,308272,1149422,163.180298,27205367,347101,won
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,entries are always scored at level 0,64,804,200,306107,306107,1149447,22.242891,27208135,47366,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,entries are always scored at level 0,64,805,200,305927,305927,1149437,184.423539,27374199,394313,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,free items do not enter together,64,801,200,307781,307781,1149447,91.407606,25117785,180948,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,free items do not enter together,64,802,200,307116,307116,1149406,20.226027,25367201,40238,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,free items do not enter together,64,803,200,309140,309140,1149431,141.79258,24788536,275289,won
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,free items do not enter together,64,804,200,307506,307506,1149431,98.889052,25344865,196196,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,free items do not enter together,64,805,200,308556,308556,1149439,158.885429,25274216,314497,won
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,no exits by element,64,801,200,308236,308236,1149323,145.508859,23378908,265640,won
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,no exits by element,64,802,200,307462,307462,1149441,24.118103,23962255,45160,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,no exits by element,64,803,200,307100,307100,1149446,92.915646,24038245,174795,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,no exits by element,64,804,200,306739,306739,1149448,198.964592,23722501,368884,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,no exits by element,64,805,200,307138,307138,1149351,199.583191,23454879,365888,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,no tabu phase,64,801,200,303358,303358,1149442,143.658089,20609421,231260,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,no tabu phase,64,802,200,303175,303175,1149417,69.463576,20625421,110995,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,no tabu phase,64,803,200,302065,302065,1149453,55.936978,20611520,90957,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,no tabu phase,64,804,200,303178,303178,1149439,198.449444,20028112,310488,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,no tabu phase,64,805,200,301831,301831,1149443,99.36991,20549563,159266,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,no trajectory crosses,64,801,200,300478,300478,1149438,28.431616,20559955,45715,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,no trajectory crosses,64,802,200,298788,298788,1149429,34.574341,20503385,55455,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,no trajectory crosses,64,803,200,299601,299601,1149428,37.473251,20487572,59993,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,no trajectory crosses,64,804,200,299703,299703,1149447,66.635069,20629566,107222,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,no trajectory crosses,64,805,200,299799,299799,1149417,46.870604,20557529,75600,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,only the best exit is examined,64,801,200,307998,307998,1149443,52.216534,22977628,94715,won
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,only the best exit is examined,64,802,200,308227,308227,1149442,182.160446,22495353,320364,won
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,only the best exit is examined,64,803,200,309395,309395,1149427,130.314069,23259649,236034,won
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,only the best exit is examined,64,804,200,307197,307197,1149453,195.171898,22960791,350352,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,only the best exit is examined,64,805,200,307828,307828,1149425,91.310753,22840106,161985,won
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,restarts take out items,64,801,200,307252,307252,1149394,80.232602,22667047,142533,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,restarts take out items,64,802,200,308083,308083,1149416,55.333412,22803753,98810,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,restarts take out items,64,803,200,307844,307844,1149450,49.451271,22589818,87110,won
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,restarts take out items,64,804,200,308200,308200,1149439,65.70277,22541397,116097,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,restarts take out items,64,805,200,308178,308178,1149359,58.015218,22929240,103654,won
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,single life,64,801,200,307487,307487,1149411,185.249006,22494875,325851,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,single life,64,802,200,306332,306332,1149441,192.951845,22631253,341810,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,single life,64,803,200,307697,307697,1149423,117.385546,22143533,204219,won
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,single life,64,804,200,308531,308531,1149442,178.702567,22206681,309970,won
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,single life,64,805,200,307593,307593,1149412,151.461359,22236543,265168,won
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,tabu phase with unlimited patience,64,801,200,308027,308027,1149452,179.368339,22998204,322797,won
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,tabu phase with unlimited patience,64,802,200,307531,307531,1149443,173.71141,23046849,312766,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,tabu phase with unlimited patience,64,803,200,307620,307620,1149442,55.228391,22921096,98197,tied
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,tabu phase with unlimited patience,64,804,200,308254,308254,1149441,49.965297,22795624,88586,tied
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,tabu phase with unlimited patience,64,805,200,308594,308594,1149449,146.477815,22747555,260187,won
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,the complete method,64,801,200,307914,307914,1149397,88.907979,22936978,160174,
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,the complete method,64,802,200,308155,308155,1149420,133.913472,22361013,234145,
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,the complete method,64,803,200,307620,307620,1149442,55.247706,22945671,98197,
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,the complete method,64,804,200,308254,308254,1149441,51.151514,22260658,88586,
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,the complete method,64,805,200,307576,307576,1149452,199.526353,22958961,358221,
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,the items of the parents are used first,64,801,200,307651,307651,1149316,175.974223,23845104,327400,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,the items of the parents are used first,64,802,200,308087,308087,1149452,100.539104,23827461,186541,lost
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,the items of the parents are used first,64,803,200,308766,308766,1149394,113.325769,23656346,209178,won
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,the items of the parents are used first,64,804,200,308890,308890,1149405,63.299184,23104864,114255,won
+L,sukp_7000_5500_0.005_0.75,MirTS,one thread,the items of the parents are used first,64,805,200,308725,308725,1149402,77.135896,23403061,140740,won
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,a random part is kept instead of the common items,64,801,200,545488,545488,1284667,93.582942,19244538,140396,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,a random part is kept instead of the common items,64,802,200,546668,546668,1284669,148.576982,19347553,224760,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,a random part is kept instead of the common items,64,803,200,547045,547045,1284668,188.736012,19377588,285996,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,a random part is kept instead of the common items,64,804,200,546260,546260,1284664,139.679634,19283458,210508,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,a random part is kept instead of the common items,64,805,200,545749,545749,1284633,154.705443,19394391,234182,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,all items are used from the beginning,64,801,200,551915,551915,1284670,182.119623,19802994,281723,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,all items are used from the beginning,64,802,200,551963,551963,1284655,183.811408,19714679,283546,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,all items are used from the beginning,64,803,200,550764,550764,1284655,150.179195,19526739,229027,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,all items are used from the beginning,64,804,200,552046,552046,1284669,143.36615,19844558,221995,won
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,all items are used from the beginning,64,805,200,551747,551747,1284665,131.84466,19704744,203197,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,all trajectories cross,64,801,200,553059,553059,1284665,37.593083,20894473,62384,won
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,all trajectories cross,64,802,200,552073,552073,1284669,155.933457,21187272,258731,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,all trajectories cross,64,803,200,553013,553013,1284670,149.095601,20613805,240634,won
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,all trajectories cross,64,804,200,552365,552365,1284657,116.569449,21214044,193235,won
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,all trajectories cross,64,805,200,553313,553313,1284670,38.984371,20887866,64979,won
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,crossover also between equal solutions,64,801,200,552377,552377,1284658,95.433593,20066188,149644,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,crossover also between equal solutions,64,802,200,552926,552926,1284667,197.711012,19861432,306740,won
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,crossover also between equal solutions,64,803,200,552007,552007,1284663,180.773772,20020319,283017,won
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,crossover also between equal solutions,64,804,200,551918,551918,1284667,47.559539,20056267,74356,won
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,crossover also between equal solutions,64,805,200,551918,551918,1284651,193.356702,20203381,305218,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,crossover of ANRMA,64,801,200,543793,543793,1284650,128.246784,20165037,201913,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,crossover of ANRMA,64,802,200,545660,545660,1284659,135.485657,20515062,217123,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,crossover of ANRMA,64,803,200,541697,541697,1284655,106.237763,20382166,169002,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,crossover of ANRMA,64,804,200,542632,542632,1284625,146.97843,20430065,234729,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,crossover of ANRMA,64,805,200,541792,541792,1284668,24.868775,20352150,39661,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,crossover with an interval of any size,64,801,200,553003,553003,1284631,93.197704,20154557,146550,won
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,crossover with an interval of any size,64,802,200,553821,553821,1284656,89.834061,20308114,142782,won
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,crossover with an interval of any size,64,803,200,551633,551633,1284646,83.984438,20251831,132674,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,crossover with an interval of any size,64,804,200,552520,552520,1284670,140.850089,20071594,221032,won
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,crossover with an interval of any size,64,805,200,553083,553083,1284668,172.386867,19952583,268857,won
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,each life starts with an empty memory,64,801,200,552689,552689,1284665,120.035053,20069271,188259,tied
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,each life starts with an empty memory,64,802,200,552099,552099,1284660,156.500392,20169864,247109,tied
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,each life starts with an empty memory,64,803,200,551844,551844,1284668,41.96628,20245312,66284,tied
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,each life starts with an empty memory,64,804,200,550832,550832,1284655,164.621041,20094483,258518,tied
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,each life starts with an empty memory,64,805,200,552516,552516,1284659,100.791469,20210588,159340,tied
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,entries are always scored at level 0,64,801,200,517048,517048,1284661,140.510869,24101521,264440,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,entries are always scored at level 0,64,802,200,519466,519466,1284654,75.660634,23716864,140116,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,entries are always scored at level 0,64,803,200,519210,519210,1284627,33.887001,23718401,62615,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,entries are always scored at level 0,64,804,200,514910,514910,1284655,157.494597,23363482,287015,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,entries are always scored at level 0,64,805,200,519955,519955,1284654,27.45874,24194533,51978,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,free items do not enter together,64,801,200,550654,550654,1284648,189.949329,24589990,365343,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,free items do not enter together,64,802,200,551246,551246,1284669,65.774871,24745037,126509,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,free items do not enter together,64,803,200,551203,551203,1284658,142.723719,24730514,276460,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,free items do not enter together,64,804,200,551556,551556,1284656,98.72134,25015487,192897,won
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,free items do not enter together,64,805,200,552007,552007,1284641,118.697336,24615827,228076,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,no exits by element,64,801,200,539646,539646,1284640,101.100363,19409712,153484,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,no exits by element,64,802,200,538007,538007,1284631,143.328631,20030930,224153,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,no exits by element,64,803,200,536849,536849,1284659,80.313291,19445670,121872,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,no exits by element,64,804,200,541764,541764,1284660,54.857076,19840762,85082,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,no exits by element,64,805,200,536684,536684,1284666,118.356229,19900200,183684,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,no tabu phase,64,801,200,537891,537891,1284664,130.621176,18487211,188224,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,no tabu phase,64,802,200,532832,532832,1284649,87.590919,18555250,126875,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,no tabu phase,64,803,200,534560,534560,1284649,130.328723,18116114,183946,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,no tabu phase,64,804,200,540564,540564,1284648,179.108555,18540370,259077,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,no tabu phase,64,805,200,535185,535185,1284638,193.252501,18640776,281175,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,no trajectory crosses,64,801,200,544037,544037,1284616,185.314276,19545260,283031,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,no trajectory crosses,64,802,200,544094,544094,1284659,187.108683,19449584,284624,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,no trajectory crosses,64,803,200,544858,544858,1284605,139.460082,19524307,212975,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,no trajectory crosses,64,804,200,543860,543860,1284671,109.804945,19333922,166096,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,no trajectory crosses,64,805,200,544935,544935,1284670,181.627269,19068728,270444,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,only the best exit is examined,64,801,200,553432,553432,1284657,70.359751,20560827,112849,won
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,only the best exit is examined,64,802,200,551348,551348,1284670,187.984051,20734344,304644,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,only the best exit is examined,64,803,200,552653,552653,1284658,137.770272,20700248,222474,won
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,only the best exit is examined,64,804,200,552571,552571,1284627,135.416127,20679942,218905,won
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,only the best exit is examined,64,805,200,552967,552967,1284663,131.473955,20513419,210541,won
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,restarts take out items,64,801,200,552009,552009,1284643,134.918656,20126632,212419,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,restarts take out items,64,802,200,552662,552662,1284668,40.162955,20022868,62908,won
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,restarts take out items,64,803,200,552032,552032,1284664,180.465205,20142140,283896,won
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,restarts take out items,64,804,200,551666,551666,1284671,175.817247,20131155,276715,won
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,restarts take out items,64,805,200,551960,551960,1284669,72.056262,19549504,109849,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,single life,64,801,200,550778,550778,1284668,68.971988,19711469,106905,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,single life,64,802,200,550149,550149,1284671,77.079459,20123197,121533,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,single life,64,803,200,549245,549245,1284657,41.125337,19859148,64477,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,single life,64,804,200,551397,551397,1284671,192.856081,19705771,297356,won
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,single life,64,805,200,549238,549238,1284667,135.049178,19610772,206947,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,tabu phase with unlimited patience,64,801,200,552689,552689,1284665,127.974706,19674806,196421,tied
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,tabu phase with unlimited patience,64,802,200,551686,551686,1284639,167.676842,19747546,258183,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,tabu phase with unlimited patience,64,803,200,551800,551800,1284671,171.582123,20280529,272011,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,tabu phase with unlimited patience,64,804,200,552841,552841,1284656,150.646795,19636658,231222,won
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,tabu phase with unlimited patience,64,805,200,552458,552458,1284656,190.488093,20044476,298814,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,the complete method,64,801,200,552689,552689,1284665,119.081234,20233644,188259,
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,the complete method,64,802,200,552099,552099,1284660,158.824551,19877748,247109,
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,the complete method,64,803,200,551844,551844,1284668,42.114747,20171063,66284,
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,the complete method,64,804,200,550832,550832,1284655,165.103302,20036435,258518,
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,the complete method,64,805,200,552516,552516,1284659,101.31687,20108246,159340,
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,the items of the parents are used first,64,801,200,552070,552070,1284650,17.9469,20263103,28573,lost
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,the items of the parents are used first,64,802,200,552973,552973,1284666,45.308677,20215206,71827,won
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,the items of the parents are used first,64,803,200,552141,552141,1284669,189.906437,20771743,308433,won
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,the items of the parents are used first,64,804,200,552363,552363,1284636,119.301677,20617982,191680,won
+L,sukp_7000_5500_0.005_0.85,MirTS,one thread,the items of the parents are used first,64,805,200,551326,551326,1284670,197.334109,20686151,319159,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,a random part is kept instead of the common items,64,801,200,129866,129866,1122130,58.675027,27691366,127262,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,a random part is kept instead of the common items,64,802,200,129750,129750,1122156,152.328326,27914383,332217,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,a random part is kept instead of the common items,64,803,200,129674,129674,1122019,166.449358,27896932,362818,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,a random part is kept instead of the common items,64,804,200,129648,129648,1122121,20.951027,27941834,45398,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,a random part is kept instead of the common items,64,805,200,129587,129587,1122012,155.904899,27461236,334827,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,all items are used from the beginning,64,801,200,130320,130320,1122133,52.336279,23240803,94733,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,all items are used from the beginning,64,802,200,130323,130323,1122150,74.995641,23113901,135320,tied
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,all items are used from the beginning,64,803,200,129972,129972,1122157,38.458979,22659926,68056,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,all items are used from the beginning,64,804,200,129938,129938,1122172,162.411109,22663316,287481,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,all items are used from the beginning,64,805,200,130030,130030,1122172,196.728574,22678347,348224,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,all trajectories cross,64,801,200,130323,130323,1122150,30.371963,28547965,70397,tied
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,all trajectories cross,64,802,200,130323,130323,1122150,104.92394,28952025,242707,tied
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,all trajectories cross,64,803,200,130323,130323,1122150,60.224907,28313998,130061,won
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,all trajectories cross,64,804,200,130320,130320,1122133,12.83452,28780707,30656,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,all trajectories cross,64,805,200,130425,130425,1122078,30.33107,29499273,73495,won
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,crossover also between equal solutions,64,801,200,130309,130309,1122158,110.675299,26186223,226307,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,crossover also between equal solutions,64,802,200,130246,130246,1122163,127.776877,26839856,268729,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,crossover also between equal solutions,64,803,200,130323,130323,1122150,185.822743,26478466,384092,won
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,crossover also between equal solutions,64,804,200,129955,129955,1122111,194.560456,26474275,402447,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,crossover also between equal solutions,64,805,200,130425,130425,1122078,182.935319,26788994,382934,won
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,crossover of ANRMA,64,801,200,129824,129824,1122132,182.150535,24923223,354349,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,crossover of ANRMA,64,802,200,130215,130215,1122027,159.417211,24802066,308904,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,crossover of ANRMA,64,803,200,130173,130173,1122123,138.02654,24673343,265833,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,crossover of ANRMA,64,804,200,130243,130243,1122126,171.295453,24771931,331721,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,crossover of ANRMA,64,805,200,130194,130194,1122084,164.665628,24855141,319654,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,crossover with an interval of any size,64,801,200,130294,130294,1122139,79.074064,27455189,169615,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,crossover with an interval of any size,64,802,200,130323,130323,1122150,64.804135,26598273,134961,tied
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,crossover with an interval of any size,64,803,200,130309,130309,1122085,178.300165,27379460,381167,tied
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,crossover with an interval of any size,64,804,200,130294,130294,1122139,93.150578,27490994,200089,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,crossover with an interval of any size,64,805,200,130320,130320,1122133,114.746227,27235967,244476,won
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,each life starts with an empty memory,64,801,200,130323,130323,1122150,85.026053,26707277,178120,tied
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,each life starts with an empty memory,64,802,200,130323,130323,1122150,85.510095,26221742,174674,tied
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,each life starts with an empty memory,64,803,200,130309,130309,1122158,111.143894,27139673,236026,tied
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,each life starts with an empty memory,64,804,200,130323,130323,1122150,137.053045,26911388,287887,tied
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,each life starts with an empty memory,64,805,200,130229,130229,1122057,168.630975,26738471,352288,tied
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,entries are always scored at level 0,64,801,200,130323,130323,1122150,86.787653,26304992,178120,tied
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,entries are always scored at level 0,64,802,200,130323,130323,1122150,83.574824,26833588,174674,tied
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,entries are always scored at level 0,64,803,200,130309,130309,1122158,111.115655,27103410,236026,tied
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,entries are always scored at level 0,64,804,200,130323,130323,1122150,135.974272,26843304,285748,tied
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,entries are always scored at level 0,64,805,200,130229,130229,1122057,166.816348,27029956,352288,tied
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,free items do not enter together,64,801,200,130294,130294,1122139,65.735441,28686254,147377,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,free items do not enter together,64,802,200,130323,130323,1122150,55.190421,28711712,123940,tied
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,free items do not enter together,64,803,200,130323,130323,1122150,59.889599,28662823,133982,won
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,free items do not enter together,64,804,200,130309,130309,1122158,91.249751,27828597,197900,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,free items do not enter together,64,805,200,129996,129996,1121898,153.867358,27926633,335330,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,no exits by element,64,801,200,130323,130323,1122150,110.934995,28748456,248232,tied
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,no exits by element,64,802,200,130323,130323,1122150,78.114178,28740264,174674,tied
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,no exits by element,64,803,200,130181,130181,1122140,157.670706,28694373,353054,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,no exits by element,64,804,200,130323,130323,1122150,128.813709,28324549,285748,tied
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,no exits by element,64,805,200,130081,130081,1122115,167.933896,28802299,378164,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,no tabu phase,64,801,200,128693,128693,1122167,90.304676,26076444,182587,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,no tabu phase,64,802,200,128170,128170,1122076,149.928561,26029944,307024,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,no tabu phase,64,803,200,128274,128274,1122026,23.814414,25982316,49014,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,no tabu phase,64,804,200,128584,128584,1121958,172.808633,25678385,345605,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,no tabu phase,64,805,200,128412,128412,1122137,162.81751,25641928,326110,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,no trajectory crosses,64,801,200,129250,129250,1122112,154.495171,22998547,277635,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,no trajectory crosses,64,802,200,129337,129337,1122124,138.614794,23371150,252982,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,no trajectory crosses,64,803,200,129157,129157,1122160,38.944968,23176904,70272,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,no trajectory crosses,64,804,200,129721,129721,1122095,43.831117,23279535,79511,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,no trajectory crosses,64,805,200,128977,128977,1122151,177.249506,23186526,321185,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,only the best exit is examined,64,801,200,130241,130241,1122157,199.090482,28147032,437959,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,only the best exit is examined,64,802,200,130024,130024,1122059,187.495118,27514729,402527,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,only the best exit is examined,64,803,200,130425,130425,1122078,161.896471,27508654,347873,won
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,only the best exit is examined,64,804,200,129778,129778,1122116,11.999291,28127800,26718,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,only the best exit is examined,64,805,200,130323,130323,1122150,88.63169,28339203,197993,won
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,restarts take out items,64,801,200,130034,130034,1122029,198.642019,26707754,414242,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,restarts take out items,64,802,200,130314,130314,1121999,124.768107,27096402,264063,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,restarts take out items,64,803,200,130425,130425,1122078,174.746823,26989589,368522,won
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,restarts take out items,64,804,200,130096,130096,1122112,144.069286,26301090,296877,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,restarts take out items,64,805,200,129869,129869,1122147,31.296478,27220571,67139,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,single life,64,801,200,130050,130050,1122130,121.231724,25900881,247069,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,single life,64,802,200,130010,130010,1122173,71.136199,26577536,148194,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,single life,64,803,200,130320,130320,1122165,112.264946,25591353,226189,won
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,single life,64,804,200,130311,130311,1122142,120.131362,25761158,243116,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,single life,64,805,200,129627,129627,1122128,34.731889,25788022,72135,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,tabu phase with unlimited patience,64,801,200,130292,130292,1122105,190.964206,26958919,402875,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,tabu phase with unlimited patience,64,802,200,130114,130114,1122048,98.25783,26730720,205645,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,tabu phase with unlimited patience,64,803,200,130309,130309,1122085,134.28977,27224202,285313,tied
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,tabu phase with unlimited patience,64,804,200,130311,130311,1122142,77.398988,26661593,160982,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,tabu phase with unlimited patience,64,805,200,130154,130154,1122170,84.271996,27251098,179314,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,the complete method,64,801,200,130323,130323,1122150,84.661471,26988320,178120,
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,the complete method,64,802,200,130323,130323,1122150,83.527783,26842811,174674,
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,the complete method,64,803,200,130309,130309,1122158,113.028039,26655543,236026,
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,the complete method,64,804,200,130323,130323,1122150,138.235531,26422827,285748,
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,the complete method,64,805,200,130229,130229,1122057,165.71332,27198729,352288,
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,the items of the parents are used first,64,801,200,130314,130314,1121999,13.908567,27139894,29364,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,the items of the parents are used first,64,802,200,129976,129976,1122139,39.289501,26702633,82424,lost
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,the items of the parents are used first,64,803,200,130548,130548,1122165,26.901553,27064880,56504,won
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,the items of the parents are used first,64,804,200,130323,130323,1122150,14.765062,26639954,30443,tied
+L,sukp_7000_5500_0.01_0.75,MirTS,one thread,the items of the parents are used first,64,805,200,130323,130323,1122150,51.121436,26995881,108780,won
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,a random part is kept instead of the common items,64,801,200,210142,210142,1290081,160.623727,19189262,240859,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,a random part is kept instead of the common items,64,802,200,207506,207506,1290057,34.605638,18770316,51060,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,a random part is kept instead of the common items,64,803,200,207470,207470,1289990,30.880238,18781604,45454,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,a random part is kept instead of the common items,64,804,200,208336,208336,1290110,90.740975,19166564,136086,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,a random part is kept instead of the common items,64,805,200,209793,209793,1289966,141.031802,19251202,212330,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,all items are used from the beginning,64,801,200,210915,210915,1290134,127.237485,18187907,181062,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,all items are used from the beginning,64,802,200,211824,211824,1290129,126.989674,18531748,183578,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,all items are used from the beginning,64,803,200,213211,213211,1290134,171.101494,18472971,246988,won
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,all items are used from the beginning,64,804,200,213533,213533,1290084,36.334597,18487099,52357,won
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,all items are used from the beginning,64,805,200,214462,214462,1290054,137.967773,18560513,200037,won
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,all trajectories cross,64,801,200,213577,213577,1290124,181.247217,23548923,336147,won
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,all trajectories cross,64,802,200,214389,214389,1290110,198.98161,23248382,361762,won
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,all trajectories cross,64,803,200,212021,212021,1290143,170.725691,24097019,323215,won
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,all trajectories cross,64,804,200,214635,214635,1290092,168.823505,22503288,296101,won
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,all trajectories cross,64,805,200,214146,214146,1290111,37.222111,22916839,67511,won
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,crossover also between equal solutions,64,801,200,211395,211395,1290140,106.315462,19643034,163643,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,crossover also between equal solutions,64,802,200,211505,211505,1290136,134.868913,19715392,208318,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,crossover also between equal solutions,64,803,200,212383,212383,1290102,74.692607,19703815,115323,won
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,crossover also between equal solutions,64,804,200,213768,213768,1290107,162.676725,19720666,250908,won
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,crossover also between equal solutions,64,805,200,212166,212166,1290133,184.840723,19123545,276016,won
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,crossover of ANRMA,64,801,200,206451,206451,1290137,65.566465,18787794,95863,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,crossover of ANRMA,64,802,200,204823,204823,1290125,109.880157,18845266,161329,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,crossover of ANRMA,64,803,200,204595,204595,1290129,144.220593,18757949,211291,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,crossover of ANRMA,64,804,200,205030,205030,1290126,56.008058,18741278,82098,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,crossover of ANRMA,64,805,200,206417,206417,1290108,32.916359,18525868,47775,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,crossover with an interval of any size,64,801,200,212727,212727,1290076,171.552407,19924784,267658,won
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,crossover with an interval of any size,64,802,200,212302,212302,1290126,96.838723,19524600,148017,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,crossover with an interval of any size,64,803,200,212135,212135,1290143,174.000524,19264853,261889,won
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,crossover with an interval of any size,64,804,200,212831,212831,1290123,154.118326,19721493,237170,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,crossover with an interval of any size,64,805,200,211886,211886,1290143,130.563786,19831006,201806,won
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,each life starts with an empty memory,64,801,200,212342,212342,1290137,149.305254,19800088,231133,tied
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,each life starts with an empty memory,64,802,200,212783,212783,1290105,150.465497,19472794,229348,tied
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,each life starts with an empty memory,64,803,200,211718,211718,1290125,92.467251,19143584,138924,tied
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,each life starts with an empty memory,64,804,200,212969,212969,1290143,62.802314,19495279,96145,tied
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,each life starts with an empty memory,64,805,200,211400,211400,1290132,117.693009,19516987,178937,tied
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,entries are always scored at level 0,64,801,200,211437,211437,1290137,111.126912,25411512,220558,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,entries are always scored at level 0,64,802,200,211645,211645,1290122,53.433578,25475220,106652,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,entries are always scored at level 0,64,803,200,212465,212465,1290088,16.85044,25500737,33682,won
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,entries are always scored at level 0,64,804,200,211036,211036,1290091,148.896613,24920819,289359,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,entries are always scored at level 0,64,805,200,212323,212323,1290136,24.010034,24906768,47088,won
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,free items do not enter together,64,801,200,211773,211773,1290117,181.276037,21706812,307305,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,free items do not enter together,64,802,200,212107,212107,1290125,175.147897,21610151,296348,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,free items do not enter together,64,803,200,212795,212795,1290066,177.282146,21812828,302554,won
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,free items do not enter together,64,804,200,210799,210799,1290134,157.126784,22052793,270814,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,free items do not enter together,64,805,200,212096,212096,1290143,106.23408,21913602,182510,won
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,no exits by element,64,801,200,211906,211906,1290138,158.638878,20494132,254456,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,no exits by element,64,802,200,211783,211783,1290107,82.087775,20657813,131760,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,no exits by element,64,803,200,211042,211042,1290129,181.534032,20709133,294323,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,no exits by element,64,804,200,212788,212788,1290011,199.865298,20618897,321996,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,no exits by element,64,805,200,212099,212099,1290133,18.427768,20304617,29679,won
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,no tabu phase,64,801,200,206454,206454,1290128,199.575317,16954904,264688,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,no tabu phase,64,802,200,205588,205588,1290130,66.568796,16755270,86082,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,no tabu phase,64,803,200,205935,205935,1290046,29.826198,17163667,40033,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,no tabu phase,64,804,200,205658,205658,1290096,176.634445,17246924,237737,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,no tabu phase,64,805,200,205965,205965,1290065,192.917508,16970215,255526,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,no trajectory crosses,64,801,200,206127,206127,1290133,80.370928,18293617,115074,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,no trajectory crosses,64,802,200,205768,205768,1290138,31.310472,18187470,44640,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,no trajectory crosses,64,803,200,205997,205997,1290137,86.254502,18191440,122524,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,no trajectory crosses,64,804,200,205077,205077,1290131,69.528439,18174213,98473,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,no trajectory crosses,64,805,200,206417,206417,1290108,33.547318,18190977,47775,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,only the best exit is examined,64,801,200,213186,213186,1290116,37.533324,19538095,57034,won
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,only the best exit is examined,64,802,200,211831,211831,1290100,167.133877,19508192,254718,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,only the best exit is examined,64,803,200,213807,213807,1290128,199.058312,19295369,300510,won
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,only the best exit is examined,64,804,200,211935,211935,1290143,95.643215,19490793,145293,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,only the best exit is examined,64,805,200,211863,211863,1290102,163.268999,19793100,252599,won
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,restarts take out items,64,801,200,212788,212788,1290122,86.756048,19691976,133113,won
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,restarts take out items,64,802,200,212751,212751,1290142,114.617838,19649264,175954,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,restarts take out items,64,803,200,211438,211438,1290100,127.017563,19597001,194416,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,restarts take out items,64,804,200,212093,212093,1290114,114.024277,19740731,175939,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,restarts take out items,64,805,200,212724,212724,1290115,27.901128,19584230,42074,won
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,single life,64,801,200,211015,211015,1290083,193.486249,19176398,289813,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,single life,64,802,200,211289,211289,1290091,145.849845,19516182,222210,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,single life,64,803,200,211528,211528,1290108,172.906045,19242751,260216,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,single life,64,804,200,213312,213312,1290130,173.422733,19019763,258482,won
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,single life,64,805,200,210023,210023,1290120,120.673219,18946415,179954,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,tabu phase with unlimited patience,64,801,200,212469,212469,1290116,129.63868,19316542,196573,won
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,tabu phase with unlimited patience,64,802,200,212186,212186,1290097,159.776758,19635805,244398,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,tabu phase with unlimited patience,64,803,200,212322,212322,1290142,127.873464,19462562,193809,won
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,tabu phase with unlimited patience,64,804,200,212736,212736,1290091,64.478339,19474856,98032,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,tabu phase with unlimited patience,64,805,200,212712,212712,1290131,106.698913,19830267,165135,won
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,the complete method,64,801,200,212342,212342,1290137,153.514249,19257483,231133,
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,the complete method,64,802,200,212783,212783,1290105,149.523862,19610507,229348,
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,the complete method,64,803,200,211718,211718,1290125,89.826845,19730906,138924,
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,the complete method,64,804,200,212969,212969,1290143,62.463722,19598362,96145,
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,the complete method,64,805,200,211400,211400,1290132,117.989477,19468577,178937,
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,the items of the parents are used first,64,801,200,212014,212014,1290140,25.540799,20588279,41268,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,the items of the parents are used first,64,802,200,212795,212795,1290120,196.93366,21029499,323880,won
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,the items of the parents are used first,64,803,200,210710,210710,1290140,49.474293,20757905,81251,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,the items of the parents are used first,64,804,200,210570,210570,1290131,162.391725,21214569,269062,lost
+L,sukp_7000_5500_0.01_0.85,MirTS,one thread,the items of the parents are used first,64,805,200,211658,211658,1290117,180.951967,21017945,296668,won
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,a random part is kept instead of the common items,64,801,200,56110,56110,1140396,38.037497,22027648,65188,won
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,a random part is kept instead of the common items,64,802,200,55986,55986,1140288,6.628323,21543758,10971,lost
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,a random part is kept instead of the common items,64,803,200,56004,56004,1140358,157.732433,21577156,266053,lost
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,a random part is kept instead of the common items,64,804,200,56110,56110,1140396,25.799295,21664798,43790,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,a random part is kept instead of the common items,64,805,200,56022,56022,1140369,88.097579,22027676,152060,lost
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,all items are used from the beginning,64,801,200,56019,56019,1140388,118.781344,18801281,174129,won
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,all items are used from the beginning,64,802,200,55989,55989,1140293,181.618114,18728032,265859,lost
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,all items are used from the beginning,64,803,200,56042,56042,1140379,73.77512,18625654,107177,lost
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,all items are used from the beginning,64,804,200,56070,56070,1140264,48.39511,18717580,71136,lost
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,all items are used from the beginning,64,805,200,56017,56017,1140367,197.187222,18736693,288758,lost
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,all trajectories cross,64,801,200,56110,56110,1140396,47.300379,22551625,85553,won
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,all trajectories cross,64,802,200,56110,56110,1140396,32.729403,22803086,58131,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,all trajectories cross,64,803,200,56110,56110,1140396,74.131531,22372767,128610,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,all trajectories cross,64,804,200,56110,56110,1140396,38.265214,22472687,65436,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,all trajectories cross,64,805,200,56110,56110,1140396,28.894633,22615458,50655,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,crossover also between equal solutions,64,801,200,56037,56037,1140057,72.389259,20707347,117700,won
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,crossover also between equal solutions,64,802,200,56042,56042,1140379,33.591909,21127878,55740,lost
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,crossover also between equal solutions,64,803,200,56070,56070,1140264,199.754138,20956845,327073,lost
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,crossover also between equal solutions,64,804,200,56042,56042,1140379,163.755678,20383823,260859,lost
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,crossover also between equal solutions,64,805,200,56110,56110,1140396,23.075274,21142384,38169,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,crossover of ANRMA,64,801,200,56110,56110,1140396,75.245115,19722243,116044,won
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,crossover of ANRMA,64,802,200,56042,56042,1140379,16.135256,19306408,24074,lost
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,crossover of ANRMA,64,803,200,56110,56110,1140396,173.971179,19891305,270617,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,crossover of ANRMA,64,804,200,56110,56110,1140396,160.667664,19719991,247637,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,crossover of ANRMA,64,805,200,56110,56110,1140396,98.208612,19738098,151315,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,crossover with an interval of any size,64,801,200,56042,56042,1140379,66.871606,20694529,108263,won
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,crossover with an interval of any size,64,802,200,56110,56110,1140396,24.844653,21258235,41060,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,crossover with an interval of any size,64,803,200,56110,56110,1140396,117.518213,20993006,192989,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,crossover with an interval of any size,64,804,200,56019,56019,1140388,161.952106,21012749,266232,lost
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,crossover with an interval of any size,64,805,200,56110,56110,1140396,184.886332,21188520,306091,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,each life starts with an empty memory,64,801,200,56037,56037,1140057,191.232813,20434496,305327,won
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,each life starts with an empty memory,64,802,200,56110,56110,1140396,26.04248,21047504,43260,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,each life starts with an empty memory,64,803,200,56042,56042,1140379,69.956523,20820496,114033,lost
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,each life starts with an empty memory,64,804,200,56110,56110,1140396,55.553801,20820362,90505,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,each life starts with an empty memory,64,805,200,56110,56110,1140396,20.71343,21113362,34085,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,entries are always scored at level 0,64,801,200,56008,56008,1140035,80.127421,20778173,130022,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,entries are always scored at level 0,64,802,200,56110,56110,1140396,25.91605,21211312,43260,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,entries are always scored at level 0,64,803,200,56110,56110,1140396,156.006469,20938128,255542,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,entries are always scored at level 0,64,804,200,56110,56110,1140396,58.372357,21046363,96117,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,entries are always scored at level 0,64,805,200,56110,56110,1140396,20.710577,21157267,34085,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,free items do not enter together,64,801,200,56008,56008,1140035,75.074644,22189957,130022,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,free items do not enter together,64,802,200,56110,56110,1140396,24.774066,22189125,43260,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,free items do not enter together,64,803,200,56110,56110,1140396,148.065922,22050686,255542,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,free items do not enter together,64,804,200,56110,56110,1140396,55.831269,22011543,96117,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,free items do not enter together,64,805,200,56110,56110,1140396,19.830009,22091802,34085,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,no exits by element,64,801,200,56008,56008,1140035,75.166516,22158518,130022,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,no exits by element,64,802,200,56110,56110,1140396,24.979568,22002365,43260,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,no exits by element,64,803,200,56110,56110,1140396,146.538892,22280405,255542,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,no exits by element,64,804,200,56110,56110,1140396,55.487465,22141748,96117,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,no exits by element,64,805,200,56110,56110,1140396,19.754855,22184970,34085,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,no tabu phase,64,801,200,55659,55659,1140345,53.42677,21167532,88973,lost
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,no tabu phase,64,802,200,55787,55787,1140026,120.689095,20815066,195122,lost
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,no tabu phase,64,803,200,55720,55720,1140280,94.895007,20525134,152423,lost
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,no tabu phase,64,804,200,55713,55713,1140393,96.358004,20797620,153249,lost
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,no tabu phase,64,805,200,55825,55825,1140175,78.489009,21091811,127653,lost
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,no trajectory crosses,64,801,200,56015,56015,1140381,30.727153,18831092,45500,won
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,no trajectory crosses,64,802,200,55989,55989,1140293,67.845275,18910769,100347,lost
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,no trajectory crosses,64,803,200,56022,56022,1140369,182.086954,18922143,269217,lost
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,no trajectory crosses,64,804,200,55962,55962,1140339,139.92081,18917260,206587,lost
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,no trajectory crosses,64,805,200,55941,55941,1140397,131.970772,18587935,191754,lost
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,only the best exit is examined,64,801,200,56019,56019,1140388,47.299145,21825022,80204,won
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,only the best exit is examined,64,802,200,56042,56042,1140379,147.219288,22402959,258451,lost
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,only the best exit is examined,64,803,200,56042,56042,1140379,199.983131,21958854,343147,lost
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,only the best exit is examined,64,804,200,55986,55986,1140288,123.81393,22517917,218440,lost
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,only the best exit is examined,64,805,200,56008,56008,1140035,165.872253,22370758,289882,lost
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,restarts take out items,64,801,200,56110,56110,1140396,98.433648,20994628,161650,won
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,restarts take out items,64,802,200,56110,56110,1140396,83.809215,21203081,139207,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,restarts take out items,64,803,200,56037,56037,1140057,128.74847,21118939,213058,lost
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,restarts take out items,64,804,200,56110,56110,1140396,25.010452,21064431,41677,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,restarts take out items,64,805,200,56042,56042,1140379,40.451049,20823348,65615,lost
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,single life,64,801,200,56110,56110,1140396,113.604968,20684683,182653,won
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,single life,64,802,200,56110,56110,1140396,25.930224,21197537,43260,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,single life,64,803,200,56110,56110,1140396,123.846971,21154150,205146,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,single life,64,804,200,55989,55989,1140293,196.712987,20462974,314701,lost
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,single life,64,805,200,56110,56110,1140396,21.042373,20741891,34085,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,tabu phase with unlimited patience,64,801,200,56110,56110,1140396,91.074098,21208472,151418,won
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,tabu phase with unlimited patience,64,802,200,56110,56110,1140396,42.607818,21101390,70257,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,tabu phase with unlimited patience,64,803,200,56042,56042,1140379,83.906921,21300919,139453,lost
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,tabu phase with unlimited patience,64,804,200,55989,55989,1140293,186.460001,21194782,308684,lost
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,tabu phase with unlimited patience,64,805,200,56042,56042,1140379,195.860742,21080527,322841,lost
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,the complete method,64,801,200,56008,56008,1140035,79.298085,20996102,130022,
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,the complete method,64,802,200,56110,56110,1140396,26.739156,20551216,43260,
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,the complete method,64,803,200,56110,56110,1140396,156.03466,20938966,255542,
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,the complete method,64,804,200,56110,56110,1140396,59.950787,20484630,96117,
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,the complete method,64,805,200,56110,56110,1140396,21.386582,20511209,34085,
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,the items of the parents are used first,64,801,200,56110,56110,1140396,49.069079,20939857,79938,won
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,the items of the parents are used first,64,802,200,56110,56110,1140396,76.952788,20942990,125657,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,the items of the parents are used first,64,803,200,56110,56110,1140396,112.19178,21164752,185699,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,the items of the parents are used first,64,804,200,56110,56110,1140396,45.18151,20409424,72311,tied
+L,sukp_7000_5500_0.02_0.75,MirTS,one thread,the items of the parents are used first,64,805,200,56110,56110,1140396,136.432146,20402012,216607,tied
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,a random part is kept instead of the common items,64,801,200,85033,85033,1286536,88.827739,22872133,158662,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,a random part is kept instead of the common items,64,802,200,85350,85350,1286712,47.591457,23455026,87067,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,a random part is kept instead of the common items,64,803,200,84847,84847,1286699,97.544975,22882868,175037,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,a random part is kept instead of the common items,64,804,200,84731,84731,1286734,127.360153,23586039,234872,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,a random part is kept instead of the common items,64,805,200,84759,84759,1286586,84.300659,23319588,153617,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,all items are used from the beginning,64,801,200,85318,85318,1286692,131.479055,20945980,215494,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,all items are used from the beginning,64,802,200,85316,85316,1286636,74.11382,21021314,121675,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,all items are used from the beginning,64,803,200,85343,85343,1286678,125.14059,20927857,204344,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,all items are used from the beginning,64,804,200,85397,85397,1286726,178.268129,21009216,292444,won
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,all items are used from the beginning,64,805,200,85735,85735,1286736,192.766632,20660740,310794,won
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,all trajectories cross,64,801,200,85493,85493,1286659,61.625957,24937986,119921,won
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,all trajectories cross,64,802,200,85493,85493,1286659,8.136785,24894059,16676,tied
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,all trajectories cross,64,803,200,85493,85493,1286659,20.88627,25108039,41606,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,all trajectories cross,64,804,200,85493,85493,1286659,176.412469,24463351,338034,won
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,all trajectories cross,64,805,200,85854,85854,1286737,174.936713,24817730,338080,won
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,crossover also between equal solutions,64,801,200,85410,85410,1286706,20.781264,23449745,38265,tied
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,crossover also between equal solutions,64,802,200,85904,85904,1286694,72.958685,23347494,132708,won
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,crossover also between equal solutions,64,803,200,85904,85904,1286694,14.573823,23318934,26259,tied
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,crossover also between equal solutions,64,804,200,85505,85505,1286741,153.783873,23350656,281238,won
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,crossover also between equal solutions,64,805,200,85633,85633,1286706,70.197297,23349284,128035,won
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,crossover of ANRMA,64,801,200,85243,85243,1286720,89.029038,22209534,154615,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,crossover of ANRMA,64,802,200,85217,85217,1286588,70.766942,21894334,121029,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,crossover of ANRMA,64,803,200,85397,85397,1286726,47.992342,22262214,83044,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,crossover of ANRMA,64,804,200,85492,85492,1286690,111.96994,21886732,191570,won
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,crossover of ANRMA,64,805,200,85298,85298,1286683,142.335078,22279965,248248,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,crossover with an interval of any size,64,801,200,85493,85493,1286659,28.525713,23667944,52444,won
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,crossover with an interval of any size,64,802,200,85442,85442,1286612,6.823304,23439406,12648,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,crossover with an interval of any size,64,803,200,85904,85904,1286694,114.804141,22961568,206233,tied
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,crossover with an interval of any size,64,804,200,85534,85534,1286664,58.210168,23710658,107760,won
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,crossover with an interval of any size,64,805,200,85493,85493,1286659,117.860915,22994923,211829,won
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,each life starts with an empty memory,64,801,200,85410,85410,1286706,23.972252,23463816,43951,tied
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,each life starts with an empty memory,64,802,200,85574,85574,1286726,149.998413,23331232,273106,won
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,each life starts with an empty memory,64,803,200,85904,85904,1286694,20.019416,22689166,35371,tied
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,each life starts with an empty memory,64,804,200,85416,85416,1286677,164.920446,23608142,304526,won
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,each life starts with an empty memory,64,805,200,85413,85413,1286707,54.227976,23352336,98430,tied
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,entries are always scored at level 0,64,801,200,85410,85410,1286706,28.88229,23502460,52547,tied
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,entries are always scored at level 0,64,802,200,85493,85493,1286659,58.340614,23301732,106205,tied
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,entries are always scored at level 0,64,803,200,85904,85904,1286694,19.516941,23338314,35371,tied
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,entries are always scored at level 0,64,804,200,85360,85360,1286679,157.754168,23354452,288301,tied
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,entries are always scored at level 0,64,805,200,85413,85413,1286707,53.980233,23410345,98430,tied
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,free items do not enter together,64,801,200,85493,85493,1286659,140.82117,24524937,269553,won
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,free items do not enter together,64,802,200,85436,85436,1286607,22.13531,24648808,43008,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,free items do not enter together,64,803,200,85530,85530,1286730,194.030387,24777129,375453,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,free items do not enter together,64,804,200,85493,85493,1286659,146.401148,24616351,281591,won
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,free items do not enter together,64,805,200,85410,85410,1286706,84.64404,24298788,160534,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,no exits by element,64,801,200,85410,85410,1286706,27.385533,24811357,52547,tied
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,no exits by element,64,802,200,85493,85493,1286659,54.969518,24706388,106205,tied
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,no exits by element,64,803,200,85904,85904,1286694,18.775658,24355282,35371,tied
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,no exits by element,64,804,200,85604,85604,1286721,192.105982,24473943,367154,won
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,no exits by element,64,805,200,85413,85413,1286707,50.785209,24911773,98430,tied
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,no tabu phase,64,801,200,83226,83226,1286736,163.293883,20989269,268173,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,no tabu phase,64,802,200,83928,83928,1286716,196.410231,21598816,331704,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,no tabu phase,64,803,200,83622,83622,1286705,82.50095,21302162,137139,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,no tabu phase,64,804,200,84103,84103,1286688,33.120285,21246319,55060,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,no tabu phase,64,805,200,83280,83280,1286707,143.539388,21459881,240469,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,no trajectory crosses,64,801,200,84605,84605,1286706,176.647098,20997730,290008,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,no trajectory crosses,64,802,200,84544,84544,1286549,128.013549,21199790,211993,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,no trajectory crosses,64,803,200,84903,84903,1286717,193.862174,21195360,321191,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,no trajectory crosses,64,804,200,84701,84701,1286732,111.025203,20996448,182105,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,no trajectory crosses,64,805,200,84392,84392,1286711,11.282201,21065975,18873,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,only the best exit is examined,64,801,200,85410,85410,1286706,163.00622,24416893,312181,tied
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,only the best exit is examined,64,802,200,85396,85396,1286489,31.400531,24183502,58574,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,only the best exit is examined,64,803,200,85410,85410,1286706,97.944032,24074166,184239,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,only the best exit is examined,64,804,200,85341,85341,1286656,8.708972,23695684,16425,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,only the best exit is examined,64,805,200,85279,85279,1286707,65.086736,23727179,120817,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,restarts take out items,64,801,200,85410,85410,1286706,14.187789,23220993,25930,tied
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,restarts take out items,64,802,200,85493,85493,1286659,115.328711,23509168,212969,tied
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,restarts take out items,64,803,200,85471,85471,1286740,82.489989,23537577,151925,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,restarts take out items,64,804,200,85493,85493,1286659,146.283093,23421186,268728,won
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,restarts take out items,64,805,200,85397,85397,1286726,129.883096,23272582,236527,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,single life,64,801,200,85493,85493,1286659,54.963575,22554748,97713,won
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,single life,64,802,200,85442,85442,1286612,6.890016,22489844,12648,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,single life,64,803,200,85904,85904,1286694,19.416985,22866727,35371,tied
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,single life,64,804,200,85410,85410,1286706,188.005741,23149453,340500,won
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,single life,64,805,200,84988,84988,1286622,195.834887,23165366,354418,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,tabu phase with unlimited patience,64,801,200,85600,85600,1286648,180.713566,23145970,326575,won
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,tabu phase with unlimited patience,64,802,200,85493,85493,1286659,69.825703,22918025,125643,tied
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,tabu phase with unlimited patience,64,803,200,85904,85904,1286694,18.454452,23327513,33530,tied
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,tabu phase with unlimited patience,64,804,200,85605,85605,1286714,118.237154,22906232,211387,won
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,tabu phase with unlimited patience,64,805,200,85493,85493,1286659,185.620978,22887118,331967,won
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,the complete method,64,801,200,85410,85410,1286706,29.409503,23086540,52547,
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,the complete method,64,802,200,85493,85493,1286659,58.429723,23256513,106205,
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,the complete method,64,803,200,85904,85904,1286694,19.601814,23162075,35371,
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,the complete method,64,804,200,85360,85360,1286679,157.170545,23444305,288301,
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,the complete method,64,805,200,85413,85413,1286707,53.790011,23501313,98430,
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,the items of the parents are used first,64,801,200,85397,85397,1286726,195.990102,23717165,363308,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,the items of the parents are used first,64,802,200,85493,85493,1286659,109.037269,23303943,199045,tied
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,the items of the parents are used first,64,803,200,85410,85410,1286706,44.415358,23899137,82718,lost
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,the items of the parents are used first,64,804,200,85410,85410,1286706,62.164236,24011305,116447,won
+L,sukp_7000_5500_0.02_0.85,MirTS,one thread,the items of the parents are used first,64,805,200,85904,85904,1286694,124.90334,23998627,234970,won

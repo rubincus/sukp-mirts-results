@@ -1,0 +1,61 @@
+set,instance,method,hardware,variant,trajectories,seed,time_limit_s,profit,solution_profit,weight,seconds_to_best,moves,moves_per_trajectory_to_best
+III,sukp_3000_3000_0.10_0.75,MirTS-GPU,graphics card,each life starts with an empty memory,336,421,60,9175,9175,602002,0.100517,525302064,2596
+III,sukp_3000_3000_0.10_0.75,MirTS-GPU,graphics card,each life starts with an empty memory,336,422,60,9175,9175,602002,0.250704,525262752,6485
+III,sukp_3000_3000_0.10_0.75,MirTS-GPU,graphics card,each life starts with an empty memory,336,423,60,9175,9175,602002,0.003691,525314832,63
+III,sukp_3000_3000_0.10_0.75,MirTS-GPU,graphics card,each life starts with an empty memory,336,424,60,9175,9175,602002,0.370342,525347088,9595
+III,sukp_3000_3000_0.10_0.75,MirTS-GPU,graphics card,each life starts with an empty memory,336,425,60,9175,9175,602002,0.310013,525470736,8085
+III,sukp_3000_3000_0.10_0.75,MirTS-GPU,graphics card,each life starts with an empty memory,336,426,60,9175,9175,602002,1.2099,525302064,31511
+III,sukp_3000_3000_0.10_0.75,MirTS-GPU,graphics card,each life starts with an empty memory,336,427,60,9175,9175,602002,0.850089,525326592,22115
+III,sukp_3000_3000_0.10_0.75,MirTS-GPU,graphics card,each life starts with an empty memory,336,428,60,9175,9175,602002,1.09,525458640,28377
+III,sukp_3000_3000_0.10_0.75,MirTS-GPU,graphics card,each life starts with an empty memory,336,429,60,9175,9175,602002,0.250021,525099120,6497
+III,sukp_3000_3000_0.10_0.75,MirTS-GPU,graphics card,each life starts with an empty memory,336,430,60,9175,9175,602002,0.100652,525147840,2581
+III,sukp_3000_3000_0.10_0.75,MirTS-GPU,graphics card,the complete method,336,421,60,9175,9175,602002,0.100307,529870656,2600
+III,sukp_3000_3000_0.10_0.75,MirTS-GPU,graphics card,the complete method,336,422,60,9175,9175,602002,0.250249,529282320,6486
+III,sukp_3000_3000_0.10_0.75,MirTS-GPU,graphics card,the complete method,336,423,60,9175,9175,602002,0.003272,529398240,63
+III,sukp_3000_3000_0.10_0.75,MirTS-GPU,graphics card,the complete method,336,424,60,9175,9175,602002,0.369881,529329360,9620
+III,sukp_3000_3000_0.10_0.75,MirTS-GPU,graphics card,the complete method,336,425,60,9175,9175,602002,0.310032,529681824,8038
+III,sukp_3000_3000_0.10_0.75,MirTS-GPU,graphics card,the complete method,336,426,60,9175,9175,602002,0.429781,529221168,11183
+III,sukp_3000_3000_0.10_0.75,MirTS-GPU,graphics card,the complete method,336,427,60,9175,9175,602002,0.670128,529094832,17447
+III,sukp_3000_3000_0.10_0.75,MirTS-GPU,graphics card,the complete method,336,428,60,9175,9175,602002,0.42984,529184544,11125
+III,sukp_3000_3000_0.10_0.75,MirTS-GPU,graphics card,the complete method,336,429,60,9175,9175,602002,0.249963,529059552,6488
+III,sukp_3000_3000_0.10_0.75,MirTS-GPU,graphics card,the complete method,336,430,60,9175,9175,602002,0.100454,529251744,2577
+III,sukp_5000_4850_0.10_0.75,MirTS-GPU,graphics card,each life starts with an empty memory,336,421,60,9207,9207,1015907,1.30142,248190768,16013
+III,sukp_5000_4850_0.10_0.75,MirTS-GPU,graphics card,each life starts with an empty memory,336,422,60,9207,9207,1015907,0.192672,248294928,2367
+III,sukp_5000_4850_0.10_0.75,MirTS-GPU,graphics card,each life starts with an empty memory,336,423,60,9207,9207,1015907,0.311986,248335248,3847
+III,sukp_5000_4850_0.10_0.75,MirTS-GPU,graphics card,each life starts with an empty memory,336,424,60,9207,9207,1015907,1.121375,248358096,13810
+III,sukp_5000_4850_0.10_0.75,MirTS-GPU,graphics card,each life starts with an empty memory,336,425,60,9207,9207,1015907,0.432208,248446800,5315
+III,sukp_5000_4850_0.10_0.75,MirTS-GPU,graphics card,each life starts with an empty memory,336,426,60,9207,9207,1015907,1.571415,248377584,19332
+III,sukp_5000_4850_0.10_0.75,MirTS-GPU,graphics card,each life starts with an empty memory,336,427,60,9207,9207,1015907,2.470349,248277792,30436
+III,sukp_5000_4850_0.10_0.75,MirTS-GPU,graphics card,each life starts with an empty memory,336,428,60,9207,9207,1015907,0.911452,248150448,11239
+III,sukp_5000_4850_0.10_0.75,MirTS-GPU,graphics card,each life starts with an empty memory,336,429,60,9207,9207,1015907,0.491761,248208912,6039
+III,sukp_5000_4850_0.10_0.75,MirTS-GPU,graphics card,each life starts with an empty memory,336,430,60,9207,9207,1015907,4.809354,248412528,59239
+III,sukp_5000_4850_0.10_0.75,MirTS-GPU,graphics card,the complete method,336,421,60,9207,9207,1015907,4.837939,248239488,59669
+III,sukp_5000_4850_0.10_0.75,MirTS-GPU,graphics card,the complete method,336,422,60,9207,9207,1015907,0.192671,248258976,2369
+III,sukp_5000_4850_0.10_0.75,MirTS-GPU,graphics card,the complete method,336,423,60,9207,9207,1015907,0.31209,248179008,3834
+III,sukp_5000_4850_0.10_0.75,MirTS-GPU,graphics card,the complete method,336,424,60,9207,9207,1015907,1.001012,248287200,12348
+III,sukp_5000_4850_0.10_0.75,MirTS-GPU,graphics card,the complete method,336,425,60,9207,9207,1015907,0.432293,248118192,5315
+III,sukp_5000_4850_0.10_0.75,MirTS-GPU,graphics card,the complete method,336,426,60,9207,9207,1015907,1.031217,248071152,12682
+III,sukp_5000_4850_0.10_0.75,MirTS-GPU,graphics card,the complete method,336,427,60,9207,9207,1015907,1.961304,248241840,24136
+III,sukp_5000_4850_0.10_0.75,MirTS-GPU,graphics card,the complete method,336,428,60,9207,9207,1015907,0.911999,248012016,11240
+III,sukp_5000_4850_0.10_0.75,MirTS-GPU,graphics card,the complete method,336,429,60,9207,9207,1015907,0.492171,248169264,6070
+III,sukp_5000_4850_0.10_0.75,MirTS-GPU,graphics card,the complete method,336,430,60,9207,9207,1015907,1.930863,248105088,23804
+III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,each life starts with an empty memory,336,421,60,8085,8085,1133019,0.006177,245709072,63
+III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,each life starts with an empty memory,336,422,60,8085,8085,1133019,0.041756,245684208,511
+III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,each life starts with an empty memory,336,423,60,8085,8085,1133019,0.041428,245730576,511
+III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,each life starts with an empty memory,336,424,60,8094,8094,1133415,48.213255,245726544,587377
+III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,each life starts with an empty memory,336,425,60,8094,8094,1133415,24.53365,245969136,299400
+III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,each life starts with an empty memory,336,426,60,8085,8085,1133019,0.021984,245618688,255
+III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,each life starts with an empty memory,336,427,60,8085,8085,1133019,0.042146,245797104,511
+III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,each life starts with an empty memory,336,428,60,8085,8085,1133019,0.041487,245805840,511
+III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,each life starts with an empty memory,336,429,60,8085,8085,1133019,0.041393,245882784,511
+III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,each life starts with an empty memory,336,430,60,8085,8085,1133019,0.041991,245767536,511
+III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,the complete method,336,421,60,8094,8094,1133415,6.009616,243757248,72914
+III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,the complete method,336,422,60,8094,8094,1133415,6.788261,243691392,82284
+III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,the complete method,336,423,60,8094,8094,1133415,5.408599,243823104,65516
+III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,the complete method,336,424,60,8094,8094,1133415,3.550845,243615456,43051
+III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,the complete method,336,425,60,8094,8094,1133415,6.249644,243946080,75812
+III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,the complete method,336,426,60,8094,8094,1133415,11.465063,243713232,138763
+III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,the complete method,336,427,60,8094,8094,1133415,10.26681,243883584,124305
+III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,the complete method,336,428,60,8094,8094,1133415,20.791277,243821424,251548
+III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,the complete method,336,429,60,8094,8094,1133415,4.899453,243871824,59529
+III,sukp_5000_4850_0.15_0.85,MirTS-GPU,graphics card,the complete method,336,430,60,8094,8094,1133415,10.38518,243872832,125834

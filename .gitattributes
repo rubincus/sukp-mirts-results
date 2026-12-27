@@ -1,2 +1,4 @@
-# Preserve exact data/source bytes and their recorded SHA-256 hashes.
-* -text
+* text=auto eol=lf
+data/** -text
+solutions/** -text
+instances/** -text

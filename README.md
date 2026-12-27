@@ -1,104 +1,171 @@
-# GPU-RNTS for the Set-Union Knapsack Problem: results and reproducibility
+# Set-union knapsack problem: new instances, values and solutions of a tabu search derived from the structure of the problem
 
-This archive contains the solution witnesses, experimental observations, published comparison data, and figure/table scripts supporting the SUKP study by **Jose Garcia**, Pontificia Universidad Católica de Valparaíso, Chile. Contact: **jose.garcia@pucv.cl**.
+In the set-union knapsack problem (SUKP), each item earns a profit and needs a set of elements, and each element has a weight that is paid
+once. A solution is a set of items, and the total weight of the elements that they need cannot exceed the capacity.
 
-The independent verifier and all analysis scripts run on the CPU. They do not require the private optimizer or CUDA. This repository contains no optimizer implementation, CUDA kernels, or temperature-controller source.
+This repository holds the data of the computational study of MirTS (mirror tabu search), a tabu search for the SUKP whose decisions are
+derived from the structure of the problem. MirTS runs on one processor thread, and MirTS-GPU is the same search on a graphics card. The
+repository has 48 new instances with 5,000 to 10,000 items, 12 instances used for tuning, and the value and the solution of each of the
+10,044 runs. Every solution can be checked with the script included here.
 
-## What is included
+## Contents
 
-| Study | Instances | Runs | Nominal search budget |
-|---|---:|---:|---|
-| Main benchmark | 132: Set I 60, Set II 54, Set III 18 | 1320: ten per instance | 200 s for 130 instances; 500 s for two Set III instances |
-| Paired temperature comparison | 3 from Set III | 60: two policies × ten seeds × three instances | 800 s |
-| Initial parameter screening | 6 selected cases | 108 | 200 s |
-| Fixed-temperature confirmation | 6 selected cases | 120 | 200 s |
-
-The archive provides **132 best solution witnesses**, **1608 run certificates**, and the complete exported observations for these four studies. The last two studies are exploratory evidence and are not additional repetitions of the main benchmark. The 60 temperature runs also remain separate.
-
-At the assigned main-benchmark budgets, GPU-RNTS matches all **132 published BKV**, with **1291 attainments in 1320 runs**. At the common 200-second observation limit it matches 131 BKV, with 1286 attainments. Against the published ANRMA averages, its main-benchmark averages are higher/equal/lower on **16/112/4** instances. These are comparisons with the reported numerical values; matching a BKV is not a proof of optimality.
-
-The baseline uses 128 trajectories, fixed temperature 0.03, stagnation threshold 300, and mixed restarts. A trajectory is an internal search process, not an independent experimental repetition. The two 500-second cases are `SUKP_Set_III:sukp_4850_5000_0.15_0.85` and `SUKP_Set_III:sukp_5000_4850_0.10_0.75`.
-
-## Quick start
-
-Clone the archive with ordinary Git; Git LFS is not required:
-
-```bash
-git clone https://github.com/rubincus/sukp-gpu-rnts-results.git
-cd sukp-gpu-rnts-results
-python tools/check_integrity.py
-python verify_solutions.py
-python verify_solutions.py --all --report verification/local_audit.json
-```
-
-Use Python **3.10 or later** for the verifier, which uses only the standard library. Its default checks the 132 best witnesses. `--all` checks those witnesses plus all 1608 run certificates, for **1740 checks**. The archive was independently checked with zero failures before publication; see `verification/independent_certificate_audit.json`.
-
-To verify one witness:
-
-```bash
-python verify_solutions.py --solution solutions/best/SUKP_Set_I/sukp_1000_1000_0.10_0.75.json
-```
-
-Optionally pass `--instance path/to/original.txt` to use a separately downloaded original input. Compressed `.txt.gz` inputs are also supported. The input must match the declared SHA-256 digest. Dataset-qualified identities prevent similarly named instances from different sets from being confused.
-
-For each certificate, the checker independently reconstructs the selected items' complete element union and checks exact integer profit, union weight, capacity, dimensions, input identity, and selection hash. An element covered by multiple selected items is charged once. Invalid inputs, duplicated or out-of-range indices, altered claims, and infeasible selections cause failure. The checker verifies final selections; it does not certify global optimality, discovery times, or overwritten intermediate selections.
-
-## Reproduce the numerical checks, figures, and tables
-
-Use Python **3.11 or later** with the pinned NumPy/Matplotlib versions for artifact generation.
-
-```bash
-python -m pip install -r requirements.txt
-python -m unittest discover -s tests -v
-python analysis/check_raw_evidence.py
-python analysis/rebuild_artifacts.py
-```
-
-`check_raw_evidence.py` checks the compressed log hashes, links all 1608 raw observations to their certificates, and recomputes the main benchmark's Best, Avg and sample std from its 1320 original run observations. `rebuild_artifacts.py` generates all **three figures and seven numerical tables** used in manuscript revision 7 and its supplement. No GPU or private code is used.
-
-| Output | Script / evidence |
+| File | Content |
 |---|---|
-| `figures/cuda_execution.*` | `analysis/draw_cuda_execution.py`: architecture schematic |
-| `figures/reference_attainment.*` | `analysis/rebuild_artifacts.py`: main-benchmark reference arrivals |
-| `figures/memory_diversity.*` | `analysis/build_review_analyses.py`: structural-distance diagnostics |
-| `tables/full_I.tex`, `full_II.tex`, `full_III.tex`, `times.tex` | `analysis/build_group_tables.py`: per-instance literature comparisons and timing |
-| `tables/temperature.tex` | `analysis/build_temperature_table.py`: completed 800 s comparison |
-| `tables/budget_summary.tex`, `temperature_paired.tex` | `analysis/build_review_analyses.py`: common-budget and paired analyses |
+| `instances/L`, `instances/XL` | the new instances: 30 with 5,000 to 7,000 items (Set L) and 18 with 8,000 to 10,000 (Set XL) |
+| `instances/tuning-sparse`, `instances/tuning-dense` | the twelve instances used to tune the parameters |
+| `data/instances.csv` | size, density, capacity and SHA-256 of the 192 instances |
+| `data/best_known_values.csv` | best published and best known value of the 180 instances of the study, and the methods and the number of runs that reach it |
+| `data/indicators.csv` | the quantities that say where each decision of the method should matter |
+| `data/gain_seen_by_each_level.csv` | fraction of the exact gain that levels 0 and 1 see, in the 66 instances of Sets III, L and XL |
+| `data/tuning_instances.csv` | reference value of the six dense tuning instances, and best profit found in the twelve |
+| `data/runs_*.csv` | one row per run |
+| `data/lives_*.csv` | one row per complete life of a run: its number, its end in moves, and its best profit |
+| `data/speed_*.csv` | seconds of the same search on the card and with 1 to 32 processor threads, by the number of trajectories on the card, and by the way of evaluating the moves |
+| `data/check_card_and_processor.csv` | 30 test runs made on the card and on the processor, and the arrays in which they differ |
+| `solutions/runs_*.jsonl.gz` | the same runs, with the items of the best solution and the improvements during the run (seconds, profit and, for MirTS and MirTS-GPU, moves of each trajectory) |
+| `solutions/best_known_solutions.json` | the solution behind each best known value |
+| `scripts/verify_solutions.py` | recomputes the profit and the weight of every solution |
 
-The scripts overwrite generated artifacts. Numerical tables reproduce the archived manuscript values; PDF metadata or rendering can vary with software versions. The environment used for publication checks is recorded in `verification/package_validation.json`.
+## Runs
 
-![Observed reference attainment](figures/reference_attainment.png)
+An instance is identified by `set` and `instance` together. The groups of runs are:
 
-## Files and provenance
+- `runs_one_thread_published`: the 132 published instances with one processor thread: MirTS and ANRMA (1,320 runs). A run of MirTS ends when it reaches the best known value. A run of ANRMA uses its whole limit, which was first 20 s. When it did not reach the best known value, it was repeated with the same seed and with 100, 500 and 1,000 s, up to the limit of the instance. The last run of each seed is given.
+- `runs_one_thread_new`: the 48 new instances with one processor thread (960 runs): MirTS, ANRMA and KBTS with 1,000 s, and ANRMA also with 200 s. These 240 runs of 200 s were a trial before the comparison. They make the same searches as those of 1,000 s with the same seed, which take about 9% longer to reach the same solutions. The study reads the values at 200 s in the runs of 1,000 s, for both methods.
+- `runs_card_published`: the 132 published instances on the graphics card, 5 s in Sets I and II and 60 s in Set III (660 runs).
+- `runs_card_new`: the 48 new instances on the graphics card, 60 s (240 runs).
+- `runs_card_1000s`: one run of 1,000 s on the graphics card for each of the 48 new instances and of the 12 of Set III with 2,850 items or more (60 runs).
+- `runs_ablation_twelve`: one decision changed at a time, on the card, in six instances of Set L and six of Set III, and the two levels of the entries in all the new instances (1,530 runs). In the other 42 new instances, the runs of the complete method are those with the level given by `entries_scored_at_level` in `data/indicators.csv`, because the rule of the method chooses it before the search.
+- `runs_ablation_new_value`: the same variants in the instance whose best published value was improved (90 runs).
+- `runs_ablation_new_instances`: four of the variants in the other 42 new instances (840 runs). They use the seeds of `runs_ablation_twelve`, which has the runs of the complete method.
+- `runs_ablation_joint`: the joint variant in the 48 new instances (240 runs). They use the seeds of `runs_ablation_twelve`, which has the runs of the complete method.
+- `runs_tabu_memory`: keeping or clearing the tabu memory between lives (60 runs).
+- `runs_ablation_one_thread`: the variants with one processor thread, in the same twelve instances (1,080 runs).
+- `runs_one_thread_trajectories`: MirTS with 16, 32, 64, 128 and 256 trajectories on the twelve tuning instances (264 runs). Five seeds, and two with 256.
+- `runs_sensitivity`: one parameter moved at a time, on the twelve tuning instances (2,700 runs).
 
-| Path | Contents |
+| Column | Meaning |
 |---|---|
-| `instances/manifest.json` | Exact original input digests, dimensions, capacities, BKV and attribution |
-| `instances/SUKP_Set_*/` | All 132 original numerical inputs, individually gzip-compressed |
-| `solutions/best/` | One best main-benchmark witness per instance |
-| `solutions/summary.csv` | BKV, Best, Avg, sample std, run counts, budgets and witness paths |
-| `solutions/all_runs/` | Final certificates for every archived run |
-| `data/raw/` | 53 gzip JSONL chunks with complete traces, diagnostics and final selections |
-| `data/raw/manifest.json` | Chunk hashes, original full-log hashes and record counts |
-| `data/audited_132.json`, `run_results.csv`, `instance_results.csv` | Main benchmark and measurement definitions |
-| `data/published_*_instances.csv` | Published values with algorithm and source provenance |
-| `data/temperature_800/` | Protocol, completed observations and independent temperature audits |
-| `data/exploratory/`, `exploratory_inventory/` | Prior parameter studies, with their separate scope |
-| `data/review_evidence_v6.json`, `graybox_diagnostic.json` | Observations used by the structural and common-cutoff analyses |
-| `data/evaluator_validation/` | Historical evaluator correctness reports; not a performance experiment |
-| `analysis/`, `figures/`, `tables/` | CPU-only generation scripts and their outputs |
-| `verification/` | Archive verification results |
-| `provenance/`, `SHA256SUMS.json` | Export history and archive integrity |
-| `references.bib` | Bibliographic metadata for the associated study |
+| `method` | MirTS (one processor thread), MirTS-GPU (graphics card), ANRMA (Wei et al., 2026, with the program of its authors) or KBTS (Wei and Hao, 2021, compiled from the source of its authors) |
+| `hardware` | a fast core of an Intel Core i9-13900KF, or an NVIDIA GeForce RTX 5080 |
+| `variant` | the change made in the method (see below), or the parameter that was moved |
+| `trajectories` | number of trajectories of MirTS or MirTS-GPU |
+| `time_limit_s` | time limit of the run, in seconds |
+| `profit` | best profit within the limit |
+| `solution_profit`, `weight` | profit and weight of the stored solution |
+| `seconds_to_best` | seconds until the stored solution was found |
+| `moves` | moves of all the trajectories. The programs of ANRMA and KBTS do not report this number |
+| `moves_per_trajectory_to_best` | moves of each trajectory until the stored solution was found |
+| `iterations_of_kbts` | iterations of the tabu search of KBTS |
+| `pair` | result of the pair that this run forms with the run of the complete method (in `runs_sensitivity`, of the final values) with the same instance and the same seed: `won`, `tied` or `lost` by this run |
 
-The original instances come from [Zequn Wei's SUKP collection](https://github.com/Zequn-Wei/SUKP). The fixed BKV reference is the published ANRMA evaluation, [Wei et al. (2026)](https://doi.org/10.1016/j.swevo.2026.102289). Other published results retain their individual source/table/page provenance. Copyrighted research PDFs are not redistributed.
+On the new instances, the processor ran at about 5.1 GHz in the runs of ANRMA and in about a third of those of MirTS. It ran at 4.4 GHz in the
+other runs of MirTS, in those of KBTS, on the published instances and in the ablation with one thread. The runs with several numbers of
+trajectories were made at its normal speed. In `speed_card_and_processor`, one thread ran at 5.3 to 5.5 GHz, and the fast cores at 4.8 to 5.0 GHz
+with 32 threads.
 
-Raw observations retain all numerical measurements. Absolute machine-local research paths were normalized and JSON whitespace was compacted for publication. Original log and line hashes are preserved separately from exported-file hashes; they must not be interchanged. `selection_sha256` is SHA-256 of the length-`m` vector of bytes 0/1 in item order, not of its printed JSON representation. Certificates link back to the exact exported log chunk and record offset. Best witnesses are selected within the ten main runs by highest profit, then earliest observed time to that profit, then lowest seed; the archived additional studies do not improve these objective values.
+In 40 runs, `solution_profit` is higher than `profit`: their last moves ended a few hundredths of a second after the limit. The study uses
+`profit` to compare the runs, and the highest value of all the runs as the best known value.
 
-## Measurement and reuse notes
+In the study, two runs with the same instance and the same seed form a pair. On the new instances, the higher `profit` wins, and equal profits
+tie. In Set III, the run that first reaches the best published value wins. Two runs of this set tie when they make the same search up to that
+value and their times differ by less than 5% or 0.06 s. The card is read every few hundredths of a second, so the moves of the same search can
+differ by up to two readings. The runs of the tuning instances follow the same rule in the dense ones, with the
+reference value. In the sparse ones, the higher `profit` wins, and with equal profits the run that obtained it first.
 
-GPU time to best is the first synchronized observation of each run's final incumbent, with all ten main runs contributing to the mean. The search clock includes synchronization, transfers and profiling, but excludes setup, compilation and warm-up. Budgets are checked at batch boundaries and can be slightly exceeded. Common-cutoff statistics use only observations no later than the cutoff.
+## Terms
 
-Published methods retain their reported hardware, stopping rules and time definitions. Their time values therefore do not establish a controlled hardware speedup. Historical five-seed plans in diagnostic records are provenance; they are not the sample size of the completed benchmark. The planned same-policy evaluator performance control was not executed and is not represented as a completed experiment.
+A solution is *closed* when it has every item whose elements are already covered. The *users* of a covered element are the chosen items that
+need it. A chosen item has *own* elements when it is their only user.
 
-See [RIGHTS.md](RIGHTS.md) for attribution and current licensing status. No archive DOI has been assigned. Until a publication/DOI is available, identify this repository and the exact commit used in a citation.
+| Column | Meaning |
+|---|---|
+| `opening_rate_before_the_search` | expected number of other items, missing a single element, that one entry makes free. It is computed from the size, the density and the capacity |
+| `entries_scored_at_level` | 1 when this rate is at least 0.05: the score of an item also counts the profit of the items that are missing a single element, which it needs. 0 when the score counts only its own profit |
+| `release_rate` | expected number of other elements, with a single user, that are released when an element is uncovered, at the best known solution |
+| `share_without_own_elements` | fraction of the chosen items without own elements |
+| `users_per_covered_element` | mean number of users of a covered element |
+| `items_in_the_interval` | number of items in the closed union of two solutions and outside their common part; mean over the pairs of different solutions among the runs of 60 s of MirTS-GPU |
+| `entry_level_0`, `entry_level_1`, `exit_level_0`, `exit_level_1` | gain seen by the score of each level, divided by the exact gain; mean over the candidates |
+
+A *trajectory* is one of the searches of the population. A *life* ends when the best solution of the population has not improved during a number
+of common copies. All the trajectories then start again from the empty solution.
+
+## Variants
+
+Each variant changes one decision of the method. The *joint variant* changes five at once: a single item leaves, a free item enters only when it
+is chosen as an entry, every entry is scored at level 0, restarts take out items, and the crossover is that of ANRMA. *K* is the common part of
+the two parents of a crossover, and their interval has the closed solutions between *K* and their closed union.
+
+- `the complete method`
+- `entries are always scored at level 1`
+- `joint variant`
+- `free items do not enter together`
+- `no exits by element`
+- `only the best exit is examined`
+- `entries are always scored at level 0`
+- `no trajectory crosses`
+- `a random part is kept instead of the common items`
+- `the items of the parents are used first`
+- `all items are used from the beginning`
+- `crossover of ANRMA`
+- `crossover with an interval of any size`
+- `crossover also between equal solutions`
+- `restarts take out items`
+- `no tabu phase`
+- `tabu phase with unlimited patience`
+- `all trajectories cross`
+- `single life`
+- `each life starts with an empty memory`
+
+In `runs_sensitivity`, `variant` gives the parameter that was moved and its value. All the others keep the final values. When a parameter has
+several values in brackets, the trajectories are divided among them in equal parts.
+
+| Name | Parameter | Final value |
+|---|---|---|
+| `temperatures` | temperatures of the construction | [0.32, 0.02] |
+| `entries` | entries examined per exit | [2, 1] |
+| `exits` | exits examined | [2, 1] |
+| `patience` | moves without improvement that end a tabu phase, divided by the size of the best solution | 4 |
+| `memory_positions` | positions of the tabu memory of a trajectory | 65536 |
+| `restart_uncovers` | 1: a restart uncovers elements; 0: it takes out items | 1 |
+| `smallest_d` | smallest probability of a restart | 0.12 |
+| `range_of_d` | largest probability of a restart minus the smallest one | 0.58 |
+| `empty_restarts` | one restart in this many begins from the empty solution | 5 |
+| `eighths_that_cross` | eighths of the trajectories that use crossovers | 4 |
+| `smallest_interval` | smallest size of the interval for a crossover | 32 |
+| `uncovered_in_crossover` | largest fraction of the covered elements that a crossover uncovers | 0.05 |
+| `moves_between_copies` | moves of each trajectory between two common copies | 512 |
+| `copies_that_end_a_life` | common copies without improvement that end a life | 20 |
+| `memory_cleared` | 1: each life begins with an empty tabu memory | 0 |
+
+## Results in brief
+
+- The best published value is reached in the 132 published instances, and one of them is improved: `sukp_5000_4850_0.15_0.85` of Set III, from 8,085 to 8,094.
+- `data/best_known_values.csv` gives the reference values of the 48 new instances.
+
+## Format of the instances
+
+The files have the format of the published benchmark: the number of items `m`, the number of elements `n` and the capacity, the profits, the
+weights, and a matrix with one row per item and one column per element, with a 1 when the item needs the element. The name `sukp_m_n_a_b` gives
+the density `a` and the ratio `b` between the capacity and the total weight. The dense tuning instances have a fifth number, which tells apart
+the instances with the same four values. The items of a solution are numbered from 0, in the order of the file.
+
+The 132 published instances are not redistributed. They are available at <https://github.com/Zequn-Wei/SUKP>, and `data/instances.csv` gives
+the SHA-256 of each file used here.
+
+## Verify the solutions
+
+```sh
+python scripts/verify_solutions.py                      # the new instances and those of tuning
+python scripts/verify_solutions.py PATH/TO/INSTANCES    # also the published ones
+```
+
+## Source code
+
+The source code of MirTS and MirTS-GPU is available from the author upon reasonable request.
+
+## License
+
+The data are distributed under the Creative Commons Attribution 4.0 International license.

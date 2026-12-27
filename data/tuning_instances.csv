@@ -1,0 +1,13 @@
+set,instance,reference_value,best_profit_found,runs
+tuning-sparse,sukp_5500_9000_0.01_0.75,,105940,247
+tuning-sparse,sukp_5500_9000_0.01_0.85,,158926,247
+tuning-sparse,sukp_6500_5000_0.005_0.75,,323846,247
+tuning-sparse,sukp_6500_5000_0.005_0.85,,555086,247
+tuning-sparse,sukp_6500_5000_0.02_0.75,,56590,247
+tuning-sparse,sukp_6500_5000_0.02_0.85,,88837,247
+tuning-dense,sukp_3050_2950_0.10_0.75_14,9112,9112,247
+tuning-dense,sukp_3050_2950_0.15_0.85_1,8111,8111,247
+tuning-dense,sukp_3050_2950_0.15_0.85_4,8215,8215,247
+tuning-dense,sukp_4900_5100_0.15_0.85_3,8115,8115,247
+tuning-dense,sukp_4900_5100_0.15_0.85_5,8133,8133,247
+tuning-dense,sukp_4900_5100_0.15_0.85_6,8163,8163,247
