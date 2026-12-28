@@ -131,6 +131,26 @@
    "sha256": "ea5f29600b68c5026d2e83dfd4900195f229a14de946b48decf11dcfc0c53e0f"
   },
   {
+   "path": "executable/LICENSE.txt",
+   "bytes": 1163,
+   "sha256": "6e4bf5eea0d5d192625fd568b2a089366485233c78549acd9467920fb8bd3384"
+  },
+  {
+   "path": "executable/README.md",
+   "bytes": 4741,
+   "sha256": "a44b92142150e52430a25e2f4bbb41c8dc9303a5bb45464fe090740209cc9f1a"
+  },
+  {
+   "path": "executable/SHA256SUMS",
+   "bytes": 90,
+   "sha256": "236d54ccb64882d6437fbac3be84134ab702da6acf0d529492db7880a09d689c"
+  },
+  {
+   "path": "executable/TEST_REPORT.md",
+   "bytes": 2229,
+   "sha256": "92893d3326ecced5b06b51c38737ef9a13b85075b4d32024cfa597557312347f"
+  },
+  {
    "path": "instances/L/sukp_5000_10000_0.005_0.75.txt.gz",
    "bytes": 517962,
    "sha256": "0d89baad16e23c6d8a45730248d0f878386bc948e5a573e0fdfb6a75277018c4"
@@ -437,8 +457,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 13223,
-   "sha256": "81d1e8fab781fdab9e3511f1889df1bff318a55c003705cd1257398a73ff3767"
+   "bytes": 13911,
+   "sha256": "755fd5a94ba51ae8dcc311b5f1be60f80cd9f4fcda987b66a842169ea0ef134f"
   },
   {
    "path": "scripts/verify_solutions.py",

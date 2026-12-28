@@ -26,6 +26,7 @@ repository has 48 new instances with 5,000 to 10,000 items, 12 instances used fo
 | `solutions/runs_*.jsonl.gz` | the same runs, with the items of the best solution and the improvements during the run (seconds, profit and, for MirTS and MirTS-GPU, moves of each trajectory) |
 | `solutions/best_known_solutions.json` | the solution behind each best known value |
 | `scripts/verify_solutions.py` | recomputes the profit and the weight of every solution |
+| `executable/` | instructions, terms of use and tests of the executable version of MirTS and MirTS-GPU |
 
 ## Runs
 
@@ -162,10 +163,17 @@ python scripts/verify_solutions.py                      # the new instances and 
 python scripts/verify_solutions.py PATH/TO/INSTANCES    # also the published ones
 ```
 
+## Executable version
+
+The release [mirts-1.0.0](https://github.com/rubincus/sukp-mirts-results/releases/tag/mirts-1.0.0) has a Docker image with the compiled MirTS
+and MirTS-GPU. The image runs both programs on other instances in the format above, and it can repeat the runs of this repository from
+their seeds. `executable/README.md` gives the requirements and the commands, and `executable/TEST_REPORT.md` compares the image with the runs.
+
 ## Source code
 
 The source code of MirTS and MirTS-GPU is available from the author upon reasonable request.
 
 ## License
 
-The data are distributed under the Creative Commons Attribution 4.0 International license.
+The data are distributed under the Creative Commons Attribution 4.0 International license. The executable version has its own terms of use, in
+`executable/LICENSE.txt`: it is free of charge for research, teaching and evaluation.
