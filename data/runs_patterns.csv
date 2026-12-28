@@ -1,0 +1,421 @@
+set,instance,method,hardware,variant,trajectories,seed,time_limit_s,profit,solution_profit,weight,seconds_to_best,moves,moves_per_trajectory_to_best
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,entries are always scored at level 0,252,401,10,476354,476354,457687,7.040459,57718080,160526
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,entries are always scored at level 0,252,402,10,476206,476206,457702,6.076838,57535128,138550
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,entries are always scored at level 0,252,403,10,476173,476173,457708,5.816147,57634920,132631
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,entries are always scored at level 0,252,404,10,476200,476200,457702,8.39875,57657852,191674
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,entries are always scored at level 0,252,405,10,476153,476153,457712,5.476028,57838284,125279
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,entries are always scored at level 1,252,401,10,478690,478690,457719,9.929573,54220320,213258
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,entries are always scored at level 1,252,402,10,478625,478625,457713,5.250252,54648216,113777
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,entries are always scored at level 1,252,403,10,478808,478808,457694,8.69775,54805968,188646
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,entries are always scored at level 1,252,404,10,478870,478870,457721,5.897699,54723564,127731
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,entries are always scored at level 1,252,405,10,478716,478716,457712,2.955243,54772452,64177
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,free items do not enter together,252,401,10,478313,478313,457701,2.081331,56243376,46338
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,free items do not enter together,252,402,10,478669,478669,457720,9.541832,56001960,211494
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,free items do not enter together,252,403,10,478613,478613,457694,2.863552,56121660,63663
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,free items do not enter together,252,404,10,478605,478605,457693,2.652219,56322000,58874
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,free items do not enter together,252,405,10,478540,478540,457701,1.813498,56413728,40472
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,joint variant,252,401,10,473005,473005,457551,9.858683,69698160,272508
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,joint variant,252,402,10,473171,473171,457710,3.16114,69914376,87836
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,joint variant,252,403,10,472685,472685,457616,2.828406,70025004,78435
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,joint variant,252,404,10,473473,473473,457597,9.999698,70167636,277614
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,joint variant,252,405,10,472959,472959,457718,4.663625,70247268,129879
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,no exits by element,252,401,10,478389,478389,457711,2.262838,60027660,53594
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,no exits by element,252,402,10,478406,478406,457673,8.600241,60029928,204491
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,no exits by element,252,403,10,478474,478474,457706,7.311126,60053112,173892
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,no exits by element,252,404,10,478346,478346,457703,7.476714,59779440,177276
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,no exits by element,252,405,10,478357,478357,457689,7.312451,59971212,173844
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,no tabu phase,252,401,10,473700,473700,457697,0.917904,125146728,45453
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,no tabu phase,252,402,10,474346,474346,457707,5.695402,124498836,280330
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,no tabu phase,252,403,10,473615,473615,457690,7.738979,124782840,382240
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,no tabu phase,252,404,10,474017,474017,457711,6.630587,124761924,327411
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,no tabu phase,252,405,10,473905,473905,457618,9.300549,124564104,458810
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,no trajectory crosses,252,401,10,475248,475248,457700,5.070429,54208224,108883
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,no trajectory crosses,252,402,10,476070,476070,457636,8.36121,54277020,179332
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,no trajectory crosses,252,403,10,475069,475069,457668,6.80661,54133632,145558
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,no trajectory crosses,252,404,10,475455,475455,457712,4.64816,54118764,99766
+P,sukp_7000_5500_0.001_0.3_tight,MirTS-GPU,graphics card,no trajectory crosses,252,405,10,476127,476127,457683,3.475851,53980416,74115
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,entries are always scored at level 0,252,401,10,211023,211023,459733,9.170597,57576456,209077
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,entries are always scored at level 0,252,402,10,210740,210740,459772,1.718603,57777300,39426
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,entries are always scored at level 0,252,403,10,210836,210836,459750,4.00152,57542184,91109
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,entries are always scored at level 0,252,404,10,210835,210835,459778,5.056332,57747816,115668
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,entries are always scored at level 0,252,405,10,210825,210825,459737,4.904241,57702456,112168
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,entries are always scored at level 1,252,401,10,210882,210882,459709,4.004905,53430300,84822
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,entries are always scored at level 1,252,402,10,210835,210835,459767,3.796245,53529084,80493
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,entries are always scored at level 1,252,403,10,210879,210879,459767,5.119321,53597880,108724
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,entries are always scored at level 1,252,404,10,210887,210887,459696,4.517541,53472132,96086
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,entries are always scored at level 1,252,405,10,210885,210885,459735,2.775132,53308080,58615
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,free items do not enter together,252,401,10,210968,210968,459736,9.898992,59334660,232606
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,free items do not enter together,252,402,10,210858,210858,459782,8.901377,59383800,209441
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,free items do not enter together,252,403,10,210821,210821,459758,2.10628,59365404,49617
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,free items do not enter together,252,404,10,210810,210810,459688,4.217205,59318280,99006
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,free items do not enter together,252,405,10,210884,210884,459735,9.566596,59350788,224987
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,joint variant,252,401,10,210713,210713,459664,6.099679,68926032,166664
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,joint variant,252,402,10,210800,210800,459614,1.771599,68892264,48309
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,joint variant,252,403,10,210790,210790,459676,3.065093,68951484,83872
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,joint variant,252,404,10,210727,210727,459761,5.049488,68839596,138031
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,joint variant,252,405,10,210751,210751,459692,9.709613,68689152,264453
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,no exits by element,252,401,10,210832,210832,459785,7.299634,65129652,188076
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,no exits by element,252,402,10,210907,210907,459762,9.891645,65137212,255434
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,no exits by element,252,403,10,210874,210874,459782,3.75888,65019276,96975
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,no exits by element,252,404,10,210938,210938,459784,9.256488,65168964,239081
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,no exits by element,252,405,10,211008,211008,459766,5.712891,65162160,147438
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,no tabu phase,252,401,10,209943,209943,459775,7.930768,164899728,518998
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,no tabu phase,252,402,10,209975,209975,459766,4.988615,165070080,326456
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,no tabu phase,252,403,10,209973,209973,459774,9.22258,165123504,604455
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,no tabu phase,252,404,10,209965,209965,459740,7.480104,165045636,489384
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,no tabu phase,252,405,10,209935,209935,459770,6.787639,165044376,444517
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,no trajectory crosses,252,401,10,210515,210515,459770,8.333574,57239784,188901
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,no trajectory crosses,252,402,10,210435,210435,459746,7.938071,57133692,179762
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,no trajectory crosses,252,403,10,210538,210538,459761,8.903216,57190896,201616
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,no trajectory crosses,252,404,10,210447,210447,459780,5.469311,57101184,123785
+P,sukp_7000_5500_0.002_0.3_tight,MirTS-GPU,graphics card,no trajectory crosses,252,405,10,210447,210447,459786,3.728622,57132432,84392
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,entries are always scored at level 0,252,401,10,65378,65378,453809,0.073158,57947652,1716
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,entries are always scored at level 0,252,402,10,65378,65378,453809,0.072182,57659364,1709
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,entries are always scored at level 0,252,403,10,65378,65378,453809,0.103726,57642228,2322
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,entries are always scored at level 0,252,404,10,65378,65378,453809,0.195726,57370068,4409
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,entries are always scored at level 0,252,405,10,65378,65378,453809,0.195402,57673980,4403
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,entries are always scored at level 1,252,401,10,65378,65378,453809,0.084215,49213080,1628
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,entries are always scored at level 1,252,402,10,65378,65378,453809,0.082796,49069944,1622
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,entries are always scored at level 1,252,403,10,65378,65378,453809,0.112904,49226436,2204
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,entries are always scored at level 1,252,404,10,65378,65378,453809,0.233618,48802320,4437
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,entries are always scored at level 1,252,405,10,65378,65378,453809,0.113619,49357980,2188
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,free items do not enter together,252,401,10,65378,65378,453809,0.07249,59866380,1752
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,free items do not enter together,252,402,10,65378,65378,453809,0.070697,59731560,1675
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,free items do not enter together,252,403,10,65378,65378,453809,0.102048,59746428,2441
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,free items do not enter together,252,404,10,65378,65378,453809,0.193482,59354820,4474
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,free items do not enter together,252,405,10,65378,65378,453809,0.193008,59793804,4522
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,joint variant,252,401,10,65378,65378,453809,0.098205,69119568,2661
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,joint variant,252,402,10,65378,65378,453809,0.126243,69043464,3489
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,joint variant,252,403,10,65378,65378,453809,0.098092,68786424,2646
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,joint variant,252,404,10,65378,65378,453809,0.127962,68675292,3509
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,joint variant,252,405,10,65378,65378,453809,0.217158,69164928,6082
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,no exits by element,252,401,10,65378,65378,453809,0.069258,65054052,1798
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,no exits by element,252,402,10,65378,65378,453809,0.068463,65083284,1802
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,no exits by element,252,403,10,65378,65378,453809,0.099867,65140992,2539
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,no exits by element,252,404,10,65378,65378,453809,0.159197,64882188,4130
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,no exits by element,252,405,10,65378,65378,453809,0.189834,65021796,4886
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,no tabu phase,252,401,10,65378,65378,453809,3.702525,138784212,203269
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,no tabu phase,252,402,10,65378,65378,453809,5.924111,139115844,327040
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,no tabu phase,252,403,10,65378,65378,453809,0.971135,138668544,53315
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,no tabu phase,252,404,10,65344,65344,453824,7.814974,138791772,430425
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,no tabu phase,252,405,10,65355,65355,453812,0.728548,138710124,40213
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,no trajectory crosses,252,401,10,65378,65378,453809,0.134022,57408120,3071
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,no trajectory crosses,252,402,10,65378,65378,453809,0.197099,57446424,4462
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,no trajectory crosses,252,403,10,65378,65378,453809,0.403864,57458268,9260
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,no trajectory crosses,252,404,10,65378,65378,453809,0.195373,57243816,4371
+P,sukp_7000_5500_0.005_0.3_tight,MirTS-GPU,graphics card,no trajectory crosses,252,405,10,65378,65378,453809,0.4948,57361752,11218
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,entries are always scored at level 0,252,401,10,399882,399882,1298542,7.451181,65053548,191921
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,entries are always scored at level 0,252,402,10,401544,401544,1298633,4.597124,65348388,118982
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,entries are always scored at level 0,252,403,10,404119,404119,1298606,4.599515,65241288,118306
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,entries are always scored at level 0,252,404,10,404020,404020,1298561,6.159212,65239020,159316
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,entries are always scored at level 0,252,405,10,401520,401520,1298632,9.94757,65123856,256864
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,entries are always scored at level 1,252,401,10,437091,437091,1298627,4.817093,53762436,102812
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,entries are always scored at level 1,252,402,10,436825,436825,1298622,8.362775,53842068,178663
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,entries are always scored at level 1,252,403,10,437328,437328,1298633,2.083993,53905572,44598
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,entries are always scored at level 1,252,404,10,435746,435746,1298629,4.938931,53985960,105654
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,entries are always scored at level 1,252,405,10,437325,437325,1298619,1.721279,53652816,36751
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,free items do not enter together,252,401,10,436540,436540,1298554,9.879518,59412780,232186
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,free items do not enter together,252,402,10,433673,433673,1298622,5.88566,59129280,138754
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,free items do not enter together,252,403,10,435862,435862,1298630,8.581942,59173632,201273
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,free items do not enter together,252,404,10,434438,434438,1298624,5.817815,59338188,136204
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,free items do not enter together,252,405,10,434755,434755,1298608,3.139912,59352804,73598
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,joint variant,252,401,10,348021,348021,1298595,6.365238,81135684,204702
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,joint variant,252,402,10,349493,349493,1298613,7.002312,81424224,225508
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,joint variant,252,403,10,341615,341615,1298616,9.83485,81389196,317213
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,joint variant,252,404,10,355071,355071,1298581,4.013572,81171972,128555
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,joint variant,252,405,10,341139,341139,1298625,6.196408,80988768,198906
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,no exits by element,252,401,10,430279,430279,1298630,7.489173,70030548,208197
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,no exits by element,252,402,10,430151,430151,1298580,3.852058,69706224,106381
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,no exits by element,252,403,10,428415,428415,1298627,6.290341,69723612,173172
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,no exits by element,252,404,10,430595,430595,1298633,9.954342,70235676,276958
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,no exits by element,252,405,10,428272,428272,1298627,5.203285,70180488,144798
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,no tabu phase,252,401,10,427482,427482,1298620,2.46588,88294752,87388
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,no tabu phase,252,402,10,427889,427889,1298623,8.024999,89278308,284206
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,no tabu phase,252,403,10,430483,430483,1298627,4.726831,88497108,164397
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,no tabu phase,252,404,10,428983,428983,1298620,7.783522,89177508,275875
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,no tabu phase,252,405,10,428588,428588,1298632,3.218998,87836112,111374
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,no trajectory crosses,252,401,10,428746,428746,1298616,9.953616,53436348,210840
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,no trajectory crosses,252,402,10,428391,428391,1298628,9.959965,53604180,211429
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,no trajectory crosses,252,403,10,428639,428639,1298633,2.955155,53521776,62619
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,no trajectory crosses,252,404,10,428964,428964,1298624,4.188585,53490024,88524
+P,sukp_7000_5500_0.005_0.85_correlated,MirTS-GPU,graphics card,no trajectory crosses,252,405,10,427705,427705,1298621,6.470169,53443908,136597
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,entries are always scored at level 0,252,401,10,895997,895997,1285751,1.096309,54731628,23095
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,entries are always scored at level 0,252,402,10,899211,899211,1285756,8.095421,62016948,198672
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,entries are always scored at level 0,252,403,10,907856,907856,1285667,6.627671,62201160,163760
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,entries are always scored at level 0,252,404,10,898547,898547,1285725,5.470502,60761988,133821
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,entries are always scored at level 0,252,405,10,899559,899559,1285713,3.679104,61932024,91160
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,entries are always scored at level 1,252,401,10,964410,964410,1285740,0.954245,48214908,16368
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,entries are always scored at level 1,252,402,10,964375,964375,1285715,6.507795,49045500,126668
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,entries are always scored at level 1,252,403,10,964242,964242,1285720,3.82166,48999384,74432
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,entries are always scored at level 1,252,404,10,964407,964407,1285754,1.90788,48771576,37023
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,entries are always scored at level 1,252,405,10,964292,964292,1285748,3.911068,48914208,76589
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,free items do not enter together,252,401,10,963867,963867,1285758,6.006693,57691620,138998
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,free items do not enter together,252,402,10,963900,963900,1285720,1.674724,57444660,38099
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,free items do not enter together,252,403,10,963886,963886,1285697,3.656854,57276324,82863
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,free items do not enter together,252,404,10,963876,963876,1285761,7.737998,56407176,172579
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,free items do not enter together,252,405,10,964028,964028,1285735,0.734425,56656404,16901
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,joint variant,252,401,10,926729,926729,1285759,6.242872,76500144,189036
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,joint variant,252,402,10,921831,921831,1285723,7.985927,76207824,241315
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,joint variant,252,403,10,923091,923091,1285743,2.692448,77100912,81417
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,joint variant,252,404,10,927198,927198,1285759,5.882917,76452264,177970
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,joint variant,252,405,10,926791,926791,1285722,9.132499,76238316,274994
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,no exits by element,252,401,10,963360,963360,1285746,4.575722,62378064,112685
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,no exits by element,252,402,10,963352,963352,1285740,4.488103,62208720,110626
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,no exits by element,252,403,10,963287,963287,1285732,3.888679,62850816,96403
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,no exits by element,252,404,10,963571,963571,1285753,2.412244,62202420,59238
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,no exits by element,252,405,10,963353,963353,1285750,6.652736,62383860,164513
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,no tabu phase,252,401,10,963490,963490,1285761,1.663524,71824284,48124
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,no tabu phase,252,402,10,963597,963597,1285759,2.048993,72941652,58866
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,no tabu phase,252,403,10,963418,963418,1285760,3.798494,71272152,105663
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,no tabu phase,252,404,10,963520,963520,1285759,2.355048,72861264,67587
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,no tabu phase,252,405,10,963509,963509,1285758,6.777417,72081324,194249
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,no trajectory crosses,252,401,10,964410,964410,1285740,0.794718,51187500,16207
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,no trajectory crosses,252,402,10,964342,964342,1285760,3.485033,51145920,70547
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,no trajectory crosses,252,403,10,964482,964482,1285749,6.038298,50935752,121822
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,no trajectory crosses,252,404,10,964407,964407,1285754,1.845306,50906772,37342
+P,sukp_7000_5500_0.005_0.85_groups,MirTS-GPU,graphics card,no trajectory crosses,252,405,10,964407,964407,1285745,6.118434,51067296,123979
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,entries are always scored at level 0,252,401,10,779786,779786,1280591,6.081044,68755680,164707
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,entries are always scored at level 0,252,402,10,781813,781813,1280595,4.447927,70089516,124680
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,entries are always scored at level 0,252,403,10,777560,777560,1280569,6.20382,72394560,177941
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,entries are always scored at level 0,252,404,10,777802,777802,1280539,6.89696,71839152,196515
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,entries are always scored at level 0,252,405,10,778031,778031,1280570,9.964491,72124164,284450
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,entries are always scored at level 1,252,401,10,820277,820277,1280589,0.650618,49127400,12944
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,entries are always scored at level 1,252,402,10,820277,820277,1280589,1.07261,48895560,20876
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,entries are always scored at level 1,252,403,10,819604,819604,1280587,8.186542,48984264,158558
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,entries are always scored at level 1,252,404,10,820277,820277,1280589,1.792486,48382236,34545
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,entries are always scored at level 1,252,405,10,820321,820321,1280592,3.750297,48498660,72168
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,free items do not enter together,252,401,10,820154,820154,1280564,7.110959,57936564,163814
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,free items do not enter together,252,402,10,820162,820162,1280538,7.875763,58648212,182542
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,free items do not enter together,252,403,10,820204,820204,1280593,3.19626,59406984,75079
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,free items do not enter together,252,404,10,820239,820239,1280592,7.297348,59301144,172321
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,free items do not enter together,252,405,10,820277,820277,1280589,9.617255,59018148,225094
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,joint variant,252,401,10,728175,728175,1280577,1.433759,93363732,53145
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,joint variant,252,402,10,726553,726553,1280540,2.702583,92753388,99548
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,joint variant,252,403,10,733401,733401,1280462,9.090019,93614472,336083
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,joint variant,252,404,10,729255,729255,1280520,6.364243,93085272,236032
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,joint variant,252,405,10,726342,726342,1280535,1.583291,92882916,57547
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,no exits by element,252,401,10,820142,820142,1280592,6.594912,58644684,154008
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,no exits by element,252,402,10,817021,817021,1280596,5.886432,60078312,142224
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,no exits by element,252,403,10,817689,817689,1280583,1.763749,58921380,44238
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,no exits by element,252,404,10,817440,817440,1280580,2.06061,60107544,49233
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,no exits by element,252,405,10,816712,816712,1280587,8.39833,58336236,193702
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,no tabu phase,252,401,10,817015,817015,1280586,5.740628,61709508,139727
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,no tabu phase,252,402,10,816983,816983,1280591,8.368879,57965544,192504
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,no tabu phase,252,403,10,816390,816788,1280575,10.022203,61819380,245315
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,no tabu phase,252,404,10,817174,817174,1280595,4.079133,60218424,95923
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,no tabu phase,252,405,10,816838,816838,1280587,4.771029,59926608,116567
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,no trajectory crosses,252,401,10,817779,817779,1280584,8.886263,48947976,171893
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,no trajectory crosses,252,402,10,818298,818298,1280542,8.106774,48593664,155931
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,no trajectory crosses,252,403,10,818238,818238,1280587,5.461878,48923280,105691
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,no trajectory crosses,252,404,10,817341,817341,1280580,8.334689,49014504,161542
+P,sukp_7000_5500_0.005_0.85_popular,MirTS-GPU,graphics card,no trajectory crosses,252,405,10,817057,817057,1280579,8.303374,49076496,161795
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,entries are always scored at level 0,252,401,10,147227,147227,1293601,5.803369,59936940,137968
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,entries are always scored at level 0,252,402,10,147422,147422,1293685,9.317318,60025392,221619
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,entries are always scored at level 0,252,403,10,147129,147129,1293689,8.146253,59937696,193827
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,entries are always scored at level 0,252,404,10,146850,146850,1293617,5.354032,59894352,127158
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,entries are always scored at level 0,252,405,10,132536,132536,1293677,7.697859,59968188,183020
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,entries are always scored at level 1,252,401,10,152277,152277,1293692,7.676194,54891900,166896
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,entries are always scored at level 1,252,402,10,152920,152920,1293685,6.145647,54781272,133467
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,entries are always scored at level 1,252,403,10,150745,150745,1293688,5.753699,54740700,125283
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,entries are always scored at level 1,252,404,10,152242,152242,1293652,9.449177,55078632,206013
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,entries are always scored at level 1,252,405,10,151545,151545,1293643,5.095934,55027728,111027
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,free items do not enter together,252,401,10,152539,152539,1293693,6.323872,56009520,140307
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,free items do not enter together,252,402,10,152785,152785,1293599,9.895729,56123172,219960
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,free items do not enter together,252,403,10,152276,152276,1293653,4.880722,56028924,108463
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,free items do not enter together,252,404,10,152177,152177,1293667,8.723645,55824048,192962
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,free items do not enter together,252,405,10,152661,152661,1293689,8.546119,56076048,189777
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,joint variant,252,401,10,133539,133539,1293531,5.827753,71580852,165350
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,joint variant,252,402,10,134041,134041,1293644,1.805874,71572788,51243
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,joint variant,252,403,10,133344,133344,1293687,6.459356,71428644,183287
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,joint variant,252,404,10,132332,132332,1293580,3.367074,71479548,95485
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,joint variant,252,405,10,133286,133286,1293677,8.02132,71669304,227952
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,no exits by element,252,401,10,151473,151473,1293680,3.503121,61153092,84839
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,no exits by element,252,402,10,152148,152148,1293679,3.438183,61198704,83299
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,no exits by element,252,403,10,152544,152544,1293623,9.956393,61342848,241917
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,no exits by element,252,404,10,152119,152119,1293672,9.475394,61363512,230323
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,no exits by element,252,405,10,152285,152285,1293677,9.957524,61371576,242108
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,no tabu phase,252,401,10,133984,133984,1293630,0.956281,105901488,40159
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,no tabu phase,252,402,10,133914,133914,1293661,9.39308,105943068,394227
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,no tabu phase,252,403,10,134882,134882,1293657,8.884507,106217496,373531
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,no tabu phase,252,404,10,134600,134600,1293670,8.521973,106357104,358887
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,no tabu phase,252,405,10,133560,133560,1293678,1.321088,106130808,55082
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,no trajectory crosses,252,401,10,139045,139045,1293679,5.993662,54816804,130103
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,no trajectory crosses,252,402,10,138696,138696,1293681,9.954666,54770184,216025
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,no trajectory crosses,252,403,10,140121,140121,1293679,9.809403,54842508,212974
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,no trajectory crosses,252,404,10,139759,139759,1293673,5.992997,55011096,130535
+P,sukp_7000_5500_0.01_0.85_correlated,MirTS-GPU,graphics card,no trajectory crosses,252,405,10,141463,141463,1293677,9.927193,54864180,215718
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,entries are always scored at level 0,252,401,10,599203,599203,1291512,5.584037,57305556,127118
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,entries are always scored at level 0,252,402,10,596643,596643,1291603,2.136841,57291444,48346
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,entries are always scored at level 0,252,403,10,591062,591062,1291585,5.892529,57006432,131063
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,entries are always scored at level 0,252,404,10,600086,600086,1291624,6.577225,58246776,151714
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,entries are always scored at level 0,252,405,10,605892,605892,1291616,1.596232,58272732,36596
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,entries are always scored at level 1,252,401,10,638716,638716,1291587,4.765559,48475224,91333
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,entries are always scored at level 1,252,402,10,638413,638413,1291618,2.176067,48672792,42079
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,entries are always scored at level 1,252,403,10,638408,638408,1291616,2.804788,49281624,54777
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,entries are always scored at level 1,252,404,10,643016,643016,1291621,0.491691,49537152,9790
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,entries are always scored at level 1,252,405,10,638667,638667,1291623,3.34952,48912444,64828
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,free items do not enter together,252,401,10,638242,638242,1291605,5.956137,54342540,127909
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,free items do not enter together,252,402,10,637675,637675,1291620,9.9263,53698932,211107
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,free items do not enter together,252,403,10,638066,638066,1291614,3.903227,53990496,83308
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,free items do not enter together,252,404,10,637623,637623,1291557,2.143119,53834508,46588
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,free items do not enter together,252,405,10,638087,638087,1291571,9.147417,54843768,199056
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,joint variant,252,401,10,586430,586430,1291575,8.159641,71307684,230385
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,joint variant,252,402,10,585099,585099,1291606,2.519515,71430912,70958
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,joint variant,252,403,10,583756,583756,1291581,9.711352,71088444,273681
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,joint variant,252,404,10,587392,587392,1291624,5.0863,72465372,145856
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,joint variant,252,405,10,591601,591601,1291588,4.412341,72138024,125808
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,no exits by element,252,401,10,634667,634667,1291578,3.613496,60155424,86187
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,no exits by element,252,402,10,632723,632723,1291602,9.952718,60183144,237445
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,no exits by element,252,403,10,635012,635012,1291623,5.355437,59771880,126717
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,no exits by element,252,404,10,633694,633694,1291610,6.768736,59840928,160385
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,no exits by element,252,405,10,635056,635056,1291618,6.104445,60043536,145294
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,no tabu phase,252,401,10,631202,631202,1291576,9.875691,79207884,309698
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,no tabu phase,252,402,10,632576,632576,1291610,3.824026,80434872,123448
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,no tabu phase,252,403,10,631090,631090,1291608,5.697995,78784776,176009
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,no tabu phase,252,404,10,633986,633986,1291623,2.260815,79577568,71080
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,no tabu phase,252,405,10,634444,634444,1291597,3.411296,80327016,107428
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,no trajectory crosses,252,401,10,638197,638197,1291590,6.355121,48734784,122475
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,no trajectory crosses,252,402,10,638159,638207,1291561,10.018758,48588372,192811
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,no trajectory crosses,252,403,10,637638,637638,1291600,8.135199,48340152,155887
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,no trajectory crosses,252,404,10,638253,638253,1291623,6.112974,48636756,117766
+P,sukp_7000_5500_0.01_0.85_groups,MirTS-GPU,graphics card,no trajectory crosses,252,405,10,638433,638433,1291607,8.498608,48420792,163198
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,entries are always scored at level 0,252,401,10,356163,356163,1274027,9.961939,62971776,248311
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,entries are always scored at level 0,252,402,10,354836,354836,1274077,5.532161,63196308,138710
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,entries are always scored at level 0,252,403,10,356581,356581,1274070,2.403541,63205380,59815
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,entries are always scored at level 0,252,404,10,354533,354533,1274036,4.477232,63046872,111674
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,entries are always scored at level 0,252,405,10,356578,356578,1274075,7.75657,63175140,194008
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,entries are always scored at level 1,252,401,10,372822,372822,1274072,6.861394,54035100,146971
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,entries are always scored at level 1,252,402,10,373504,373504,1274037,9.959822,54149760,213618
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,entries are always scored at level 1,252,403,10,373194,373194,1274072,5.152446,54307008,110921
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,entries are always scored at level 1,252,404,10,373587,373587,1274071,4.014725,54291636,86236
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,entries are always scored at level 1,252,405,10,373888,373888,1274049,7.764903,54184536,166940
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,free items do not enter together,252,401,10,372694,372694,1274072,5.628237,58343292,129378
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,free items do not enter together,252,402,10,372415,372415,1274065,4.630684,58887360,108286
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,free items do not enter together,252,403,10,372432,372432,1274054,5.925383,58950864,138658
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,free items do not enter together,252,404,10,372690,372690,1274078,6.252926,58768164,145787
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,free items do not enter together,252,405,10,372193,372193,1274070,4.188147,58647204,96868
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,joint variant,252,401,10,329458,329458,1274057,5.343918,76786416,162367
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,joint variant,252,402,10,331669,331669,1274078,9.253614,76754160,281467
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,joint variant,252,403,10,330829,330829,1274073,7.870837,76900824,239538
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,joint variant,252,404,10,329761,329761,1273941,6.034792,76723164,183686
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,joint variant,252,405,10,326925,326925,1274050,5.138252,76988520,157070
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,no exits by element,252,401,10,367607,367607,1274067,8.516074,64832292,218390
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,no exits by element,252,402,10,366402,366402,1274074,6.409164,65462796,166243
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,no exits by element,252,403,10,367240,367279,1274079,10.011833,65704968,260734
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,no exits by element,252,404,10,367538,367538,1274077,8.512612,65657088,221538
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,no exits by element,252,405,10,366744,366744,1274057,6.976527,65537388,181045
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,no tabu phase,252,401,10,365141,365141,1274077,3.820928,94061016,141180
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,no tabu phase,252,402,10,364846,364846,1274027,6.43239,92818152,237872
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,no tabu phase,252,403,10,365737,365737,1274073,8.745731,93793896,324851
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,no tabu phase,252,404,10,367729,367729,1274064,3.216763,94396428,119937
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,no tabu phase,252,405,10,367361,367361,1274065,8.712753,94659768,327260
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,no trajectory crosses,252,401,10,368326,368326,1274075,4.72742,52996356,97788
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,no trajectory crosses,252,402,10,367829,367829,1274067,9.420729,53640720,199933
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,no trajectory crosses,252,403,10,370978,370978,1274078,5.668631,53677764,120170
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,no trajectory crosses,252,404,10,368489,368489,1274058,8.756416,53726652,186183
+P,sukp_7000_5500_0.01_0.85_popular,MirTS-GPU,graphics card,no trajectory crosses,252,405,10,367807,367807,1274055,4.60932,53794944,97892
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,entries are always scored at level 0,252,401,10,50908,50908,1278884,4.368614,56683620,98287
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,entries are always scored at level 0,252,402,10,51246,51246,1278888,6.979013,56861280,157093
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,entries are always scored at level 0,252,403,10,51058,51058,1278816,5.986711,56865060,135128
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,entries are always scored at level 0,252,404,10,51042,51042,1278870,9.769323,56703780,219671
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,entries are always scored at level 0,252,405,10,50979,50979,1278897,2.656282,56590632,59347
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,entries are always scored at level 1,252,401,10,50987,50987,1278855,5.13105,46734156,94903
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,entries are always scored at level 1,252,402,10,51146,51146,1278868,9.781524,46674432,180750
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,entries are always scored at level 1,252,403,10,50623,50623,1278894,3.208681,46790100,59372
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,entries are always scored at level 1,252,404,10,51098,51098,1278869,4.439169,46732140,82342
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,entries are always scored at level 1,252,405,10,51142,51142,1278861,7.265111,46666368,134133
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,free items do not enter together,252,401,10,51004,51004,1278695,6.857961,58554216,159002
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,free items do not enter together,252,402,10,51377,51377,1278822,4.877228,58585968,113159
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,free items do not enter together,252,403,10,51107,51107,1278875,6.497268,58499784,150716
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,free items do not enter together,252,404,10,51237,51237,1278894,3.709342,58615704,86215
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,free items do not enter together,252,405,10,51643,51643,1278852,5.956708,58511628,138212
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,joint variant,252,401,10,51041,51041,1278872,1.210642,67251996,32161
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,joint variant,252,402,10,51278,51278,1278874,4.059237,67335912,108592
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,joint variant,252,403,10,51364,51364,1278839,5.863118,67424868,156749
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,joint variant,252,404,10,51399,51399,1278869,3.672184,67174380,97729
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,joint variant,252,405,10,51392,51392,1278876,9.106508,67042080,242207
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,no exits by element,252,401,10,50908,50908,1278884,3.882228,64084356,98525
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,no exits by element,252,402,10,51246,51246,1278888,6.224143,63915768,157495
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,no exits by element,252,403,10,51058,51058,1278816,5.323688,64058400,135238
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,no exits by element,252,404,10,51042,51042,1278870,8.682427,63876960,219938
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,no exits by element,252,405,10,50979,50979,1278897,2.322414,64012788,58934
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,no tabu phase,252,401,10,51360,51360,1278861,3.710332,119384244,175162
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,no tabu phase,252,402,10,50285,50285,1278845,1.006695,119782404,47689
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,no tabu phase,252,403,10,50509,50509,1278889,6.951122,119770056,330070
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,no tabu phase,252,404,10,50672,50672,1278861,5.509188,119780892,261262
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,no tabu phase,252,405,10,50564,50564,1278487,8.692069,119886228,413074
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,no trajectory crosses,252,401,10,50908,50908,1278884,4.366663,56679588,98319
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,no trajectory crosses,252,402,10,51267,51267,1278775,2.116891,56651868,47590
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,no trajectory crosses,252,403,10,51815,51815,1278859,9.798077,56554092,219714
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,no trajectory crosses,252,404,10,51172,51172,1278863,9.708274,56686644,218156
+P,sukp_7000_5500_0.02_0.85_correlated,MirTS-GPU,graphics card,no trajectory crosses,252,405,10,51316,51316,1278845,3.195207,56612556,71681
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,entries are always scored at level 0,252,401,10,306807,306807,1286053,6.670983,55255032,145931
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,entries are always scored at level 0,252,402,10,310008,310008,1286060,2.321964,55437228,50843
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,entries are always scored at level 0,252,403,10,312451,312451,1286046,8.71594,55395648,191251
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,entries are always scored at level 0,252,404,10,304019,304019,1286085,4.245524,55353816,93144
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,entries are always scored at level 0,252,405,10,316273,316273,1286082,2.410481,55372212,52760
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,entries are always scored at level 1,252,401,10,330127,330127,1286097,2.601662,48885732,50289
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,entries are always scored at level 1,252,402,10,327321,327321,1286103,3.713135,48970656,72204
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,entries are always scored at level 1,252,403,10,333176,333176,1286099,3.207504,48936636,62065
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,entries are always scored at level 1,252,404,10,327148,327148,1286082,6.027915,48848940,116956
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,entries are always scored at level 1,252,405,10,329551,329551,1286102,9.962664,48904884,192919
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,free items do not enter together,252,401,10,303439,303439,1286082,6.581817,57343608,149594
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,free items do not enter together,252,402,10,305421,305421,1286002,7.693567,57060360,174156
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,free items do not enter together,252,403,10,308090,308090,1286090,9.897627,56970900,223400
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,free items do not enter together,252,404,10,310066,310066,1286064,8.202626,57089088,185794
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,free items do not enter together,252,405,10,318577,318577,1286090,4.630772,57069180,104654
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,joint variant,252,401,10,302272,302272,1286085,9.854953,67408992,263557
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,joint variant,252,402,10,301629,301629,1286105,5.40809,67452588,144564
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,joint variant,252,403,10,305323,305323,1285999,6.307065,67427892,168845
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,joint variant,252,404,10,302138,302138,1286042,5.442414,67550868,145525
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,joint variant,252,405,10,302176,302176,1285925,7.007707,67426380,187165
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,no exits by element,252,401,10,303941,303941,1286100,2.284825,64330560,58249
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,no exits by element,252,402,10,303616,303616,1286080,6.251289,64223964,159199
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,no exits by element,252,403,10,303361,303361,1286095,9.793017,64110816,249085
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,no exits by element,252,404,10,302327,302327,1286061,8.991014,64201032,228611
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,no exits by element,252,405,10,301946,301946,1286103,5.977362,64155168,151949
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,no tabu phase,252,401,10,282377,282377,1286087,4.206461,167275332,279549
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,no tabu phase,252,402,10,277405,277405,1286093,9.102091,167608476,605384
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,no tabu phase,252,403,10,279328,279328,1285981,6.762444,167136228,447726
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,no tabu phase,252,404,10,283484,283484,1286098,1.655976,167582772,109604
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,no tabu phase,252,405,10,281803,281803,1286096,7.09212,167436360,470907
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,no trajectory crosses,252,401,10,309535,309535,1286099,3.790899,55476036,83272
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,no trajectory crosses,252,402,10,310008,310008,1286060,2.321416,55458144,50810
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,no trajectory crosses,252,403,10,309127,309127,1286084,7.694855,55503000,169163
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,no trajectory crosses,252,404,10,314323,314323,1286065,6.377297,55235880,139814
+P,sukp_7000_5500_0.02_0.85_groups,MirTS-GPU,graphics card,no trajectory crosses,252,405,10,316273,316273,1286082,2.378673,55470240,52389
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,entries are always scored at level 0,252,401,10,136518,136518,1299944,5.956396,57852900,136467
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,entries are always scored at level 0,252,402,10,136828,136828,1299910,1.274073,57805020,29315
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,entries are always scored at level 0,252,403,10,136735,136809,1299867,10.00886,57694644,228947
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,entries are always scored at level 0,252,404,10,135530,135530,1299914,6.707441,57778308,153568
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,entries are always scored at level 0,252,405,10,136727,136727,1299908,6.13581,57844332,140547
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,entries are always scored at level 1,252,401,10,136492,136492,1299958,4.555344,51165576,92512
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,entries are always scored at level 1,252,402,10,136637,136637,1299957,8.369267,51197076,169768
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,entries are always scored at level 1,252,403,10,136423,136423,1299870,5.037644,50966244,101811
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,entries are always scored at level 1,252,404,10,137317,137317,1299958,8.819832,51103836,178571
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,entries are always scored at level 1,252,405,10,136836,136836,1299946,4.138519,50988420,83540
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,free items do not enter together,252,401,10,136842,136842,1299957,4.935223,60590124,118678
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,free items do not enter together,252,402,10,136832,136832,1299950,9.94657,60506460,238665
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,free items do not enter together,252,403,10,136352,136352,1299959,9.078482,60439428,217534
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,free items do not enter together,252,404,10,136652,136652,1299939,9.826619,60579036,236081
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,free items do not enter together,252,405,10,136828,136828,1299910,3.28639,60429852,78620
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,joint variant,252,401,10,136161,136161,1299958,3.069564,69613740,84135
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,joint variant,252,402,10,136252,136252,1299936,7.301463,69567876,201507
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,joint variant,252,403,10,135401,135401,1299890,5.890541,69557544,162556
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,joint variant,252,404,10,135250,135250,1299916,9.942549,69558552,274399
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,joint variant,252,405,10,136396,136396,1299943,5.079542,69483960,140346
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,no exits by element,252,401,10,136170,136170,1299912,9.943264,66162600,260942
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,no exits by element,252,402,10,136836,136836,1299935,5.593704,66186036,146781
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,no exits by element,252,403,10,136724,136724,1299909,2.411039,66285072,63332
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,no exits by element,252,404,10,136685,136685,1299945,2.86066,66253320,75172
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,no exits by element,252,405,10,136462,136462,1299937,8.415798,66179232,220836
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,no tabu phase,252,401,10,134191,134191,1299960,0.909664,146307168,52785
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,no tabu phase,252,402,10,134737,134737,1299928,6.014941,146030220,348514
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,no tabu phase,252,403,10,134027,134027,1299960,8.504758,146099772,493024
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,no tabu phase,252,404,10,134321,134321,1299886,9.015562,145978056,521566
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,no tabu phase,252,405,10,134705,134705,1299881,9.169435,145694808,529267
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,no trajectory crosses,252,401,10,132003,132003,1299951,5.327353,57183336,120562
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,no trajectory crosses,252,402,10,132158,132158,1299930,3.678864,57088836,83298
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,no trajectory crosses,252,403,10,133227,133227,1299882,7.699021,57136212,174344
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,no trajectory crosses,252,404,10,132431,132431,1299930,7.998365,57252888,181502
+P,sukp_7000_5500_0.02_0.85_popular,MirTS-GPU,graphics card,no trajectory crosses,252,405,10,133147,133147,1299949,8.56874,57133188,194110

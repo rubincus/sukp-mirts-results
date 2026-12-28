@@ -13,7 +13,7 @@
   {
    "path": "data/best_known_values.csv",
    "bytes": 13396,
-   "sha256": "2cb3570bf30ab0edc4537994aa4ab5852305988ca381fd6bdea272dfcafa20bf"
+   "sha256": "f3902b90eb2fb927c64c5a51b7328bea3ae48367fc0a3724cb1e1567fb9b073d"
   },
   {
    "path": "data/check_card_and_processor.csv",
@@ -26,14 +26,19 @@
    "sha256": "300b11ece4c1e458ac264f43e19b5da91752cd78d3bb30488df6ef22015def6c"
   },
   {
+   "path": "data/groups_of_items_and_elements.json",
+   "bytes": 75258,
+   "sha256": "3268365b6c67e6e5d2c9f53af370de7568fd21bd6b0df4fe1b2126fde110bc5f"
+  },
+  {
    "path": "data/indicators.csv",
-   "bytes": 12269,
-   "sha256": "37dbcd20d28cc1f8ec71731a1c4bd9489ac8822f05170c8a563770d6d3c35372"
+   "bytes": 12948,
+   "sha256": "d00147c087fe10808ac53ab86a0e901d26115741baf93bf45cb938ca4c75da42"
   },
   {
    "path": "data/instances.csv",
-   "bytes": 36670,
-   "sha256": "c09d2abcaebc3743d9b9cc771ae5160b93aa035780a3224267b0fb581700d735"
+   "bytes": 39646,
+   "sha256": "ddf9950049a6ef15dad2286b1ff5775928ccfc01d1a4b2d1ad8df93ea6fcc717"
   },
   {
    "path": "data/lives_card_1000s.csv",
@@ -44,6 +49,11 @@
    "path": "data/lives_tabu_memory.csv",
    "bytes": 377749,
    "sha256": "a75fd27f5b22955f56d223532fee2dfe2806621f85876dada12b721a1853a1d9"
+  },
+  {
+   "path": "data/pattern_instances.csv",
+   "bytes": 1193,
+   "sha256": "40d1dba7a4c57d174d3c07a244aa8aa0d4415d7335bcfdb9b5a3b27100cb2b55"
   },
   {
    "path": "data/runs_ablation_joint.csv",
@@ -86,6 +96,11 @@
    "sha256": "c61b24aacb740cbfb97c4511fd3fba7ef2c5fc0d4456da101bb4a11808f07576"
   },
   {
+   "path": "data/runs_joint_published.csv",
+   "bytes": 140154,
+   "sha256": "7f498a8b5e830e3752dad05cc0f8a2cc2ca1b40911369fdda12764fdcae1ff5b"
+  },
+  {
    "path": "data/runs_one_thread_new.csv",
    "bytes": 87296,
    "sha256": "aa0747981e66e09c7e7e73b7cace47e87b5240c7e863042b70e57a379fba228d"
@@ -99,6 +114,16 @@
    "path": "data/runs_one_thread_trajectories.csv",
    "bytes": 29829,
    "sha256": "21d08a5f3a734102f15b75a24d47c12a02034e02aa89f0dc2741d63849a59557"
+  },
+  {
+   "path": "data/runs_patterns.csv",
+   "bytes": 59586,
+   "sha256": "2dce3c2b3904599c95d0f4f151a7b8d3e5d529a9ed5e37a003c755eac212ad2d"
+  },
+  {
+   "path": "data/runs_patterns_one_thread.csv",
+   "bytes": 14337,
+   "sha256": "2304e26f1ba4101f2c88eb038ecd5e3b5572f6529d7bda9a933555627f0d02ce"
   },
   {
    "path": "data/runs_sensitivity.csv",
@@ -301,6 +326,66 @@
    "sha256": "6fccd261fd1c84866a52fccc4203e5ec8fb6ff75f3c74e92d51afe2dfe0c38d7"
   },
   {
+   "path": "instances/P/sukp_7000_5500_0.001_0.3_tight.txt.gz",
+   "bytes": 183104,
+   "sha256": "a57b3090c9c00c3616088801a6cf30f860ca040123c10ec6be0e0978babb6a70"
+  },
+  {
+   "path": "instances/P/sukp_7000_5500_0.002_0.3_tight.txt.gz",
+   "bytes": 242857,
+   "sha256": "cb017d711cb4f2eecef8fe850342b9ee4a9ab760fe10961f21821266e01b2321"
+  },
+  {
+   "path": "instances/P/sukp_7000_5500_0.005_0.3_tight.txt.gz",
+   "bytes": 414221,
+   "sha256": "f79481b909b56d6efc7df3e42b5d2072b20b44aca6df828c2871e40827155099"
+  },
+  {
+   "path": "instances/P/sukp_7000_5500_0.005_0.85_correlated.txt.gz",
+   "bytes": 413463,
+   "sha256": "fa079ef3c6319681e2acd31525c084157811500fc18b5d38b339b2fd50cbf9d1"
+  },
+  {
+   "path": "instances/P/sukp_7000_5500_0.005_0.85_groups.txt.gz",
+   "bytes": 413220,
+   "sha256": "26fb9579a57cd0a10d45f13c21fa448c422d37aa4d3a4aca232358bc611325b4"
+  },
+  {
+   "path": "instances/P/sukp_7000_5500_0.005_0.85_popular.txt.gz",
+   "bytes": 413711,
+   "sha256": "c05cad18604da01536dbd0f70009f4b047bd9ea011b00e216372a5695820753f"
+  },
+  {
+   "path": "instances/P/sukp_7000_5500_0.01_0.85_correlated.txt.gz",
+   "bytes": 687188,
+   "sha256": "7a99a10753d86c9334172293caceebc8a68228557c6c0cb4e3f7fd3e172e636b"
+  },
+  {
+   "path": "instances/P/sukp_7000_5500_0.01_0.85_groups.txt.gz",
+   "bytes": 688600,
+   "sha256": "c2ac9e0a0c992b11ae648a92e9a1304abf379a2c5acf57bc4199d57cf1ca3cc6"
+  },
+  {
+   "path": "instances/P/sukp_7000_5500_0.01_0.85_popular.txt.gz",
+   "bytes": 687214,
+   "sha256": "71800a49b76c43b2d6c77d2686633adb6c1caccf87f40a9944849ce11933d4ca"
+  },
+  {
+   "path": "instances/P/sukp_7000_5500_0.02_0.85_correlated.txt.gz",
+   "bytes": 1189300,
+   "sha256": "2ca62c6166b7111fe3457f1bcedc1a239ea654e36e39d945f27ea424e9eb5ffe"
+  },
+  {
+   "path": "instances/P/sukp_7000_5500_0.02_0.85_groups.txt.gz",
+   "bytes": 1190666,
+   "sha256": "1f545d4bf47b972cb522cd3ee98f8e5279cd634980a0b1e85bb6aa022b69de01"
+  },
+  {
+   "path": "instances/P/sukp_7000_5500_0.02_0.85_popular.txt.gz",
+   "bytes": 1191721,
+   "sha256": "572a00f909b59e53833ea79912296314113eebe511fed84fb75fa78f4a79f83f"
+  },
+  {
    "path": "instances/tuning-dense/sukp_3050_2950_0.10_0.75_14.txt.gz",
    "bytes": 849639,
    "sha256": "d147497467e9fa5b9d7b60a683c42613604d62c5ca5d71c1b34aa99005fee67e"
@@ -457,8 +542,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 13911,
-   "sha256": "755fd5a94ba51ae8dcc311b5f1be60f80cd9f4fcda987b66a842169ea0ef134f"
+   "bytes": 16352,
+   "sha256": "291e62b82364eeec9f05017c1eabd37b12e7e7ea22b02b7f9b34a2f66289a533"
   },
   {
    "path": "scripts/verify_solutions.py",
@@ -511,6 +596,11 @@
    "sha256": "d12141aa1d7b7788109fab587afb75b9def137c410c555608ae6d87014344441"
   },
   {
+   "path": "solutions/runs_joint_published.jsonl.gz",
+   "bytes": 191054,
+   "sha256": "1eba3245d5035bede97e8a88e94b119f22ab0f861a79616ec4bf3f546bc2b692"
+  },
+  {
    "path": "solutions/runs_one_thread_new.jsonl.gz",
    "bytes": 1704658,
    "sha256": "663a0a9de127eb6d6e102056c5b6f8350936fc9690c3cef7f8413022cebd2a5e"
@@ -524,6 +614,16 @@
    "path": "solutions/runs_one_thread_trajectories.jsonl.gz",
    "bytes": 614877,
    "sha256": "fa2ab4302b04be311d375ac8577e83d0b909a10315d0c4620bc71bcd2b1a6dee"
+  },
+  {
+   "path": "solutions/runs_patterns.jsonl.gz",
+   "bytes": 609001,
+   "sha256": "c66296507be7e523264193df97ea18a86ba7323db4142bf343410d6795fd6201"
+  },
+  {
+   "path": "solutions/runs_patterns_one_thread.jsonl.gz",
+   "bytes": 621116,
+   "sha256": "86562d9a8dc3e591c3807ff882f190558cd2f09bbf72b8b4bca08fd63ddf7368"
   },
   {
    "path": "solutions/runs_sensitivity.jsonl.gz",

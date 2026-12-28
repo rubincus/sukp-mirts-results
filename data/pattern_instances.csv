@@ -1,0 +1,13 @@
+set,instance,pattern,opening_rate_before_the_search,opening_rate_measured,entries_scored_at_level,share_without_own_elements,items_in_the_interval,best_profit_found,runs
+P,sukp_7000_5500_0.005_0.85_groups,groups,2.32716,4.36119,1,0.9887,60.0,964527,45
+P,sukp_7000_5500_0.01_0.85_groups,groups,0.144434,3.21818,1,0.9902,718.2,649319,45
+P,sukp_7000_5500_0.02_0.85_groups,groups,0.000135854,0.9996,0,0.8618,2564.6,334772,50
+P,sukp_7000_5500_0.005_0.85_popular,popular,2.32116,7.06323,1,0.9992,389.7,820321,45
+P,sukp_7000_5500_0.01_0.85_popular,popular,0.146702,2.86589,1,0.9923,1196.3,375009,45
+P,sukp_7000_5500_0.02_0.85_popular,popular,0.000131185,0.0353187,0,0.4892,74.9,137317,45
+P,sukp_7000_5500_0.005_0.85_correlated,correlated,2.30737,4.72611,1,0.9991,1774.7,438908,45
+P,sukp_7000_5500_0.01_0.85_correlated,correlated,0.145227,0.0657576,1,0.9455,1056.2,152920,45
+P,sukp_7000_5500_0.02_0.85_correlated,correlated,0.000134792,0,0,0.1809,1207.3,51815,45
+P,sukp_7000_5500_0.001_0.3_tight,tight,0.575939,0.414295,1,0.5718,96.0,478870,45
+P,sukp_7000_5500_0.002_0.3_tight,tight,0.047882,0.0226179,0,0.0984,51.0,211115,45
+P,sukp_7000_5500_0.005_0.3_tight,tight,2.76637e-06,0,0,0.0000,0.0,65378,45
